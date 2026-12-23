@@ -71,9 +71,13 @@ local function Clipped(text)
 	return true
 end
 
+-- Returns the line to show, whether the model made it, and otherwise why not.
 function T.NeuralChoose(text, ruleJa, stats, ja, confidence, missing)
-	if not ja or ja == "" or missing ~= 0 or confidence < Route.DOUBT then return ruleJa, false end
-	if confidence < Route.CLIPPED and Clipped(text) then return ruleJa, false end
-	if WrongWay(text, ja) or Invents(text, ja) then return ruleJa, false end
+	if not ja or ja == "" then return ruleJa, false, type(confidence) == "string" and confidence or "empty" end
+	if missing ~= 0 then return ruleJa, false, "name or number lost" end
+	if confidence < Route.DOUBT then return ruleJa, false, string.format("unsure %.2f", confidence) end
+	if confidence < Route.CLIPPED and Clipped(text) then return ruleJa, false, string.format("clipped %.2f", confidence) end
+	if WrongWay(text, ja) then return ruleJa, false, "buy or sell" end
+	if Invents(text, ja) then return ruleJa, false, "stray letters" end
 	return ja, true
 end

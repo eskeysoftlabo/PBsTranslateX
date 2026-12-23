@@ -31,7 +31,7 @@ N.Translate = function(text)
 	if text:find("crash") then error("boom") end
 	return "訳:" .. text, text:find("unsure") and -9 or -0.2, text:find("lost") and 1 or 0
 end
-Q.SLICE, Q.CAP = 100, 100        -- one resume per frame
+Q.SLICE, Q.CAP, Q.auto = 100, 25, false   -- one resume per frame
 -- the model's lines carry their own mark, the dictionary's lines the plain one
 local line = function(ja) return "|c" .. addon:GetTranslationColor() .. (ja:find("訳:", 1, true) and "[JPX] " or "[JP] ") .. ja .. "|r" end
 local rule = T.Translate
@@ -121,6 +121,14 @@ check("off: rules at once", ChatWindow[2], line("則:ask seven"))
 SLASH_COMMANDS["/pbtrx"]("neural on")
 check("setting saved", addon.sv.neural, true)
 SLASH_COMMANDS["/pbtrx"]("probe")
+
+-- what the model lost is listed with its reason, never cut inside a character
+ClearChat(); Speak(CHAT_CATEGORY_PARTY, "@A", "ask lost " .. ("a"):rep(60) .. "ééé"); Frames(10)
+ClearChat(); SLASH_COMMANDS["/pbtrx"]("neural")
+local listed
+for _, l in ipairs(ChatWindow) do listed = l:find("kept, ", 1, true) and l or listed end
+check("listed", listed ~= nil and listed:find("ask lost", 1, true) ~= nil, true)
+check("whole characters", T.IsValidUTF8(listed or "\255"), true)
 
 -- /jpx marks the model's line as well, and a rule line stays plain
 ClearChat(); SLASH_COMMANDS["/jpx"]("ask eight"); Frames(10)

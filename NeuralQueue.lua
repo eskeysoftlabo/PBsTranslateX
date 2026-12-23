@@ -10,9 +10,11 @@ local Q = { jobs = {}, waiting = 0, done = 0, failed = 0, lastSeconds = 0, frame
 T.NeuralQueue = Q
 
 Q.MAX_WAITING = 10
-Q.MILLISECONDS = 4        -- per frame; /pbtrx neural ms <n>
+Q.MILLISECONDS = 4        -- per frame; /pbtrx neural ms <n> fixes it, otherwise see Pace
+Q.LEAST, Q.MOST = 3, 8    -- how far Pace may go
+Q.auto = true
 Q.SLICE = 12000           -- packed multiplications between two looks at the clock
-Q.CAP = 260000            -- per frame, should the clock stand still within a frame
+Q.CAP = 65000             -- per millisecond, should the clock stand still within a frame
 Q.LIMIT = 12000           -- ms one line may take before it is given up
 Q.LOADING = 120000        -- the same for the line that unpacks the model first
 Q.WIDEST = 4              -- translations followed side by side: more is better and slower
@@ -21,6 +23,7 @@ Q.width = 3               -- adapts to this machine and to how busy the chat is,
 
 local UPDATE = "PBsTranslateXNeural"
 local running, thread, current = false, nil, nil
+local last                -- when the previous working frame began
 
 local function Clock()
 	if type(GetGameTimeMilliseconds) == "function" then return GetGameTimeMilliseconds() end
@@ -28,7 +31,7 @@ local function Clock()
 end
 
 local function Stop()
-	if running then EVENT_MANAGER:UnregisterForUpdate(UPDATE); running = false end
+	if running then EVENT_MANAGER:UnregisterForUpdate(UPDATE); running = false; last = nil end
 end
 
 local function Finish(job, ...)
@@ -37,8 +40,8 @@ local function Finish(job, ...)
 	-- A line that kept the reader waiting narrows the search for the next one.
 	local worked = (Clock() - (job.begun or job.started)) / 1000
 	if job.loads then              -- unpacking the model says nothing about the speed of a line
-	elseif worked > 3 then Q.width = math.max(1, Q.width - 1)
-	elseif worked < 1.5 and Q.width < Q.WIDEST then Q.width = Q.width + 1 end
+	elseif worked > 4 then Q.width = math.max(1, Q.width - 1)
+	elseif worked < 2.4 and Q.width < Q.WIDEST then Q.width = Q.width + 1 end   -- one more costs about a fifth
 	pcall(collectgarbage, "step", 400)       -- clear up after the line, a little at a time
 	local ok, err = pcall(job.done, ...)
 	if not ok then Q.lastError = tostring(err) end
@@ -58,10 +61,30 @@ local function Next()
 	return true
 end
 
+-- Uses more of the frame while the game keeps its pace, and gives way as soon as a frame comes
+-- late. A share that made a frame late is not tried again for a while, so it cannot stutter on.
+local usual, calm, ceiling, rest = nil, 0, Q.MOST, 0
+local function Pace(now)
+	local gap = last and now - last
+	last = now
+	if not Q.auto or not gap or gap <= 0 or gap > 1000 then return end
+	usual = usual and math.min(gap, usual * 1.002) or gap
+	rest = rest + 1
+	if rest >= 600 and ceiling < Q.MOST then ceiling, rest = ceiling + 1, 0 end
+	if gap > usual * 1.3 + 2 then
+		ceiling, rest, calm = math.max(Q.LEAST, Q.MILLISECONDS - 1), 0, 0
+		Q.MILLISECONDS = math.max(Q.LEAST, Q.MILLISECONDS - 2)
+	else
+		calm = calm + 1
+		if calm >= 8 and Q.MILLISECONDS < ceiling then Q.MILLISECONDS, calm = Q.MILLISECONDS + 1, 0 end
+	end
+end
+
 local function OnUpdate()
 	Q.frames = Q.frames + 1
 	if not thread and not Next() then Stop() return end
 	local start, spent = Clock(), 0
+	Pace(start)
 	if thread and start - current.begun > (current.loads and Q.LOADING or Q.LIMIT) then
 		local job = current
 		thread, current = nil, nil
@@ -87,7 +110,7 @@ local function OnUpdate()
 			Finish(job, ja, confidence, missing, plain)
 		end
 		if not thread and not Next() then Stop() break end
-	until Clock() - start >= Q.MILLISECONDS or spent >= Q.CAP
+	until Clock() - start >= Q.MILLISECONDS or spent >= Q.CAP * Q.MILLISECONDS
 end
 Q.OnUpdate = OnUpdate
 

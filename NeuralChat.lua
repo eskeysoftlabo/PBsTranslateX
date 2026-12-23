@@ -19,6 +19,7 @@ local box = {}                        -- lines in arrival order: { ready, ja, em
 addon.neuralBox = box
 addon.neuralStats = { asked = 0, used = 0, kept = 0, late = 0, busy = 0 }
 local stats = addon.neuralStats
+local kept = {}                       -- the last lines the model lost to the rules, for /pbtrx neural
 
 local function Now()
 	return type(GetGameTimeMilliseconds) == "function" and GetGameTimeMilliseconds() or 0
@@ -112,8 +113,15 @@ function addon:TranslateInOrder(text, ruleJa, ruleStats, emit)
 		stats.asked = stats.asked + 1
 		local accepted = Q.Submit(text, function(ja, confidence, missing)
 			if line.expired then return end
-			local chosen, fromModel = T.NeuralChoose(text, ruleJa, ruleStats, ja, confidence, missing)
-			if fromModel then stats.used = stats.used + 1 else stats.kept = stats.kept + 1 end
+			local chosen, fromModel, why = T.NeuralChoose(text, ruleJa, ruleStats, ja, confidence, missing)
+			if fromModel then stats.used = stats.used + 1 else
+				stats.kept = stats.kept + 1
+				local shown = text:gsub("|", "/")
+				-- never cut through a character: the chat must not be given broken text
+				if #shown > 70 then shown = shown:sub(1, 70):gsub("[\192-\255][\128-\191]*$", "") end
+				kept[#kept + 1] = tostring(why) .. ": " .. shown
+				if #kept > 4 then table.remove(kept, 1) end
+			end
 			line.ja, line.neural, line.ready = chosen, fromModel, true
 			Flush()
 		end)
@@ -134,7 +142,7 @@ end
 -- to be conjugated, stay with the rule engine.
 function addon:ApplyNeuralWords()
 	local ms = self.sv and tonumber(self.sv.neuralMs)
-	if ms then Q.MILLISECONDS = math.max(1, math.min(12, ms)) end
+	if ms then Q.MILLISECONDS, Q.auto = math.max(1, math.min(12, ms)), false end
 	local terms, starts, others = {}, {}, {}
 	for english, value in pairs(self.sv and self.sv.userWords or {}) do
 		if type(english) == "string" and type(value) == "string" then
@@ -161,8 +169,9 @@ function addon:PrintNeural()
 	if self.sv.neural ~= false and N.model then self.Print(GetString(SI_PBSTRX_NEURAL_READY), PoolText()) end
 	self.Say(string.format("  neural=%s loaded=%s waiting=%d done=%d failed=%d", tostring(self:NeuralOn()),
 		tostring(N.model ~= nil), #box, Q.done, Q.failed))
-	self.Say(string.format("  asked=%d used=%d kept=%d late=%d busy=%d last=%.2fs/%s frames ms=%d width=%d",
-		stats.asked, stats.used, stats.kept, stats.late, stats.busy, Q.lastSeconds, tostring(Q.lastFrames), Q.MILLISECONDS, Q.width))
+	self.Say(string.format("  asked=%d used=%d kept=%d late=%d busy=%d last=%.2fs/%s frames ms=%d%s width=%d",
+		stats.asked, stats.used, stats.kept, stats.late, stats.busy, Q.lastSeconds, tostring(Q.lastFrames), Q.MILLISECONDS, Q.auto and " auto" or "", Q.width))
+	for _, line in ipairs(kept) do self.Say("  kept, " .. line) end
 	self.Say(string.format("  add-on memory=%s proven=%s data=%s dropped=%s", PoolText(), tostring(self.sv.neuralProven == PROVEN),
 		tostring(N.Available()), tostring(N.dropped)))
 	if Q.lastError then self.Say("  neural error: " .. Q.lastError) end
@@ -174,14 +183,16 @@ function addon:PrintNeural()
 end
 
 function addon:NeuralCommand(rest)
-	local word, value = tostring(rest or ""):match("^(%a*) *(%d*)")
+	local word, value = tostring(rest or ""):match("^(%a*) *(%w*)")
 	if word == "on" or word == "off" then
 		self.sv.neural = word == "on"
 		self:RefreshPanel()
 		if word == "on" then return self:LoadNeural(true) end
 	elseif word == "ms" and tonumber(value) then
-		Q.MILLISECONDS = math.max(1, math.min(12, tonumber(value)))
+		Q.MILLISECONDS, Q.auto = math.max(1, math.min(12, tonumber(value))), false
 		self.sv.neuralMs = Q.MILLISECONDS
+	elseif word == "ms" and value == "auto" then
+		Q.MILLISECONDS, Q.auto, self.sv.neuralMs = 4, true, nil
 	end
 	self.Print(GetString(SI_PBSTRX_STATUS_NEURAL), OnOff(self.sv.neural ~= false))
 	self:PrintNeural()
