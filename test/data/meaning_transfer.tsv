@@ -1,0 +1,32 @@
+lore	The years have been cruel to this faded tapestry.	この色あせたタペストリーは年月を経てすっかり傷んでいる。
+lore	Time has taken its toll on the blade, but not on the hilt.	刃は年月を経てすっかり傷んでいるが、柄は傷んでいない。
+lore	The sea has spared the ink, but not the parchment.	インクは潮の影響を免れたが、羊皮紙はそうはいかなかった。
+lore	This book has stood the test of time.	この本は長い年月に耐えてきた。
+lore	This old map has seen better days, but the names are still legible.	この古い地図も今ではすっかり傷んでいるが、名前はまだ読める。
+lore	The wood bears the scars of fire.	木には炎の傷痕が残っている。
+lore	The blade has a thirst for blood.	刃は血に飢えている。
+lore	The candle is cold, yet the room is warm.	ロウソクは冷たいが、部屋は暖かい。
+lore	The last page is blank except for a signature.	最後のページは署名以外は白紙だ。
+lore	Except for the crown, every jewel has been stolen.	王冠以外の宝石はすべて盗まれている。
+lore	This key fits every lock save the first.	この鍵は最初の錠以外ならどの錠にでも合う。
+lore	This key opens all doors except the queen's and the king's.	この鍵は女王の扉と王の扉以外ならどの扉でも開けられる。
+lore	A ring that no one but the queen can wear.	女王しか身に着けられない指輪。
+lore	Nobody except its maker has ever opened this box.	作り手しかこの箱を開けたことがない。
+lore	Every name but hers has been crossed out.	彼女の名前以外はどの名前も線で消されている。
+lore	All the pages except the last are missing.	最後のページ以外はどのページもなくなっている。
+lore	This blade cannot cut anything but shadows.	この刃は影しか切れない。
+lore	The key will not turn unless the door is closed.	扉が閉まっていないと鍵は回らない。
+lore	The first key opens the chest and the last the gate.	最初の鍵は宝箱を開け、最後の鍵は門を開ける。
+lore	The queen's ring is silver, the king's gold.	女王の指輪は銀製で、王の指輪は金製だ。
+lore	The first portrait has been stolen, the second has not.	最初の肖像は盗まれているが、2つ目の肖像は盗まれていない。
+lore	The first page has been torn out and the last has too.	最初のページは破り取られ、最後のページも破り取られている。
+lore	The first coin is heavy, the second light, the third lighter still.	最初の硬貨は重く、2枚目は軽く、3枚目はさらに軽い。
+lore	The blade is sharp enough to cut glass, but the tip is dull.	刃はガラスを切れるほど鋭いが、先端は鈍い。
+lore	The last page is so thin that the writing is visible on the back.	最後のページはあまりに薄くて、裏側には文字が見える。
+lore	The names have been scratched out so roughly that the page is torn.	名前はとても乱暴に削り取られていて、ページは破れている。
+effect	When you leave combat, you cannot earn a stack for 8 seconds.	戦闘を離れると、8秒間1スタックを得られない。
+effect	After the effect expires, this effect cannot trigger again for 10 seconds.	効果が切れた後、10秒間この効果が再発動しない。
+effect	You cannot gain stacks unless this effect is active.	この効果が有効でないとスタックを得られない。
+chat	Can we get in before the enemy notices the elder scroll is missing?	星霜の書がなくなっていると敵に気づかれる前に入れるかな？
+chat	Can we get back before they realize that the relic is gone?	遺物がなくなったと気づかれる前に戻れるかな？
+chat	Can we sneak out without them noticing the flag is gone?	旗がなくなったと相手に気づかれずにこっそり抜け出せるかな？

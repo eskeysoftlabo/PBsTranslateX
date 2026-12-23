@@ -1,0 +1,970 @@
+# Cyrodiil only. Place fields are extended at run time by the existing zone dictionary.
+[side:ep] inc [site:roe] from [origin:ash]	[origin:アッシュ砦]から[site:ローベック砦]に[side:パクト]が接近中
+[side:ad] inc [site:bleaks] from [origin:bruma]	[origin:ブルーマの街]から[site:侵入者の基地]に[side:ドミニオン]が接近中
+[side:dc] inc from [origin:chal] to [site:brk]	[origin:チャルマン砦]から[site:ブルーロード砦]に[side:カバナント]が接近中
+[side:blues] inc from [origin:the west] to [site:ales]	[origin:西]から[site:アレスウェル砦]に[side:カバナント]が接近中
+[force:12] [side:reds] inc [site:ash lm] from [origin:nikel]	[origin:ニケリ基地]から[site:アッシュ砦の製材所]に[side:パクト]が[force:12人]接近中
+[force:8+] [side:yellows] inc [site:sej] from [origin:alessia]	[origin:アレッシア砦]から[site:セヤヌス基地]に[side:ドミニオン]が[force:8人以上]接近中
+# @clause presence
+[force:about 20] [side:blue] at [site:chal mine]	[site:チャルマン砦の鉱山]に[side:カバナント]が[force:約20人]
+[force:5-8] [side:red] at [site:ales farm]	[site:アレスウェル砦の農場]に[side:パクト]が[force:5〜8人]
+# @clause movement
+[force:18] [side:yellow] heading to [site:brindle]	[side:ドミニオン]が[force:18人]、[site:ブリンドル砦]に向かっています
+[force:20+] [side:smurfs] heading to [site:roe mine]	[side:カバナント]が[force:20人以上]、[site:ローベック砦の鉱山]に向かっています
+# Correcting the destination
+[force:6] [side:bananas] at [site:nik], not [origin:ash]	[origin:アッシュ砦]ではなく[site:ニケリ基地]に[side:ドミニオン]が[force:6人]います
+[force:10+] [side:tomatoes] at [site:sej], not [origin:chal]	[origin:チャルマン砦]ではなく[site:セヤヌス基地]に[side:パクト]が[force:10人以上]います
+[side:blues] [movement:heading] from [origin:ash] to [site:glade]	[side:カバナント]が[origin:アッシュ砦]から[site:グレイドミスト砦]に[movement:向かっています]
+[side:reds] [movement:riding] from [origin:brk] to [site:drake]	[side:パクト]が[origin:ブルーロード砦]から[site:ドレイクロー砦]に[movement:馬で向かっています]
+[party:large group of] [side:dc] heading from [origin:roe] to [site:ales]	[side:カバナント]の[party:大集団]が[origin:ローベック砦]から[site:アレスウェル砦]に向かっています
+[party:small group of] [side:ad] heading from [origin:sej] to [site:chal]	[side:ドミニオン]の[party:少人数グループ]が[origin:セヤヌス基地]から[site:チャルマン砦]に向かっています
+[side:ep] [band:zerg] heading to [site:brk]	[side:パクト]の[band:大集団]が[site:ブルーロード砦]に向かっています
+[side:ad] [band:ball group] heading to [site:sej]	[side:ドミニオン]の[band:ボールグループ]が[site:セヤヌス基地]に向かっています
+[side:dc] [band:ball grp] heading to [site:nikel]	[side:カバナント]の[band:ボールグループ]が[site:ニケリ基地]に向かっています
+[side:reds] [band:ball] heading to [site:ash]	[side:パクト]の[band:ボールグループ]が[site:アッシュ砦]に向かっています
+[eyes:any eyes on] [site:brk]	[site:ブルーロード砦][eyes:の様子が分かる人いますか]
+[eyes:does anyone have eyes on] [site:roe]	[site:ローベック砦][eyes:の様子が分かる人いますか]
+[eyes:anyone at] [site:ash]	[site:アッシュ砦][eyes:に誰かいますか]
+[eyes:any update on] [site:nik]	[site:ニケリ基地][eyes:の状況に変化はありますか]
+[eyes:what's happening at] [site:chal]	[site:チャルマン砦][eyes:はどうなっていますか]
+[eyes:anyone got eyes on] [site:fare]	[site:フェアユール砦][eyes:の様子が分かる人いますか]
+How many [side:dc] are there	[side:カバナント]は何人いますか
+How many [side:ad] are there	[side:ドミニオン]は何人いますか
+How many [side:ep] at [site:ales]	[site:アレスウェル砦]に[side:パクト]は何人いますか
+How many [side:blues] at [site:sej]	[site:セヤヌス基地]に[side:カバナント]は何人いますか
+# Keep status and possession. No faction is inferred from a change alone.
+[site:ash] [state:is clear now]	[site:アッシュ砦][state:はもう安全です]
+[site:chal] [state:is no longer lit]	[site:チャルマン砦][state:への攻撃は収まりました]
+[site:sej] [state:is still lit]	[site:セヤヌス基地][state:はまだ攻撃されています]
+[site:brk] [state:is under attack]	[site:ブルーロード砦][state:は攻撃を受けています]
+[site:roe] [state:is flagged]	[site:ローベック砦][state:は攻撃を受けています]
+[site:brindle] [state:still flagged]	[site:ブリンドル砦][state:はまだ攻撃されています]
+[site:nikel] [state:clear now]	[site:ニケリ基地][state:はもう安全です]
+[site:roe lm] [state:flipped]	[site:ローベック砦の製材所][state:の支配陣営が変わりました]
+[site:ales farm] [state:still ours]	[site:アレスウェル砦の農場][state:はまだ味方のものです]
+[site:drake] [state:is cut off]	[site:ドレイクロー砦][state:は孤立しています]
+[site:alessia] [state:is safe now]	[site:アレッシア砦][state:はもう安全です]
+[site:roe fd] [state:still up]	[site:ローベック砦の正門][state:はまだ無事です]
+[site:ash mine] [state:is ours again]	[site:アッシュ砦の鉱山][state:は再び味方のものになりました]
+We just lost the [resource:mine] at [site:chal]	[site:チャルマン砦]の[resource:鉱山]を取られたところです
+We just lost the [resource:mill] at [site:brk]	[site:ブルーロード砦]の[resource:製材所]を取られたところです
+[side:ep] took the [resource:farm] too	[side:パクト]に[resource:農場]も取られました
+[side:ad] took the [resource:lm] too	[side:ドミニオン]に[resource:製材所]も取られました
+[side:dc] took the [resource:lumber mill] too	[side:カバナント]に[resource:製材所]も取られました
+[side:reds] just flipped [site:chal farm]	[side:パクト]がたった今[site:チャルマン砦の農場]を占領しました
+[side:blues] just flipped [site:brk]	[side:カバナント]がたった今[site:ブルーロード砦]を占領しました
+[correction:nvm], [signal:false alarm]	[correction:訂正]、[signal:誤報です]
+[correction:my bad], [signal:wrong keep]	[correction:ごめん]、[signal:砦を間違えました]
+[correction:sorry], [signal:they left]	[correction:ごめんなさい]、[signal:敵は撤退しました]
+[correction:never mind], [signal:all clear]	[correction:訂正]、[signal:もう安全です]
+# Port status, directions, and causes. Keep the negative and the source explicit.
+[port:Can't port to] [site:ash]	[site:アッシュ砦][port:にテレポートできません]
+[port:I can't port to] [site:ales]	[site:アレスウェル砦][port:にテレポートできません]
+[port:We can't port to] [site:brk]	[site:ブルーロード砦][port:にテレポートできません]
+[port:Can we still port to] [site:brindle]	[site:ブリンドル砦][port:にまだテレポートできますか]
+[port:Can you port to] [site:chal]	[site:チャルマン砦][port:にテレポートできますか]
+[port:Can we port to] [site:nikel]	[site:ニケリ基地][port:にテレポートできますか]
+[port:We can port to] [site:sej]	[site:セヤヌス基地][port:にテレポートできます]
+[port:I can port to] [site:glade]	[site:グレイドミスト砦][port:にテレポートできます]
+Port to [site:drake] [connection:is back up]	[site:ドレイクロー砦]へのテレポート[connection:が復旧しました]
+Port to [site:ash] [connection:is still cut]	[site:アッシュ砦]へのテレポート[connection:はまだ使えません]
+Port to [site:chal] [connection:back up]	[site:チャルマン砦]へのテレポート[connection:が復旧しました]
+Port to [site:ales] [connection:is cut]	[site:アレスウェル砦]へのテレポート[connection:は使えません]
+Is the port to [site:ash] [access:still cut]	[site:アッシュ砦]へのテレポート[access:はまだ使えませんか]
+Is the port to [site:chal] [access:back up]	[site:チャルマン砦]へのテレポート[access:は復旧しましたか]
+[port:Can't port to] [site:sej], all 3 rss are [side:blue]	資源拠点3か所がすべて[side:カバナント]領なので、[site:セヤヌス基地][port:にテレポートできません]
+[port:We can't port to] [site:ales], all 3 rss are [side:yellow]	資源拠点3か所がすべて[side:ドミニオン]領なので、[site:アレスウェル砦][port:にテレポートできません]
+[ride:I can ride] from [origin:chal] if it is	そうなら[origin:チャルマン砦]から[ride:馬で行けます]
+[ride:I'll ride] from [origin:sej] if it is	そうなら[origin:セヤヌス基地]から[ride:馬で行きます]
+[ride:We can ride] from [origin:brk] to [site:chal]	[origin:ブルーロード砦]から[site:チャルマン砦]まで[ride:馬で行けます]
+[ride:I'm riding] from [origin:ash] to [site:nik]	[origin:アッシュ砦]から[site:ニケリ基地]まで[ride:馬で移動中です]
+Ride from [origin:chal] and meet us at the [resource:mine]	[origin:チャルマン砦]から馬で来て[resource:鉱山]で合流してください
+Ride from [origin:nik] and meet us at the [resource:mill]	[origin:ニケリ基地]から馬で来て[resource:製材所]で合流してください
+[meet:regroup at] [site:roe] instead	代わりに[site:ローベック砦]で[meet:再集合しましょう]
+[meet:meet at] [site:brk farm] instead	代わりに[site:ブルーロード砦の農場]で[meet:合流しましょう]
+Otherwise [meet:regroup at] [site:sej]	そうでなければ[site:セヤヌス基地]で[meet:再集合しましょう]
+Otherwise [meet:meet at] [site:ales]	そうでなければ[site:アレスウェル砦]で[meet:合流しましょう]
+[meet:group up at] [site:ash mine]	[site:アッシュ砦の鉱山]で[meet:集合しましょう]
+[meet:meet us at] [site:brindle]	[site:ブリンドル砦]で[meet:合流してください]
+[meet:wait for us at] [site:alessia bridge]	[site:アレッシア橋]で[meet:私たちを待ってください]
+If we lose the [resource:farm] at [site:ales] too, [consequence:we won't be able to port back]	[site:アレスウェル砦]の[resource:農場]まで取られると、[consequence:テレポートで戻れません]
+If we lose the [resource:mine] at [site:chal] too, [consequence:we'll be cut off]	[site:チャルマン砦]の[resource:鉱山]まで取られると、[consequence:孤立してしまいます]
+[consequence:We won't be able to port back] until [restore:we get a resource back]	[restore:資源拠点を1つ取り返す]まで[consequence:テレポートで戻れません]
+[consequence:We can't port back] until [restore:the keep is clear]	[restore:砦が安全になる]まで[consequence:テレポートで戻れません]
+[consequence:We can't port in] until [restore:we get the farm back]	[restore:農場を取り返す]まで[consequence:テレポートで入れません]
+[consequence:You can't port back] until [restore:we take a resource back]	[restore:資源拠点を1つ取り返す]まで[consequence:テレポートで戻れません]
+# Group calls and chats that can also occur as two short sentences.
+[call:Where's crown headed], [follow:I'm on my way]	[call:リーダーはどこに向かっていますか]。[follow:今向かっています]
+[call:Where's crown], [follow:I'm still stuck in a loading screen]	[call:リーダーはどこにいますか]。[follow:まだロード画面から進めません]
+[call:Where is crown going], [follow:I got disconnected]	[call:リーダーはどこに向かっていますか]。[follow:切断されました]
+[call:Can we port there now], [follow:I'm still at the gate]	[call:もうそこにテレポートできますか]。[follow:まだ門にいます]
+[call:Port is back up], [follow:no need to ride anymore]	[call:テレポートが復旧しました]。[follow:もう馬で行く必要はありません]
+[call:Camp is down], [follow:wait for a rez]	[call:前線キャンプは使えません]。[follow:蘇生を待ってください]
+[call:FC down], [follow:don't release yet]	[call:前線キャンプは使えません]。[follow:まだ復活地点に戻らないでください]
+[call:Don't release yet], [follow:I can rez you]	[call:まだ復活地点に戻らないでください]。[follow:私が蘇生できます]
+[call:Don't release], [follow:rez incoming]	[call:復活地点に戻らないでください]。[follow:今から蘇生します]
+[call:Camp is up], [follow:rez at camp pls]	[call:前線キャンプが出ています]。[follow:キャンプで復活してください]
+[call:FC up], [follow:rez at camp]	[call:前線キャンプが出ています]。[follow:キャンプで復活してください]
+[call:Stay on crown], [follow:don't chase]	[call:リーダーから離れないでください]。[follow:深追いしないでください]
+[call:Stack on crown], [follow:wait for the rest of the group]	[call:リーダーのところに集まってください]。[follow:残りのメンバーを待ってください]
+[call:Follow crown], [follow:don't split up]	[call:リーダーについていってください]。[follow:ばらけないでください]
+[call:Back to crown], [follow:we're outnumbered]	[call:リーダーのところに戻ってください]。[follow:こちらが数で負けています]
+[call:Need help asap], [follow:we're losing the keep]	[call:至急応援お願いします]。[follow:砦を取られそうです]
+[call:Need more people], [follow:we're losing the fight]	[call:もっと人数が必要です]。[follow:こちらが劣勢です]
+[call:Who has our scroll], [follow:I lost sight of the runner]	[call:こちらの星霜の書を持っているのは誰ですか]。[follow:運び手を見失いました]
+[call:Our scroll is back at the temple], [follow:thanks for the escort]	[call:こちらの星霜の書は神殿に戻りました]。[follow:護衛ありがとう]
+[call:Where's the scroll], [follow:I can't see it on the map]	[call:星霜の書はどこですか]。[follow:マップに表示されません]
+[call:Who's got the scroll], [follow:I lost track of it]	[call:星霜の書を持っているのは誰ですか]。[follow:見失いました]
+[call:Wait for crown before you go in], [reason:we're still waiting for people]	[reason:まだメンバーを待っている]ので、[call:中に入る前にリーダーを待ってください]
+[call:Don't go in yet], [reason:we're still missing half the group]	[reason:まだグループの半分が来ていない]ので、[call:まだ中に入らないでください]
+[call:Wait for crown], [reason:we're still regrouping]	[reason:まだ再集合しているところな]ので、[call:リーダーを待ってください]
+Stay on crown and don't chase them to the [resource:mine]	リーダーから離れず、[resource:鉱山]まで深追いしないでください
+Stay on crown and don't chase them to the [resource:mill]	リーダーから離れず、[resource:製材所]まで深追いしないでください
+[camp:FC up] [direction:north] of [site:ash]	[site:アッシュ砦]の[direction:北]に[camp:前線キャンプが出ています]
+[camp:camp up] [direction:south] of [site:glade]	[site:グレイドミスト砦]の[direction:南]に[camp:前線キャンプが建っています]
+[camp:need a camp] [direction:west] of [site:chal]	[site:チャルマン砦]の[direction:西]に[camp:前線キャンプが必要です]
+[camp:need fc] [direction:east] of [site:roe]	[site:ローベック砦]の[direction:東]に[camp:前線キャンプが必要です]
+Last seen at [origin:ash] heading towards [site:glade]	最後に確認したのは[origin:アッシュ砦]で、[site:グレイドミスト砦]に向かっていました
+Last seen at [origin:nikel] heading towards [site:roe]	最後に確認したのは[origin:ニケリ基地]で、[site:ローベック砦]に向かっていました
+[carrier:scroll runner] just passed [origin:chal] on the way to [site:brk]	[carrier:星霜の書の運び手]が[site:ブルーロード砦]に向かう途中で[origin:チャルマン砦]を通過したところです
+[carrier:our scroll runner] just passed [origin:sej] on the way to [site:fare]	[carrier:味方の星霜の書の運び手]が[site:フェアユール砦]に向かう途中で[origin:セヤヌス基地]を通過したところです
+[carrier:scroll] heading from [origin:brk] to [site:drake]	[carrier:星霜の書]が[origin:ブルーロード砦]から[site:ドレイクロー砦]に向かっています
+[carrier:our scroll] heading from [origin:bruma] to [site:ales]	[carrier:こちらの星霜の書]が[origin:ブルーマの街]から[site:アレスウェル砦]に向かっています
+Don't leave until [tick:we get the def tick], then [route:regroup at] [site:chal]	[tick:防衛ティックが入る]まで離れず、そのあと[site:チャルマン砦]で[route:再集合してください]
+Don't leave until [tick:we get the tick], then [route:meet at] [site:sej]	[tick:ティックが入る]まで離れず、そのあと[site:セヤヌス基地]で[route:合流してください]
+Don't leave until [tick:we get the defense tick], then follow crown to [site:drake]	[tick:防衛ティックが入る]まで離れず、そのあとリーダーについて[site:ドレイクロー砦]へ向かってください
+Don't leave until [tick:the tick comes in], then follow crown to [site:nikel]	[tick:ティックが入る]まで離れず、そのあとリーダーについて[site:ニケリ基地]へ向かってください
+By the time we got to [site:brk], [past:the fight was already over]	[site:ブルーロード砦]に着いた頃には、[past:もう戦闘は終わっていました]
+By the time we got to [site:ash], [past:they were already gone]	[site:アッシュ砦]に着いた頃には、[past:敵はもういなくなっていました]
+By the time we got to [site:roe], [past:the keep had already flipped]	[site:ローベック砦]に着いた頃には、[past:もう砦の支配陣営が変わっていました]
+# Corrections, paired resources, scrolls, and alternative routes.
+[side:ep] [band:ball group] moving from [origin:chal] to [site:ash]	[side:パクト]の[band:ボールグループ]が[origin:チャルマン砦]から[site:アッシュ砦]に移動中です
+[side:yellow] [band:zerg] moving from [origin:brindle] to [site:nik]	[side:ドミニオン]の[band:大集団]が[origin:ブリンドル砦]から[site:ニケリ基地]に移動中です
+[side:ad] inc [site:brk] from [origin:chal], not [wrong:sej]	[wrong:セヤヌス基地]ではなく[origin:チャルマン砦]から[site:ブルーロード砦]に[side:ドミニオン]が接近中です
+[side:reds] inc [site:drake] from [origin:brk], not [wrong:alessia]	[wrong:アレッシア砦]ではなく[origin:ブルーロード砦]から[site:ドレイクロー砦]に[side:パクト]が接近中です
+Any [side:blues] left at [site:chal] or is it clear	[site:チャルマン砦]にまだ[side:カバナント]がいますか？もう安全ですか
+Any [side:yellows] left at [site:bruma] or is it clear	[site:ブルーマの街]にまだ[side:ドミニオン]がいますか？もう安全ですか
+[correction:nvm] not [other:ad], it's [side:ep]	[correction:訂正]、[other:ドミニオン]ではなく[side:パクト]です
+[correction:sorry] not [other:ep], it's [side:dc]	[correction:ごめんなさい]、[other:パクト]ではなく[side:カバナント]です
+[site:chal] [state:is flagged again]	[site:チャルマン砦][state:がまた攻撃されています]
+[site:brk] [state:lit again]	[site:ブルーロード砦][state:がまた攻撃されています]
+[site:ash] [state:unflagged]	[site:アッシュ砦][state:への攻撃は収まりました]
+[site:roe] [state:still cut]	[site:ローベック砦][state:はまだ孤立しています]
+We still own the [resource:mine], but we lost the [lost:farm] and the [second:mill]	[resource:鉱山]はまだ味方のものですが、[lost:農場]と[second:製材所]は取られました
+We still own the [resource:mill], but we lost the [lost:mine] and the [second:farm]	[resource:製材所]はまだ味方のものですが、[lost:鉱山]と[second:農場]は取られました
+[side:ep] picked up [carrier:our scroll] at [origin:ash] and is heading to [site:chal]	[side:パクト]が[origin:アッシュ砦]で[carrier:こちらの星霜の書]を拾い、[site:チャルマン砦]に向かっています
+[side:dc] picked up [carrier:the scroll] at [origin:sej] and is heading to [site:nik]	[side:カバナント]が[origin:セヤヌス基地]で[carrier:星霜の書]を拾い、[site:ニケリ基地]に向かっています
+[travel:ride from] [origin:nik] instead	代わりに[origin:ニケリ基地]から[travel:馬で来てください]
+[travel:we'll have to ride from] [origin:chal] instead	代わりに[origin:チャルマン砦]から[travel:馬で行くしかありません]
+[travel:I'll ride from] [origin:ash]	[origin:アッシュ砦]から[travel:馬で行きます]
+[travel:we can ride from] [origin:ales]	[origin:アレスウェル砦]から[travel:馬で行けます]
+Any camps up near [site:brk]	[site:ブルーロード砦]の近くに使える前線キャンプはありますか
+Any camps up near [site:brindle]	[site:ブリンドル砦]の近くに使える前線キャンプはありますか
+[camp:FC up] near [site:sej]	[site:セヤヌス基地]の近くに[camp:前線キャンプが出ています]
+[camp:need a camp] near [site:bruma]	[site:ブルーマの街]の近くに[camp:前線キャンプが必要です]
+[call:Can anyone confirm how many are there], [follow:I can't see them]	[call:現地の敵の人数を確認できる人はいますか]。[follow:敵が見えません]
+[call:They're gone], [follow:need numbers]	[call:敵はいなくなりました]。[follow:もっと人数が必要です]
+[call:Is it clear], [follow:I don't see anyone]	[call:もう安全ですか]。[follow:誰も見当たりません]
+[call:I got stuck], [follow:don't wait for me]	[call:動けなくなりました]。[follow:私を待たないでください]
+# Campaign, group and queue shorthand. "dc" as an alliance is separate from a disconnect.
+LFG [campaign:gh] [side:ad], [offering:can heal]	[campaign:グレイホスト]の[side:ドミニオン]でグループを探しています。[offering:ヒーラーを出せます]
+LFG [campaign:br] [side:dc], [offering:can heal or dps]	[campaign:ブラックリーチ]の[side:カバナント]でグループを探しています。[offering:ヒーラーかDPSを出せます]
+LFG [campaign:rw] [side:ep], [offering:can dps]	[campaign:レイヴンウォッチ]の[side:パクト]でグループを探しています。[offering:DPSを出せます]
+LFG [campaign:grey host] [side:dc], [offering:can bring heals]	[campaign:グレイホスト]の[side:カバナント]でグループを探しています。[offering:ヒーラーを出せます]
+Anyone running a group in [campaign:gray host]	[campaign:グレイホスト]でグループを組んでいる人いますか
+Anyone running a group in [campaign:blackreach]	[campaign:ブラックリーチ]でグループを組んでいる人いますか
+LFG [side:ep] [campaign:greyhost]	[campaign:グレイホスト]の[side:パクト]でグループを探しています
+LFG [side:ad] [campaign:ravenwatch]	[campaign:レイヴンウォッチ]の[side:ドミニオン]でグループを探しています
+LFG [campaign:gh] [side:dc]	[campaign:グレイホスト]の[side:カバナント]でグループを探しています
+LFG [campaign:br] [side:ad]	[campaign:ブラックリーチ]の[side:ドミニオン]でグループを探しています
+[call:I can bring a healer], [follow:inv if needed]	[call:ヒーラーを出せます]。[follow:必要なら招待してください]
+[call:I can bring a tank], [follow:inv if you need one]	[call:タンクを出せます]。[follow:必要なら招待してください]
+[call:got dc'd again], [follow:can someone reinvite me]	[call:また回線が切れました]。[follow:誰か再招待してもらえますか]
+[call:got disconnected], [follow:can someone reinv me when I'm back]	[call:回線が切れました]。[follow:戻ったら誰か再招待してもらえますか]
+[call:did anyone else miss the def tick], [follow:I got no AP]	[call:ほかにも防衛ティックをもらえなかった人いますか]。[follow:同盟ポイントが入りませんでした]
+[call:thanks for the group], [follow:gonna log after this fight]	[call:グループありがとう]。[follow:この戦闘が終わったらログアウトします]
+[call:ty for group], [follow:gonna log after the next tick]	[call:グループありがとう]。[follow:次のティックが入ったらログアウトします]
+[call:thanks for the invite], [follow:still in queue]	[call:招待ありがとう]。[follow:まだ入場待ちです]
+[call:still in q], [follow:I'll catch up when I get in]	[call:まだ入場待ちです]。[follow:入れたら追いつきます]
+Still in q for [campaign:br], [num:22] ahead of me	まだ[campaign:ブラックリーチ]の入場待ちです。前に[num:22]人います
+Still in q for [campaign:gh], [num:36] ahead of me	まだ[campaign:グレイホスト]の入場待ちです。前に[num:36]人います
+I'm on cooldown for [num:5] mins	私はあと[num:5]分クールダウン中です
+I'm on cooldown for [num:3] mins	私はあと[num:3]分クールダウン中です
+# Follow-ups, changes of leader, queue size, and ambiguous destinations.
+Can anyone confirm if [site:sej] is [status:still flagged]	[site:セヤヌス基地]が[status:まだ攻撃されている]か確認できる人はいますか
+Can anyone confirm if [site:chal] is [status:clear]	[site:チャルマン砦]が[status:安全になった]か確認できる人はいますか
+Can anyone confirm if [site:drake] is [status:still lit]	[site:ドレイクロー砦]が[status:まだ攻撃されている]か確認できる人はいますか
+Can anyone confirm if [site:nik] is [status:cut off]	[site:ニケリ基地]が[status:孤立している]か確認できる人はいますか
+No port to [site:roe] atm	今は[site:ローベック砦]にテレポートできません
+No port to [site:brk] atm	今は[site:ブルーロード砦]にテレポートできません
+Wait for [bonus:tick] then port to [site:brk]	[bonus:ティック]が入るのを待ってから[site:ブルーロード砦]にテレポートしてください
+Wait for [bonus:the def tick] then port to [site:sej]	[bonus:防衛ティック]が入るのを待ってから[site:セヤヌス基地]にテレポートしてください
+Wait for [bonus:the tick] then port to [site:ash]	[bonus:ティック]が入るのを待ってから[site:アッシュ砦]にテレポートしてください
+Wait for [bonus:dtick] then port to [site:ales]	[bonus:防衛ティック]が入るのを待ってから[site:アレスウェル砦]にテレポートしてください
+[call:crown dc'd], [follow:who has lead now]	[call:リーダーの回線が切れました]。[follow:今のリーダーは誰ですか]
+[call:crown disconnected], [follow:pass lead pls]	[call:リーダーの回線が切れました]。[follow:リーダーを交代してください]
+[call:crown crashed], [follow:wait here pls]	[call:リーダーのゲームが落ちました]。[follow:ここで待ってください]
+[call:pass crown pls], [follow:my group is full]	[call:リーダーを交代してください]。[follow:私のグループは満員です]
+[call:any groups going], [follow:need an invite]	[call:活動中のグループはありますか]。[follow:招待お願いします]
+[call:need help now], [follow:they're on both flags]	[call:今すぐ応援お願いします]。[follow:両方の旗に敵がいます]
+[call:where's the fight], [follow:just got in]	[call:今どこで戦っていますか]。[follow:今入れました]
+[call:anyone need a rez], [follow:I have a camp]	[call:蘇生が必要な人はいますか]。[follow:前線キャンプを持っています]
+[call:how much AP did you get from that tick], [follow:I missed it]	[call:さっきのティックで同盟ポイントはいくら入りましたか]。[follow:私はもらい損ねました]
+[call:anyone get the tick], [follow:I didn't get any AP]	[call:ティックが入った人いますか]。[follow:同盟ポイントが入りませんでした]
+I was [before:following crown] but [delay:got disconnected]	[before:リーダーについていっていた]のですが、[delay:回線が切れました]
+I was [before:heading back] but [delay:got stuck in a load screen]	[before:戻っている途中だった]のですが、[delay:ロード画面から進めなくなりました]
+I was [before:riding to the keep] but [delay:got stuck in a loading screen]	[before:砦へ馬で向かっていた]のですが、[delay:ロード画面から進めなくなりました]
+I was [before:waiting for the tick] but [delay:got kicked]	[before:ティックを待っていた]のですが、[delay:接続が切れました]
+[campaign:br] queue is [num:15]	[campaign:ブラックリーチ]は[num:15]人待ちです
+[campaign:greyhost] queue is [num:65]	[campaign:グレイホスト]は[num:65]人待ちです
+Are we going to [site:drake] or [wrong:brk]	行き先は[site:ドレイクロー砦]と[wrong:ブルーロード砦]のどちらですか
+Are we going to [site:nik] or [wrong:chal]	行き先は[site:ニケリ基地]と[wrong:チャルマン砦]のどちらですか
+[leader:Crown] is heading to [site:chal mine]	[leader:リーダー]は[site:チャルマン砦の鉱山]に向かっています
+[leader:Our group] is heading to [site:ash farm]	[leader:こちらのグループ]は[site:アッシュ砦の農場]に向かっています
+[leader:The group] is heading to [site:ales]	[leader:グループ]は[site:アレスウェル砦]に向かっています
+Anyone need a rez at [site:chal]	[site:チャルマン砦]で蘇生が必要な人はいますか
+Anyone need a rez at [site:glade]	[site:グレイドミスト砦]で蘇生が必要な人はいますか
+# Group counts differ from player counts. Keep condition, subject and number separate.
+[site:chal] [alarm:ua] [force:15] [side:ep]	[site:チャルマン砦]が[side:パクト][force:15人]に[alarm:攻撃されています]
+[site:sej] [alarm:lit] [force:8+] [side:dc]	[site:セヤヌス基地]が[side:カバナント][force:8人以上]に[alarm:攻撃されています]
+[site:ash] [alarm:flagged] [force:10-12] [side:blues]	[site:アッシュ砦]が[side:カバナント][force:10〜12人]に[alarm:攻撃されています]
+[site:nik] [alarm:under attack by] [force:about 25] [side:ad]	[site:ニケリ基地]が[side:ドミニオン][force:約25人]に[alarm:攻撃されています]
+[force:4] [side:reds] near [site:brk farm]	[site:ブルーロード砦の農場]付近に[side:パクト]が[force:4人]
+[force:16+] [side:ad] near [site:glade]	[site:グレイドミスト砦]付近に[side:ドミニオン]が[force:16人以上]
+We have [num:3] groups at [site:brk]	[site:ブルーロード砦]に味方が[num:3]グループいます
+We have [num:2] groups at [site:fare]	[site:フェアユール砦]に味方が[num:2]グループいます
+[num:2] groups of [side:yellows] at [site:roe]	[site:ローベック砦]に[side:ドミニオン]が[num:2]グループいます
+[num:4] groups of [side:reds] at [site:brk]	[site:ブルーロード砦]に[side:パクト]が[num:4]グループいます
+[side:blue] took all three resources at [site:ash]	[side:カバナント]が[site:アッシュ砦]の資源拠点を3か所とも取りました
+[side:ep] took all three resources at [site:fare]	[side:パクト]が[site:フェアユール砦]の資源拠点を3か所とも取りました
+[site:brindle] [state:flagged]	[site:ブリンドル砦][state:が攻撃されています]
+[site:drake] [state:cut off]	[site:ドレイクロー砦][state:は孤立しています]
+[call:can't port], [follow:I'll ride]	[call:テレポートできません]。[follow:馬で行きます]
+[call:port is cut], [follow:we have to ride]	[call:テレポートは使えません]。[follow:馬で行くしかありません]
+[call:camp down], [follow:don't release]	[call:前線キャンプは使えません]。[follow:復活地点に戻らないでください]
+[call:lead dc'd], [follow:can someone pass lead]	[call:リーダーの回線が切れました]。[follow:誰かリーダーを交代してもらえますか]
+[call:wait for me], [follow:still in loading screen]	[call:私を待ってください]。[follow:まだロード画面から進めません]
+[call:I'm on my way], [follow:hold on]	[call:今向かっています]。[follow:少し待ってください]
+Is there a camp up at [site:roe]	[site:ローベック砦]に使える前線キャンプはありますか
+Is there a camp up at [site:chal]	[site:チャルマン砦]に使える前線キャンプはありますか
+No camp at [site:chal]	[site:チャルマン砦]に前線キャンプはありません
+No camp at [site:brk]	[site:ブルーロード砦]に前線キャンプはありません
+[carrier:Scroll] heading [direction:east]	[carrier:星霜の書]が[direction:東]に向かっています
+[carrier:Our scroll runner] heading [direction:north]	[carrier:味方の星霜の書の運び手]が[direction:北]に向かっています
+[side:ad] heading [direction:west] with [carrier:scroll]	[side:ドミニオン]が[carrier:星霜の書]を持って[direction:西]に向かっています
+[side:ep] heading [direction:south] with [carrier:our scroll]	[side:パクト]が[carrier:こちらの星霜の書]を持って[direction:南]に向かっています
+[locate:any eyes on] [carrier:the scroll]	[carrier:星霜の書]の位置[locate:が分かる人いますか]
+[locate:anyone got eyes on] [carrier:our scroll runner]	[carrier:味方の星霜の書の運び手]の位置[locate:が分かる人いますか]
+LFG [side:ad] [campaign:br] [offering:can heal]	[campaign:ブラックリーチ]の[side:ドミニオン]でグループを探しています。[offering:ヒーラーを出せます]
+LFG [side:dc] [campaign:gh] [offering:can tank]	[campaign:グレイホスト]の[side:カバナント]でグループを探しています。[offering:タンクを出せます]
+Any groups in [campaign:rw]	[campaign:レイヴンウォッチ]で活動中のグループはありますか
+Any groups in [campaign:grayhost]	[campaign:グレイホスト]で活動中のグループはありますか
+[dropped:DC'd], [queue:back in queue]	[dropped:回線が切れて]、[queue:また入場待ちです]
+[dropped:crashed], [queue:back in q]	[dropped:ゲームが落ちて]、[queue:また入場待ちです]
+[dropped:got dc'd], [queue:back in the queue]	[dropped:回線が切れて]、[queue:また入場待ちです]
+[share:anyone able to share] the [quest:scout quest]	[quest:偵察クエスト]を[share:共有できる人いますか]
+[share:can anyone share] the [quest:kill quest]	[quest:討伐クエスト]を[share:共有できる人いますか]
+[share:can someone share] the [quest:scroll quest]	[quest:星霜の書のクエスト]を[share:誰か共有してもらえますか]
+[share:anyone have] the [quest:scouting quest]	[quest:偵察クエスト]を[share:持っている人いますか]
+[share:anyone got] the [quest:daily]	[quest:デイリークエスト]を[share:持っている人いますか]
+# More than one group, queue abbreviations, abbreviated status questions.
+[force:8] [side:dc] and [secondforce:12] [other:ad] at [site:brk]	[site:ブルーロード砦]に[side:カバナント]が[force:8人]、[other:ドミニオン]が[secondforce:12人]
+[force:15+] [side:ep] and [secondforce:5] [other:dc] at [site:ash]	[site:アッシュ砦]に[side:パクト]が[force:15人以上]、[other:カバナント]が[secondforce:5人]
+[campaign:gh] q [num:9]	[campaign:グレイホスト]は[num:9]人待ちです
+[campaign:br] q [num:27]	[campaign:ブラックリーチ]は[num:27]人待ちです
+LFG [side:ad] [campaign:gh], [offering:can dps]	[campaign:グレイホスト]の[side:ドミニオン]でグループを探しています。[offering:DPSを出せます]
+LFG [side:ep] [campaign:br], [offering:can tank or heal]	[campaign:ブラックリーチ]の[side:パクト]でグループを探しています。[offering:タンクかヒーラーを出せます]
+LFG [campaign:gh] [side:ad] [offering:can heal or dps]	[campaign:グレイホスト]の[side:ドミニオン]でグループを探しています。[offering:ヒーラーかDPSを出せます]
+LFG [campaign:br] [side:ep] [offering:can heal]	[campaign:ブラックリーチ]の[side:パクト]でグループを探しています。[offering:ヒーラーを出せます]
+[eyes:is port up at] [site:sej]	[site:セヤヌス基地][eyes:へのテレポートは使えますか]
+[eyes:is there a port to] [site:chal]	[site:チャルマン砦][eyes:にテレポートできますか]
+[eyes:can we get a camp at] [site:brk]	[site:ブルーロード砦][eyes:に前線キャンプを出してもらえますか]
+[eyes:need help at] [site:ash mine]	[site:アッシュ砦の鉱山][eyes:に応援お願いします]
+[call:crown down], [follow:rez pls]	[call:リーダーが倒れました]。[follow:蘇生お願いします]
+[call:don't chase], [follow:stay with crown]	[call:深追いしないでください]。[follow:リーダーから離れないでください]
+[call:need help], [follow:more incoming]	[call:応援お願いします]。[follow:さらに敵が接近中です]
+[call:who has lead], [follow:pass crown please]	[call:リーダーは誰ですか]。[follow:リーダーを交代してください]
+[correction:nvm] [signal:wrong keep]	[correction:訂正]、[signal:砦を間違えました]
+[correction:my bad] [signal:wrong faction]	[correction:ごめん]、[signal:陣営を間違えました]
+# Approximate counts and passing a landmark
+[force:a dozen] [side:blues] just rode past [site:sej]	[side:カバナント]が[force:12人]馬で[site:セヤヌス基地]を通り過ぎたところです
+[force:half a dozen] [side:ad] just rode past [site:ash]	[side:ドミニオン]が[force:6人]馬で[site:アッシュ砦]を通り過ぎたところです
+[force:maybe a dozen] [side:ep] just rode past [site:the mine]	[side:パクト]が[force:十数人ほど]馬で[site:鉱山]を通り過ぎたところです
+[force:a few] [side:reds] just ran past [site:brk]	[side:パクト]が[force:数人]、[site:ブルーロード砦]を走って通り過ぎたところです
+[force:several] [side:yellows] just ran past [site:ales]	[side:ドミニオン]が[force:数人]、[site:アレスウェル砦]を走って通り過ぎたところです
+[force:a couple of] [side:reds] just passed [site:roe fd]	[side:パクト]が[force:2人][site:ローベック砦の正門]を通過したところです
+[force:two dozen] [side:blues] just passed [site:sej]	[side:カバナント]が[force:24人][site:セヤヌス基地]を通過したところです
+[force:a handful of] [side:reds] [passing:riding past] [site:nikel]	[side:パクト]が[force:数人]、[passing:馬で][site:ニケリ基地]を通り過ぎています
+[force:a dozen or so] [side:yellows] [passing:running past] [site:bruma]	[side:ドミニオン]が[force:約12人]、[passing:走って][site:ブルーマの街]を通り過ぎています
+[force:about a dozen] [side:dc] [passing:are riding past] [site:ash]	[side:カバナント]が[force:約12人]、[passing:馬で][site:アッシュ砦]を通り過ぎています
+[force:around a dozen] [side:ep] [passing:are running past] [site:roe]	[side:パクト]が[force:約12人]、[passing:走って][site:ローベック砦]を通り過ぎています
+[force:roughly a dozen] [side:dc] [passing:are riding past] [site:sej]	[side:カバナント]が[force:約12人]、[passing:馬で][site:セヤヌス基地]を通り過ぎています
+[force:maybe half a dozen] [side:ep] [passing:riding past] [site:brk]	[side:パクト]が[force:6人ほど]、[passing:馬で][site:ブルーロード砦]を通り過ぎています
+[force:a couple] [side:dc] [passing:running past] [site:bleaks]	[side:カバナント]が[force:2人]、[passing:走って][site:侵入者の基地]を通り過ぎています
+[uncertain:Not sure how many] and [missing:we need help]	[uncertain:正確な人数は分かりませんが]、[missing:応援が必要です]
+[uncertain:Idk how many] and [missing:we're outnumbered]	[uncertain:正確な人数は分かりませんが]、[missing:こちらが数で負けています]
+[uncertain:Can't tell how many] and [missing:we need more people]	[uncertain:正確な人数は分かりませんが]、[missing:もっと人手が必要です]
+[uncertain:I'm not sure how many] and [missing:we need help]	[uncertain:正確な人数は分かりませんが]、[missing:応援が必要です]
+# Resource ownership and changes of control
+# @clause control
+[site:the mine] is [side:red] again	[site:鉱山]は[side:パクト]領に戻りました
+[site:roe farm] is [side:blue] again	[site:ローベック砦の農場]は[side:カバナント]領に戻りました
+[site:the farm] is still [side:red]	[site:農場]はまだ[side:パクト]領です
+[site:brk mill] is still [side:blue]	[site:ブルーロード砦の製材所]はまだ[side:カバナント]領です
+[site:ash lm] [side:yellow] again	[site:アッシュ砦の製材所]は[side:ドミニオン]領に戻りました
+[site:bruma] [side:red] again	[site:ブルーマの街]は[side:パクト]領に戻りました
+[site:farm] still [side:blue]	[site:農場]はまだ[side:カバナント]領です
+[site:ash mine] still [side:yellow]	[site:アッシュ砦の鉱山]はまだ[side:ドミニオン]領です
+[remaining:the other two resources] are still [side:yellow]	[remaining:ほかの資源拠点2か所]はまだ[side:ドミニオン]領です
+[remaining:both of the other resources] are still [side:blue]	[remaining:ほかの資源拠点2か所]はまだ[side:カバナント]領です
+[remaining:the other two] are still [side:red]	[remaining:ほかの資源拠点2か所]はまだ[side:パクト]領です
+[remaining:both other resources] are still [side:blue]	[remaining:ほかの資源拠点2か所]はまだ[side:カバナント]領です
+[remaining:the other 2 rss] are still [side:blue]	[remaining:ほかの資源拠点2か所]はまだ[side:カバナント]領です
+[remaining:other 2 rss] still [side:blue]	[remaining:ほかの資源拠点2か所]はまだ[side:カバナント]領です
+[remaining:other two] still [side:red]	[remaining:ほかの資源拠点2か所]はまだ[side:パクト]領です
+[remaining:other 2] still [side:yellow]	[remaining:ほかの資源拠点2か所]はまだ[side:ドミニオン]領です
+The [resource:mill] and [second:mine] are still [side:blue]	[resource:製材所]と[second:鉱山]はまだ[side:カバナント]領です
+The [resource:farm] and [second:lm] are still [side:yellow]	[resource:農場]と[second:製材所]はまだ[side:ドミニオン]領です
+The [resource:mine] at [site:roe] is still [side:yellow]	[site:ローベック砦]の[resource:鉱山]はまだ[side:ドミニオン]領です
+The [resource:mill] at [site:ash] is still [side:red]	[site:アッシュ砦]の[resource:製材所]はまだ[side:パクト]領です
+All [three:three resources] at [site:ash] are [side:blue] again	[site:アッシュ砦]の[three:資源拠点3か所すべて]が[side:カバナント]領に戻りました
+All [three:3 rss] at [site:brk] are [side:yellow] again	[site:ブルーロード砦]の[three:資源拠点3か所すべて]が[side:ドミニオン]領に戻りました
+# Relative positions can include a named outpost, an objective or two landmarks
+Is [fieldcamp:the camp] still up [vicinity:near nikel]	[vicinity:ニケリ基地付近]の[fieldcamp:前線キャンプ]はまだ使えますか
+Is [fieldcamp:the fc] still up [vicinity:north of sej]	[vicinity:セヤヌス基地の北]の[fieldcamp:前線キャンプ]はまだ使えますか
+Is there still a [fieldcamp:camp] [vicinity:by roe]	[vicinity:ローベック砦付近]にまだ[fieldcamp:前線キャンプ]はありますか
+Is there still a [fieldcamp:forward camp] [vicinity:south of ales]	[vicinity:アレスウェル砦の南]にまだ[fieldcamp:前線キャンプ]はありますか
+[fieldcamp:the camp] [vicinity:south of ash] [availability:is down]	[vicinity:アッシュ砦の南]の[fieldcamp:前線キャンプ][availability:は使えなくなりました]
+[fieldcamp:fc] [vicinity:near roe] [availability:down]	[vicinity:ローベック砦付近]の[fieldcamp:前線キャンプ][availability:は使えなくなりました]
+[fieldcamp:the camp] [vicinity:west of bruma] [availability:went down]	[vicinity:ブルーマの街の西]の[fieldcamp:前線キャンプ][availability:は使えなくなりました]
+[fieldcamp:the fc] [vicinity:east of fare] [availability:is still up]	[vicinity:フェアユール砦の東]の[fieldcamp:前線キャンプ][availability:はまだ使えます]
+[fieldcamp:camp] [vicinity:at the farm] [availability:still up]	[vicinity:農場]の[fieldcamp:前線キャンプ][availability:はまだ使えます]
+[fieldcamp:fc] [vicinity:by brk] [availability:back up]	[vicinity:ブルーロード砦付近]の[fieldcamp:前線キャンプ][availability:がまた使えるようになりました]
+[fieldcamp:camp] [vicinity:at ash] [availability:is back up]	[vicinity:アッシュ砦]の[fieldcamp:前線キャンプ][availability:がまた使えるようになりました]
+[fieldcamp:camp] [vicinity:by the farm] [availability:just went down]	[vicinity:農場付近]の[fieldcamp:前線キャンプ][availability:はたった今使えなくなりました]
+Is [fieldcamp:the fc] still up or [alternative:did it go down]	[fieldcamp:前線キャンプ]はまだ使えますか？[alternative:もう使えなくなりましたか]
+Is [fieldcamp:the camp] still up or [alternative:is it down]	[fieldcamp:前線キャンプ]はまだ使えますか？[alternative:もう使えなくなりましたか]
+Is [fieldcamp:the camp] still up or [alternative:is it gone]	[fieldcamp:前線キャンプ]はまだ使えますか？[alternative:もうなくなりましたか]
+Is [fieldcamp:camp] [vicinity:at glade] still up or [alternative:is it gone]	[vicinity:グレイドミスト砦]の[fieldcamp:前線キャンプ]はまだ使えますか？[alternative:もうなくなりましたか]
+Is [fieldcamp:the camp] [vicinity:north of chal] still up or [alternative:did it go down]	[vicinity:チャルマン砦の北]の[fieldcamp:前線キャンプ]はまだ使えますか？[alternative:もう使えなくなりましたか]
+[call:camp down], [follow:need another camp]	[call:前線キャンプは使えません]。[follow:新しい前線キャンプが必要です]
+[call:fc down], [follow:need another fc]	[call:前線キャンプは使えません]。[follow:新しい前線キャンプが必要です]
+# Scroll sightings and loss of visual contact
+[visual:We lost sight of] [carrier:the runner] [vicinity:between ash and brk]	[vicinity:アッシュ砦とブルーロード砦の間]で[carrier:星霜の書の運び手][visual:を見失いました]
+[visual:Lost track of] [carrier:the scroll runner] [vicinity:near chal]	[vicinity:チャルマン砦付近]で[carrier:星霜の書の運び手][visual:を見失いました]
+[visual:I lost sight of] [carrier:the runner] [vicinity:somewhere between ash and nikel]	[vicinity:アッシュ砦とニケリ基地の間]で[carrier:星霜の書の運び手][visual:を見失いました]
+[visual:Lost visual on] [carrier:our scroll runner] [vicinity:at the farm]	[vicinity:農場]で[carrier:味方の星霜の書の運び手][visual:を見失いました]
+[visual:Lost sight of] [carrier:runner] [vicinity:west of ash]	[vicinity:アッシュ砦の西]で[carrier:星霜の書の運び手][visual:を見失いました]
+[visual:We lost visual on] [carrier:the scroll] [vicinity:near ales]	[vicinity:アレスウェル砦付近]で[carrier:星霜の書][visual:を見失いました]
+[visual:I lost visual on] [carrier:our runner] [vicinity:south of bruma]	[vicinity:ブルーマの街の南]で[carrier:味方の星霜の書の運び手][visual:を見失いました]
+[visual:We've lost sight of] [carrier:their runner] [vicinity:between brk and sej]	[vicinity:ブルーロード砦とセヤヌス基地の間]で[carrier:敵の星霜の書の運び手][visual:を見失いました]
+# @clause loss
+[visual:We lost sight of] [carrier:the scroll]	[carrier:星霜の書][visual:を見失いました]
+[visual:Lost sight of] [carrier:the runner]	[carrier:星霜の書の運び手][visual:を見失いました]
+# Last known heading
+[observed:Last saw] [carrier:our runner] heading [direction:south] from [site:brk]	[carrier:味方の星霜の書の運び手][observed:を最後に見たときは]、[site:ブルーロード砦]から[direction:南]に向かっていました
+[observed:We last saw] [carrier:the scroll] heading [direction:east] from [site:chal]	[carrier:星霜の書][observed:を最後に見たときは]、[site:チャルマン砦]から[direction:東]に向かっていました
+[observed:I last saw] [carrier:the runner] heading [direction:north] from [site:roe]	[carrier:星霜の書の運び手][observed:を最後に見たときは]、[site:ローベック砦]から[direction:北]に向かっていました
+Last saw [pronoun:him] heading [direction:east]	[pronoun:最後に見たときは][direction:東]に向かっていました
+Last saw [pronoun:her] heading [direction:west]	[pronoun:最後に見たときは][direction:西]に向かっていました
+Last saw [pronoun:them] heading [direction:south]	[pronoun:最後に見たときは][direction:南]に向かっていました
+[blind:Can't see] [carrier:our runner] anymore	もう[carrier:味方の星霜の書の運び手][blind:が見えません]
+[blind:I can't see] [carrier:the scroll] anymore	もう[carrier:星霜の書][blind:が見えません]
+[blind:We can't see] [carrier:the scroll runner] anymore	もう[carrier:星霜の書の運び手][blind:が見えません]
+[sighting:Any eyes on] [carrier:the scroll] [vicinity:near roe]	[vicinity:ローベック砦付近]で[carrier:星霜の書][sighting:を見た人いますか]
+[sighting:Anyone got eyes on] [carrier:our runner] [vicinity:near ash]	[vicinity:アッシュ砦付近]で[carrier:味方の星霜の書の運び手][sighting:を見た人いますか]
+# Queue position, people ahead, and total queue length have different meanings
+I'm [rank:6th] in [lineup:queue]	[lineup:入場待ち]の[rank:6]番目です
+I'm [rank:1st] in [lineup:q]	[lineup:入場待ち]の[rank:1]番目です
+I'm [rank:23rd] in [lineup:the queue]	[lineup:入場待ち]の[rank:23]番目です
+I'm [rank:12th] in [lineup:the q]	[lineup:入場待ち]の[rank:12]番目です
+I'm still [rank:22nd] in [lineup:the queue]	まだ[lineup:入場待ち]の[rank:22]番目です
+I'm still [rank:9th] in [lineup:q]	まだ[lineup:入場待ち]の[rank:9]番目です
+Still [rank:11th] in [lineup:queue]	まだ[lineup:入場待ち]の[rank:11]番目です
+Still [rank:3rd] in [lineup:q]	まだ[lineup:入場待ち]の[rank:3]番目です
+[rank:2nd] in [lineup:queue]	[lineup:入場待ち]の[rank:2]番目です
+[rank:19th] in [lineup:q]	[lineup:入場待ち]の[rank:19]番目です
+I'm [rank:12th] in [lineup:queue] now	今は[lineup:入場待ち]の[rank:12]番目です
+I'm [rank:4th] in [lineup:the q] now	今は[lineup:入場待ち]の[rank:4]番目です
+I'm still [rank:5th] in q for [campaign:br]	まだ[campaign:ブラックリーチ]の入場待ちの[rank:5]番目です
+I'm still [rank:41st] in q for [campaign:rw]	まだ[campaign:レイヴンウォッチ]の入場待ちの[rank:41]番目です
+Still [rank:24th] in q for [campaign:br]	まだ[campaign:ブラックリーチ]の入場待ちの[rank:24]番目です
+Still [rank:31st] in q for [campaign:rw]	まだ[campaign:レイヴンウォッチ]の入場待ちの[rank:31]番目です
+I'm [rank:21st] in q for [campaign:gh]	[campaign:グレイホスト]の入場待ちの[rank:21]番目です
+I'm [rank:11th] in q for [campaign:br]	[campaign:ブラックリーチ]の入場待ちの[rank:11]番目です
+Still [num:8] ahead of me in [lineup:q]	[lineup:入場待ち]でまだ前に[num:8]人います
+Still [num:16] ahead of me in [lineup:the queue]	[lineup:入場待ち]でまだ前に[num:16]人います
+[num:4] ahead of me in [lineup:queue]	[lineup:入場待ち]で前に[num:4]人います
+[num:36] ahead of me in [lineup:q]	[lineup:入場待ち]で前に[num:36]人います
+[call:Can you hold my spot], [follow:I'm still in queue]	[call:私の枠を取っておいてもらえますか]。[follow:まだ入場待ちです]
+[call:Can you save me a spot], [follow:still in q]	[call:私の枠を取っておいてもらえますか]。[follow:まだ入場待ちです]
+[call:I can heal], [follow:inv when there's room pls]	[call:ヒーラーを出せます]。[follow:空きができたら招待お願いします]
+[call:I can tank], [follow:inv when you have room pls]	[call:タンクができます]。[follow:空きができたら招待お願いします]
+# Combined reports, abbreviated sightings and changes to queue position
+[force:12] [side:ad] [rode:just rode past] [origin:sej] heading to [site:brk]	[side:ドミニオン]が[force:12人]、馬で[origin:セヤヌス基地]を[rode:通り過ぎて][site:ブルーロード砦]に向かっています
+[force:a dozen] [side:dc] [rode:rode past] [origin:the farm] heading to [site:ash]	[side:カバナント]が[force:12人]、馬で[origin:農場]を[rode:通り過ぎて][site:アッシュ砦]に向かっています
+[saw:saw] [force:10+] [side:blues] heading from [origin:ash] to [site:brk]	[side:カバナント]が[force:10人以上]、[origin:アッシュ砦]から[site:ブルーロード砦]に向かうのを[saw:見ました]
+[saw:I saw] [force:a dozen] [side:ad] heading from [origin:sej] to [site:roe]	[side:ドミニオン]が[force:12人]、[origin:セヤヌス基地]から[site:ローベック砦]に向かうのを[saw:見ました]
+[saw:We saw] [force:20] [side:reds] heading from [origin:roe] to [site:fare]	[side:パクト]が[force:20人]、[origin:ローベック砦]から[site:フェアユール砦]に向かうのを[saw:見ました]
+[saw:Just saw] [force:16] [side:dc] heading from [origin:ales] to [site:chal]	[side:カバナント]が[force:16人]、[origin:アレスウェル砦]から[site:チャルマン砦]に向かうのを[saw:たった今見ました]
+[uncertain:Not sure on numbers] and [missing:we need help]	[uncertain:正確な人数は分かりませんが]、[missing:応援が必要です]
+[uncertain:No idea how many] and [missing:we're outnumbered]	[uncertain:正確な人数は分かりませんが]、[missing:こちらが数で負けています]
+[force:looks like a dozen] [side:ad] at [site:ash]	[site:アッシュ砦]に[side:ドミニオン]が[force:約12人]
+[force:about half a dozen] [side:dc] at [site:roe]	[site:ローベック砦]に[side:カバナント]が[force:約6人]
+[force:a dozen or more] [side:ep] at [site:bruma]	[site:ブルーマの街]に[side:パクト]が[force:12人以上]
+[resource:farm] and [second:mill] still [side:dc]	[resource:農場]と[second:製材所]はまだ[side:カバナント]領です
+[resource:lm] and [second:mine] still [side:yellow]	[resource:製材所]と[second:鉱山]はまだ[side:ドミニオン]領です
+[remaining:Two of the three resources] are still [side:blue]	[remaining:資源拠点3か所のうち2か所]はまだ[side:カバナント]領です
+[remaining:2 of the 3 rss] are still [side:yellow]	[remaining:資源拠点3か所のうち2か所]はまだ[side:ドミニオン]領です
+[remaining:All three resources] are still [side:red]	[remaining:資源拠点3か所すべて]はまだ[side:パクト]領です
+[remaining:All 3 rss] are still [side:blue]	[remaining:資源拠点3か所すべて]はまだ[side:カバナント]領です
+[site:the farm] flipped back to [side:yellow]	[site:農場]は[side:ドミニオン]領に戻りました
+[site:brk mine] flipped back to [side:red]	[site:ブルーロード砦の鉱山]は[side:パクト]領に戻りました
+[fieldcamp:the camp] [availability:went down] [vicinity:south of ash]	[vicinity:アッシュ砦の南]の[fieldcamp:前線キャンプ][availability:は使えなくなりました]
+[fieldcamp:fc] [availability:is still up] [vicinity:at the mine]	[vicinity:鉱山]の[fieldcamp:前線キャンプ][availability:はまだ使えます]
+Is [fieldcamp:the fc] [vicinity:at brk] gone or [secondcheck:is it still up]	[vicinity:ブルーロード砦]の[fieldcamp:前線キャンプ]はもうなくなりましたか？[secondcheck:まだ使えますか]
+Is [fieldcamp:the camp] [vicinity:between ash and nikel] gone or [secondcheck:can we still use it]	[vicinity:アッシュ砦とニケリ基地の間]の[fieldcamp:前線キャンプ]はもうなくなりましたか？[secondcheck:まだ使えますか]
+Last seen heading [direction:south] from [site:ash]	最後に目撃されたときは[site:アッシュ砦]から[direction:南]に向かっていました
+Last seen heading [direction:east] from [site:brk]	最後に目撃されたときは[site:ブルーロード砦]から[direction:東]に向かっていました
+Last seen heading [direction:north]	最後に目撃されたときは[direction:北]に向かっていました
+Last seen heading [direction:south]	最後に目撃されたときは[direction:南]に向かっていました
+[missed:Lost sight of him] [vicinity:near ash]	[vicinity:アッシュ砦付近]で[missed:見失いました]
+[missed:We lost sight of her] [vicinity:near sej]	[vicinity:セヤヌス基地付近]で[missed:見失いました]
+[missed:I lost sight of them] [vicinity:at the mine]	[vicinity:鉱山]で[missed:見失いました]
+[sighting:anyone seen] [carrier:our runner]	[carrier:味方の星霜の書の運び手][sighting:を見た人いますか]
+[sighting:has anyone seen] [carrier:the scroll]	[carrier:星霜の書][sighting:を見た人いますか]
+[dropped:crashed], now im [rank:6th] in [lineup:q]	[dropped:ゲームが落ちて]、今は[lineup:入場待ち]の[rank:6]番目です
+[dropped:dcd], now im [rank:3rd] in [lineup:the queue]	[dropped:回線が切れて]、今は[lineup:入場待ち]の[rank:3]番目です
+Was [rank:1st] in [lineup:q], now im [nowrank:19th]	[lineup:入場待ち]の[rank:1]番目でしたが、今は[nowrank:19]番目です
+Was [rank:2nd] in [lineup:queue], now im [nowrank:11th]	[lineup:入場待ち]の[rank:2]番目でしたが、今は[nowrank:11]番目です
+[saveplace:Can you save my spot] until [entry:I'm in]	[entry:入れる]まで[saveplace:私の枠を取っておいてもらえますか]
+[saveplace:Can you hold my spot] until [entry:I get in]	[entry:入れる]まで[saveplace:私の枠を取っておいてもらえますか]
+[saveplace:Can you save me a spot] until [entry:I get back]	[entry:私が戻る]まで[saveplace:私の枠を取っておいてもらえますか]
+# Confirmation questions and queue changes
+Is [fieldcamp:the fc] [campquery:still up]	[fieldcamp:前線キャンプ]は[campquery:まだ使えますか]
+Is [fieldcamp:the forward camp] [campquery:down]	[fieldcamp:前線キャンプ]は[campquery:使えなくなりましたか]
+Is [fieldcamp:camp] [campquery:back up]	[fieldcamp:前線キャンプ]は[campquery:また使えるようになりましたか]
+Is [fieldcamp:the camp] [campquery:gone]	[fieldcamp:前線キャンプ]は[campquery:もうなくなりましたか]
+Is [fieldcamp:the camp] [vicinity:near bruma] [campquery:down]	[vicinity:ブルーマの街付近]の[fieldcamp:前線キャンプ]は[campquery:使えなくなりましたか]
+Is [fieldcamp:fc] [vicinity:west of ash] [campquery:gone]	[vicinity:アッシュ砦の西]の[fieldcamp:前線キャンプ]は[campquery:もうなくなりましたか]
+[askaround:Anyone know if] [fieldcamp:the fc] is still up	[fieldcamp:前線キャンプ]がまだ使えるか[askaround:分かる人いますか]
+[askaround:Does anyone know if] [fieldcamp:the camp] is still up	[fieldcamp:前線キャンプ]がまだ使えるか[askaround:分かる人いますか]
+[askaround:Anyone know if] [fieldcamp:the camp] [vicinity:at the farm] is still up	[vicinity:農場]の[fieldcamp:前線キャンプ]がまだ使えるか[askaround:分かる人いますか]
+[askaround:Does anyone know if] [fieldcamp:the fc] [vicinity:near ash] is still up	[vicinity:アッシュ砦付近]の[fieldcamp:前線キャンプ]がまだ使えるか[askaround:分かる人いますか]
+[rank:4th] in q for [campaign:gh]	[campaign:グレイホスト]の入場待ちの[rank:4]番目です
+[rank:21st] in q for [campaign:rw]	[campaign:レイヴンウォッチ]の入場待ちの[rank:21]番目です
+[dropped:I got dc'd], now im [rank:17th] in [lineup:q]	[dropped:回線が切れて]、今は[lineup:入場待ち]の[rank:17]番目です
+[dropped:I got disconnected], now im [rank:9th] in [lineup:queue]	[dropped:回線が切れて]、今は[lineup:入場待ち]の[rank:9]番目です
+[dropped:I crashed], now im [rank:7th] in [lineup:the queue]	[dropped:ゲームが落ちて]、今は[lineup:入場待ち]の[rank:7]番目です
+[dropped:Just got disconnected], now im [rank:31st] in [lineup:q]	[dropped:回線が切れて]、今は[lineup:入場待ち]の[rank:31]番目です
+[dropped:got disconnected], now im [rank:11th] in [lineup:queue]	[dropped:回線が切れて]、今は[lineup:入場待ち]の[rank:11]番目です
+[dropped:Just got dc'd], now im [rank:42nd] in [lineup:the q]	[dropped:回線が切れて]、今は[lineup:入場待ち]の[rank:42]番目です
+Was [rank:2nd] in [lineup:queue], now im [nowrank:14th] in q	[lineup:入場待ち]の[rank:2]番目でしたが、今は[nowrank:14]番目です
+Was [rank:5th] in [lineup:the queue], now im [nowrank:31st] in q	[lineup:入場待ち]の[rank:5]番目でしたが、今は[nowrank:31]番目です
+Was [rank:1st] in [lineup:q], now im [nowrank:29th] in q	[lineup:入場待ち]の[rank:1]番目でしたが、今は[nowrank:29]番目です
+# @clause movement
+[force:5] [side:dc] [enroute:on the way to] [site:ash]	[side:カバナント]が[force:5人]、[site:アッシュ砦]に[enroute:向かっています]
+[force:11] [side:ep] [enroute:are on their way to] [site:roe]	[side:パクト]が[force:11人]、[site:ローベック砦]に[enroute:向かっています]
+[force:8+] [side:yellows] [enroute:headed for] [site:sej]	[side:ドミニオン]が[force:8人以上]、[site:セヤヌス基地]に[enroute:向かっています]
+[force:10] [side:blues] [enroute:omw to] [site:ales]	[side:カバナント]が[force:10人]、[site:アレスウェル砦]に[enroute:向かっています]
+[force:2] [side:ad] [enroute:headed to] [site:chal]	[side:ドミニオン]が[force:2人]、[site:チャルマン砦]に[enroute:向かっています]
+[force:a few] [side:reds] [enroute:heading for] [site:brk]	[side:パクト]が[force:数人]、[site:ブルーロード砦]に[enroute:向かっています]
+[force:3] [side:ep] [enroute:on their way to] [site:sej]	[side:パクト]が[force:3人]、[site:セヤヌス基地]に[enroute:向かっています]
+[force:8] [side:dc] [enroute:are heading to] [site:roe]	[side:カバナント]が[force:8人]、[site:ローベック砦]に[enroute:向かっています]
+[force:12] [side:yellows] [enroute:are on the way to] [site:brk]	[side:ドミニオン]が[force:12人]、[site:ブルーロード砦]に[enroute:向かっています]
+[force:12] [side:ad] [enroute:moving to] [site:ash]	[side:ドミニオン]が[force:12人]、[site:アッシュ砦]に[enroute:向かっています]
+[force:25] [side:dc] [enroute:are headed to] [site:fare]	[side:カバナント]が[force:25人]、[site:フェアユール砦]に[enroute:向かっています]
+[force:15] [side:ep] [enroute:heading towards] [site:nikel]	[side:パクト]が[force:15人]、[site:ニケリ基地]に[enroute:向かっています]
+# @clause groupmove
+[groupname:Another group] [depart:just arrived]	[groupname:別のグループ]は[depart:たった今到着しました]
+[groupname:The other group] [depart:just left]	[groupname:もう一方のグループ]は[depart:たった今出発しました]
+[groupname:Our group] [depart:just showed up]	[groupname:こちらのグループ]は[depart:たった今到着しました]
+[groupname:Another grp] [depart:just got here]	[groupname:別のグループ]は[depart:たった今到着しました]
+[groupname:A second group] [depart:just headed out]	[groupname:2つ目のグループ]は[depart:たった今出発しました]
+[groupname:Their group] [depart:just rode off]	[groupname:敵のグループ]は[depart:たった今馬で立ち去りました]
+[groupname:The rest] [depart:already left]	[groupname:残りの人たち]は[depart:もう出発しました]
+[groupname:The other grp] [depart:is on the way]	[groupname:もう一方のグループ]は[depart:こちらに向かっています]
+[groupname:Another group] [depart:is coming]	[groupname:別のグループ]は[depart:こちらに向かっています]
+[groupname:A group] [depart:just left]	[groupname:1グループ]は[depart:たった今出発しました]
+# @clause resource
+[reclaim:We flipped] [resourceplace:the mill] back	[resourceplace:製材所]は[reclaim:取り返しました]
+[reclaim:We took] [resourceplace:the mine] back	[resourceplace:鉱山]は[reclaim:取り返しました]
+[reclaim:We got] [resourceplace:the farm] back	[resourceplace:農場]は[reclaim:取り返しました]
+[reclaim:Got] [resourceplace:ash lm] back	[resourceplace:アッシュ砦の製材所]は[reclaim:取り返しました]
+[reclaim:Took] [resourceplace:the mine at Chal] back	[resourceplace:チャルマン砦の鉱山]は[reclaim:取り返しました]
+[reclaim:Flipped] [resourceplace:the farm at Ales] back	[resourceplace:アレスウェル砦の農場]は[reclaim:取り返しました]
+[reclaim:They took] [resourceplace:the farm] back	[resourceplace:農場]は[reclaim:敵に取り返されました]
+[reclaim:They flipped] [resourceplace:the mine] back	[resourceplace:鉱山]は[reclaim:敵に取り返されました]
+[reclaim:They got] [resourceplace:the mill at Ash] back	[resourceplace:アッシュ砦の製材所]は[reclaim:敵に取り返されました]
+[reclaim:We just took] [resourceplace:the farm] back	[resourceplace:農場]は[reclaim:たった今取り返しました]
+[controlchange:We took back] [resourceplace:the mine]	[resourceplace:鉱山]は[controlchange:取り返しました]
+[controlchange:We got back] [resourceplace:the mill]	[resourceplace:製材所]は[controlchange:取り返しました]
+[controlchange:We recaptured] [resourceplace:the mine at Ash]	[resourceplace:アッシュ砦の鉱山]は[controlchange:取り返しました]
+[controlchange:We retook] [resourceplace:chal farm]	[resourceplace:チャルマン砦の農場]は[controlchange:取り返しました]
+[controlchange:Took back] [resourceplace:the farm]	[resourceplace:農場]は[controlchange:取り返しました]
+[controlchange:We lost] [resourceplace:the mine]	[resourceplace:鉱山]は[controlchange:取られました]
+[controlchange:They captured] [resourceplace:the farm]	[resourceplace:農場]は[controlchange:敵に取られました]
+[controlchange:They took back] [resourceplace:the mill]	[resourceplace:製材所]は[controlchange:敵に取り返されました]
+[controlchange:We flipped back] [resourceplace:the farm at Ash]	[resourceplace:アッシュ砦の農場]は[controlchange:取り返しました]
+[resourceplace:The mill] [possession:is still theirs]	[resourceplace:製材所]は[possession:まだ敵のものです]
+[resourceplace:The mine] [possession:is still ours]	[resourceplace:鉱山]は[possession:まだ味方のものです]
+[resourceplace:The farm at Ash] [possession:is ours again]	[resourceplace:アッシュ砦の農場]は[possession:再び味方のものになりました]
+[resourceplace:brk farm] [possession:still theirs]	[resourceplace:ブルーロード砦の農場]は[possession:まだ敵のものです]
+[resourceplace:the farm] [possession:still ours]	[resourceplace:農場]は[possession:まだ味方のものです]
+[resourceplace:the mill] [possession:is theirs again]	[resourceplace:製材所]は[possession:再び敵のものになりました]
+[resourceplace:the mine] [possession:is back in our hands]	[resourceplace:鉱山]は[possession:味方の手に戻りました]
+[resourceplace:the farm] [possession:is back in their hands]	[resourceplace:農場]は[possession:敵の手に戻りました]
+The [resource:farm] and [second:mine] are [owned:still theirs]	[resource:農場]と[second:鉱山]は[owned:まだ敵のものです]
+The [resource:lm] and [second:farm] are [owned:still ours]	[resource:製材所]と[second:農場]は[owned:まだ味方のものです]
+# @clause remainder
+[remaining:both other resources] are [owned:still theirs]	[remaining:ほかの資源拠点2か所]は[owned:まだ敵のものです]
+[remaining:the other two resources] are [owned:still ours]	[remaining:ほかの資源拠点2か所]は[owned:まだ味方のものです]
+[remaining:the other 2 rss] are [owned:theirs]	[remaining:ほかの資源拠点2か所]は[owned:敵のものです]
+[remaining:the other two resources] are [owned:ours]	[remaining:ほかの資源拠点2か所]は[owned:味方のものです]
+[remaining:other 2 rss] [owned:still theirs]	[remaining:ほかの資源拠点2か所]は[owned:まだ敵のものです]
+[remaining:other two resources] [owned:still ours]	[remaining:ほかの資源拠点2か所]は[owned:まだ味方のものです]
+# @clause camp
+[campask:Can anyone] [setup:put up] [supply:a camp] [vicinity:near ash]	[vicinity:アッシュ砦付近]に[supply:前線キャンプを][setup:出して][campask:もらえますか]
+[campask:Can someone] [setup:drop] [supply:another camp] [vicinity:west of the mine]	[vicinity:鉱山の西]に[supply:前線キャンプをもう1つ][setup:出して][campask:もらえますか]
+[campask:Could you] [setup:place] [supply:an fc] [vicinity:just west of brk]	[vicinity:ブルーロード砦のすぐ西]に[supply:前線キャンプを][setup:出して][campask:もらえますか]
+[campask:Can you] [setup:set up] [supply:another fc] [vicinity:at the mill]	[vicinity:製材所]に[supply:前線キャンプをもう1つ][setup:出して][campask:もらえますか]
+[campask:Could anyone] [setup:put up] [supply:a forward camp] [vicinity:by the tower]	[vicinity:塔付近]に[supply:前線キャンプを][setup:出して][campask:もらえますか]
+[campask:Could someone] [setup:drop] [supply:another forward camp] [vicinity:just north of sej]	[vicinity:セヤヌス基地のすぐ北]に[supply:前線キャンプをもう1つ][setup:出して][campask:もらえますか]
+[campask:Can we] [setup:get] [supply:a new camp] [vicinity:at ash]	[vicinity:アッシュ砦]に[supply:新しい前線キャンプを][setup:出して][campask:もらえますか]
+[campask:Anyone able to] [setup:put up] [supply:a fc] [vicinity:by the bridge]	[vicinity:橋付近]に[supply:前線キャンプを][setup:出して][campask:もらえますか]
+[campask:Anyone] [setup:drop] [supply:fc] [vicinity:near bruma]	[vicinity:ブルーマの街付近]に[supply:前線キャンプを][setup:出して][campask:もらえますか]
+[setup:put up] [supply:a camp] [vicinity:just east of chal] pls	[vicinity:チャルマン砦のすぐ東]に[supply:前線キャンプを][setup:出して]ください
+[setup:drop] [supply:another camp] [vicinity:by the milegate] pls	[vicinity:マイルゲート付近]に[supply:前線キャンプをもう1つ][setup:出して]ください
+[camp:Need a camp] [vicinity:just north of ash]	[vicinity:アッシュ砦のすぐ北]に[camp:前線キャンプが必要です]
+[camp:FC up] [vicinity:right by the tower]	[vicinity:塔のすぐそば]に[camp:前線キャンプが出ています]
+# @clause crossing
+[traveler:He] crossed [obstacle:the river] toward [site:brk]	[traveler:彼]は[site:ブルーロード砦]に向かって[obstacle:川]を渡りました
+[traveler:She] crossed [obstacle:the bridge] toward [site:ash]	[traveler:彼女]は[site:アッシュ砦]に向かって[obstacle:橋]を渡りました
+[traveler:They] crossed [obstacle:Alessia Bridge] toward [site:roe]	[traveler:彼ら]は[site:ローベック砦]に向かって[obstacle:アレッシア橋]を渡りました
+[traveler:The runner] crossed [obstacle:the bridge] toward [site:sej]	[traveler:星霜の書の運び手]は[site:セヤヌス基地]に向かって[obstacle:橋]を渡りました
+[traveler:The scroll runner] crossed [obstacle:the river] toward [site:bruma]	[traveler:星霜の書の運び手]は[site:ブルーマの街]に向かって[obstacle:川]を渡りました
+[traveler:They] crossed [obstacle:the river]	[traveler:彼ら]は[obstacle:川]を渡りました
+[traveler:He] crossed [obstacle:Alessia Bridge]	[traveler:彼]は[obstacle:アレッシア橋]を渡りました
+[traveler:She] crossed [obstacle:the bridge]	[traveler:彼女]は[obstacle:橋]を渡りました
+# @clause queueprior
+
+I was [rank:2nd] in [lineup:the queue]	[lineup:入場待ち]の[rank:2]番目でした
+I was [rank:11th] in [lineup:q]	[lineup:入場待ち]の[rank:11]番目でした
+I was [rank:5th] in [lineup:line]	[lineup:入場待ち]の[rank:5]番目でした
+Was [rank:7th] in [lineup:the q]	[lineup:入場待ち]の[rank:7]番目でした
+Was [rank:10th] in [lineup:queue]	[lineup:入場待ち]の[rank:10]番目でした
+I was [front:first in line]	[front:先頭]で待っていました
+I was [front:first in queue]	[front:先頭]で待っていました
+I was [front:first in the queue]	[front:先頭]で待っていました
+I was [front:first in q]	[front:先頭]で待っていました
+I was [front:first in the q]	[front:先頭]で待っていました
+I was [front:at the front of the queue]	[front:先頭]で待っていました
+I was [front:next in line]	[front:先頭]で待っていました
+Was [front:first in q]	[front:先頭]で待っていました
+Was [front:first in queue]	[front:先頭]で待っていました
+# @clause setback
+[disconnect:got kicked] [resetto:back to] [nowrank:17th]	[disconnect:切断されて][nowrank:17][resetto:番目まで戻されました]
+[disconnect:got disconnected] [resetto:and went back to] [nowrank:32nd]	[disconnect:切断されて][nowrank:32][resetto:番目まで戻されました]
+[disconnect:crashed] [resetto:and got sent back to] [nowrank:41st]	[disconnect:ゲームが落ちて][nowrank:41][resetto:番目まで戻されました]
+[disconnect:got dcd] [resetto:all the way back to] [nowrank:83rd]	[disconnect:切断されて][nowrank:83][resetto:番目まで戻されました]
+[disconnect:got kicked] [resetto:and was sent back to] [nowrank:50th]	[disconnect:切断されて][nowrank:50][resetto:番目まで戻されました]
+[disconnect:disconnected] [resetto:and got put back to] [nowrank:20th]	[disconnect:切断されて][nowrank:20][resetto:番目まで戻されました]
+[disconnect:got kicked] [resetto:and ended up back at] [nowrank:25th]	[disconnect:切断されて][nowrank:25][resetto:番目まで戻されました]
+# @clause newrank
+Now im [rank:25th] in [lineup:line]	今は[lineup:入場待ち]の[rank:25]番目です
+Now im [rank:2nd] in [lineup:q]	今は[lineup:入場待ち]の[rank:2]番目です
+# @clause movement
+[force:6] [side:dc] [enroute:heading to] [site:sej] from [origin:brk]	[side:カバナント]が[force:6人]、[origin:ブルーロード砦]から[site:セヤヌス基地]に[enroute:向かっています]
+[force:a dozen] [side:ad] [enroute:headed for] [site:ales] from [origin:bruma]	[side:ドミニオン]が[force:12人]、[origin:ブルーマの街]から[site:アレスウェル砦]に[enroute:向かっています]
+[force:7] [side:red] heading from [origin:brk] to [site:sej]	[side:パクト]が[force:7人]、[origin:ブルーロード砦]から[site:セヤヌス基地]に向かっています
+[force:15] [side:blues] heading from [origin:roe] to [site:ash]	[side:カバナント]が[force:15人]、[origin:ローベック砦]から[site:アッシュ砦]に向かっています
+# @clause groupmove
+[groupname:Other grp] [depart:just arrived]	[groupname:もう一方のグループ]は[depart:たった今到着しました]
+[groupname:Other group] [depart:just got here]	[groupname:もう一方のグループ]は[depart:たった今到着しました]
+# @clause setback
+[disconnect:got disconnected] [resetto:to] [nowrank:13th]	[disconnect:切断されて][nowrank:13][resetto:番目まで戻されました]
+[disconnect:got dc'd] [resetto:and sent back to] [nowrank:15th]	[disconnect:切断されて][nowrank:15][resetto:番目まで戻されました]
+[disconnect:got kicked] [resetto:and got bumped back to] [nowrank:18th]	[disconnect:切断されて][nowrank:18][resetto:番目まで戻されました]
+# Queue updates
+[saveplace:Can someone hold my spot] until [entry:I get back]	[entry:私が戻る]まで[saveplace:私の枠を取っておいてもらえますか]
+[saveplace:Can someone save my spot] until [entry:I get in]	[entry:入れる]まで[saveplace:私の枠を取っておいてもらえますか]
+[dropped:I disconnected], now im [rank:4th] in [lineup:the queue]	[dropped:回線が切れて]、今は[lineup:入場待ち]の[rank:4]番目です
+[dropped:I dc'd], now im [rank:9th] in [lineup:q]	[dropped:回線が切れて]、今は[lineup:入場待ち]の[rank:9]番目です
+[dropped:I got kicked], now im [rank:41st] in [lineup:queue]	[dropped:回線が切れて]、今は[lineup:入場待ち]の[rank:41]番目です
+[dropped:got kicked], now im [rank:43rd] in [lineup:line]	[dropped:回線が切れて]、今は[lineup:入場待ち]の[rank:43]番目です
+# Movement can omit the alliance. Do not infer the missing faction.
+# @clause movement
+[force:11] [travel:riding to] [site:sej]	[force:11人]が[travel:馬で][site:セヤヌス基地]に向かっています
+[force:15] [travel:riding toward] [site:ash]	[force:15人]が[travel:馬で][site:アッシュ砦]に向かっています
+[force:a few] [travel:riding towards] [site:the mine]	[force:数人]が[travel:馬で][site:鉱山]に向かっています
+[force:8] [travel:are riding to] [site:roe]	[force:8人]が[travel:馬で][site:ローベック砦]に向かっています
+[force:6] [travel:are riding toward] [site:brk]	[force:6人]が[travel:馬で][site:ブルーロード砦]に向かっています
+[force:9] [travel:are riding towards] [site:ales]	[force:9人]が[travel:馬で][site:アレスウェル砦]に向かっています
+[force:14] [travel:running to] [site:bruma]	[force:14人]が[travel:走って][site:ブルーマの街]に向かっています
+[force:5] [side:ep] [travel:running toward] [site:ash]	[side:パクト]が[force:5人]、[travel:走って][site:アッシュ砦]に向かっています
+[force:10] [side:dc] [travel:running towards] [site:sej]	[side:カバナント]が[force:10人]、[travel:走って][site:セヤヌス基地]に向かっています
+[force:9] [enroute:heading toward] [site:ash]	[force:9人]が[site:アッシュ砦]に[enroute:向かっています]
+[force:6] [enroute:heading to] [site:brk]	[force:6人]が[site:ブルーロード砦]に[enroute:向かっています]
+# @clause departure
+[majority:Most of them] [leaving:left]	[majority:ほとんど]は[leaving:立ち去りました]
+[majority:Most] [leaving:rode off]	[majority:ほとんど]は[leaving:馬で立ち去りました]
+[majority:Most of them] [leaving:are gone]	[majority:ほとんど]は[leaving:もういません]
+[majority:Most of them] [leaving:have left]	[majority:ほとんど]は[leaving:立ち去りました]
+[majority:Half of them] [leaving:ran off]	[majority:半分]は[leaving:走って立ち去りました]
+[majority:Most of them] [leaving:just left]	[majority:ほとんど]は[leaving:たった今立ち去りました]
+# @clause hiding
+[remainhere:There are still] [force:3] hiding [hideout:near the tower]	[remainhere:まだ][force:3人]が[hideout:塔付近]に隠れています
+[remainhere:There's still] [force:a few] hiding [hideout:by the bridge]	[remainhere:まだ][force:数人]が[hideout:橋のそば]に隠れています
+[remainhere:Still] [force:2] hiding [hideout:at the mill]	[remainhere:まだ][force:2人]が[hideout:製材所]に隠れています
+[force:a few] [concealed:still hiding] [hideout:by the river]	まだ[force:数人]が[hideout:川のそば]に[concealed:隠れています]
+[force:7] [concealed:are still hiding] [hideout:near sej]	まだ[force:7人]が[hideout:セヤヌス基地付近]に[concealed:隠れています]
+[force:1] [concealed:is still hiding] [hideout:near the mill]	まだ[force:1人]が[hideout:製材所付近]に[concealed:隠れています]
+# @clause outbound
+[section:One group] [went:went] [direction:west]	[section:1グループ]は[direction:西]へ[went:向かいました]
+[section:One grp] [went:headed] [direction:east]	[section:1グループ]は[direction:東]へ[went:向かいました]
+[section:Two groups] [went:went] [direction:n]	[section:2グループ]は[direction:北]へ[went:向かいました]
+[section:Half of them] [went:headed] [direction:south]	[section:半分]は[direction:南]へ[went:向かいました]
+[section:The others] [went:went] [direction:se]	[section:ほかの人たち]は[direction:南東]へ[went:向かいました]
+[section:Another group] [went:went] to [site:the mine]	[section:別のグループ]は[site:鉱山]へ[went:向かいました]
+[section:The other group] [went:headed] to [site:ash]	[section:もう一方のグループ]は[site:アッシュ砦]へ[went:向かいました]
+# @clause returntrip
+[section:The rest] [returned:went back to] [site:ash]	[section:残り]は[site:アッシュ砦]に[returned:戻りました]
+[section:The rest of them] [returned:headed back to] [site:the farm]	[section:残り]は[site:農場]に[returned:戻りました]
+[section:The other grp] [returned:returned to] [site:chal]	[section:もう一方のグループ]は[site:チャルマン砦]に[returned:戻りました]
+[section:The other half] [returned:went back to] [site:sej]	[section:もう半分]は[site:セヤヌス基地]に[returned:戻りました]
+[section:One group] [returned:fell back to] [site:brk]	[section:1グループ]は[site:ブルーロード砦]に[returned:下がりました]
+# Count only objective reports. Without "resources" require a named remainder.
+# @clause tally
+[secured:We got] [taken:two] of [total:three] [objectives:rss] back	[objectives:資源拠点][total:3]か所のうち[taken:2]か所は[secured:取り返しました]
+[secured:We have] [taken:1] of [total:3] [objectives:rss] back	[objectives:資源拠点][total:3]か所のうち[taken:1]か所は[secured:取り返しました]
+[secured:Got] [taken:one] of [total:the three] [objectives:rss] back	[objectives:資源拠点][total:3]か所のうち[taken:1]か所は[secured:取り返しました]
+[secured:We took] [taken:2] of [total:the 3] [objectives:rss] back	[objectives:資源拠点][total:3]か所のうち[taken:2]か所は[secured:取り返しました]
+[secured:We've got] [taken:one] of [total:the 3] [objectives:rss] back	[objectives:資源拠点][total:3]か所のうち[taken:1]か所は[secured:取り返しました]
+[secured:Got] [taken:1]/[total:3] [objectives:rss] back	[objectives:資源拠点][total:3]か所のうち[taken:1]か所は[secured:取り返しました]
+[secured:We got] [taken:2]/[total:3] [objectives:rss] back	[objectives:資源拠点][total:3]か所のうち[taken:2]か所は[secured:取り返しました]
+[secured:We got] [taken:one] of [total:three] [objectives:resources] back	[objectives:資源拠点][total:3]か所のうち[taken:1]か所は[secured:取り返しました]
+[secured:We have] [taken:2] of [total:3] [objectives:rss] back	[objectives:資源拠点][total:3]か所のうち[taken:2]か所は[secured:取り返しました]
+# @clause outstanding
+[pending:Only need] [resourceplace:the farm] now	[pending:あとは][resourceplace:農場]だけです
+[pending:Just need] [resourceplace:the mine] now	[pending:あとは][resourceplace:鉱山]だけです
+[pending:We just need] [resourceplace:the mill] now	[pending:あとは][resourceplace:製材所]だけです
+[pending:We only need] [resourceplace:brk mine] now	[pending:あとは][resourceplace:ブルーロード砦の鉱山]だけです
+[pending:We only need] [resourceplace:the farm]	[pending:あとは][resourceplace:農場]だけです
+[pending:Just need] [resourceplace:the mill]	[pending:あとは][resourceplace:製材所]だけです
+Only [resourceplace:the farm] left	あとは[resourceplace:農場]だけです
+Only [resourceplace:the mill] left	あとは[resourceplace:製材所]だけです
+[pending:Just need] [resourceplace:the farm] and [remainingplace:the mine]	[pending:あとは][resourceplace:農場]と[remainingplace:鉱山]です
+[pending:Only need] [resourceplace:the mill] and [remainingplace:the farm]	[pending:あとは][resourceplace:製材所]と[remainingplace:農場]です
+# @clause nospace
+[nospace:No room for] [supply:another camp] [here:there]	[here:そこ]は[supply:前線キャンプをもう1つ]出す場所が[nospace:ありません]
+[nospace:No space for] [supply:fc] [here:here]	[here:ここ]は[supply:前線キャンプを]出す場所が[nospace:ありません]
+[nospace:There's no room for] [supply:a forward camp] [here:there]	[here:そこ]は[supply:前線キャンプを]出す場所が[nospace:ありません]
+[nospace:Not enough room for] [supply:another fc] [here:here]	[here:ここ]は[supply:前線キャンプをもう1つ]出す場所が[nospace:ありません]
+[nospace:Not enough space for] [supply:a camp] [here:here]	[here:ここ]は[supply:前線キャンプを]出す場所が[nospace:ありません]
+[nospace:There's no space for] [supply:a new camp] [here:here]	[here:ここ]は[supply:新しい前線キャンプを]出す場所が[nospace:ありません]
+# @clause placement
+Try [further:further] [offset:back]	[further:もっと][offset:後ろ]で試してください
+Try [further:farther] [offset:west]	[further:もっと][offset:西]で試してください
+Try [further:a little farther] [offset:north]	[further:もう少し][offset:北]で試してください
+Try [further:a little further] [offset:east]	[further:もう少し][offset:東]で試してください
+Try [further:a bit farther] [offset:back]	[further:もう少し][offset:後ろ]で試してください
+Try [further:a bit further] [offset:south]	[further:もう少し][offset:南]で試してください
+Try [further:a bit more] [offset:to the left]	[further:もう少し][offset:左]で試してください
+Try [further:a little more] [offset:to the right]	[further:もう少し][offset:右]で試してください
+Try closer to [site:sej]	もっと[site:セヤヌス基地]に近い場所で試してください
+Try closer to [site:the tower]	もっと[site:塔]に近い場所で試してください
+Try [vicinity:near the mill]	[vicinity:製材所付近]で試してください
+Try [vicinity:east of ash]	[vicinity:アッシュ砦の東]で試してください
+# Viewpoint matters: preparing to cross, mid-crossing, and already across.
+# @clause inprogress
+[traveler:He] [stage:was about to cross] [obstacle:the bridge]	[traveler:彼]は[obstacle:橋]を[stage:渡ろうとしていました]
+[traveler:They] [stage:were about to cross] [obstacle:the river]	[traveler:彼ら]は[obstacle:川]を[stage:渡ろうとしていました]
+[traveler:She] [stage:was crossing] [obstacle:Alessia Bridge]	[traveler:彼女]は[obstacle:アレッシア橋]を[stage:渡っていました]
+[traveler:They] [stage:were crossing] [obstacle:the bridge]	[traveler:彼ら]は[obstacle:橋]を[stage:渡っていました]
+[traveler:He] [stage:was just about to cross] [obstacle:the river] toward [site:ash]	[traveler:彼]は[site:アッシュ砦]に向かって[obstacle:川]を[stage:ちょうど渡ろうとしていました]
+[traveler:They] [stage:were just about to cross] [obstacle:the bridge] toward [site:sej]	[traveler:彼ら]は[site:セヤヌス基地]に向かって[obstacle:橋]を[stage:ちょうど渡ろうとしていました]
+# @clause traveling
+[traveler:He] [movingto:was heading toward] [site:brk]	[traveler:彼]は[site:ブルーロード砦]に[movingto:向かっていました]
+[traveler:She] [movingto:was heading to] [site:the farm]	[traveler:彼女]は[site:農場]に[movingto:向かっていました]
+[traveler:They] [movingto:were heading toward] [site:the mine]	[traveler:彼ら]は[site:鉱山]に[movingto:向かっていました]
+[traveler:They] [movingto:were heading to] [site:ales]	[traveler:彼ら]は[site:アレスウェル砦]に[movingto:向かっていました]
+# A change of queue position needs either the queue or an outage.
+# @clause rankchange
+[shift:Went from] [rank:4th] to [nowrank:54th] after [outage:a random disconnect]	[outage:突然切断されて]、[shift:入場待ちの][rank:4]番目から[nowrank:54]番目まで戻されました
+[shift:I went from] [rank:11th] to [nowrank:78th] after [outage:a DC]	[outage:切断されて]、[shift:入場待ちの][rank:11]番目から[nowrank:78]番目まで戻されました
+[shift:Went from] [rank:5th] to [nowrank:22nd] after [outage:a random dc]	[outage:突然切断されて]、[shift:入場待ちの][rank:5]番目から[nowrank:22]番目まで戻されました
+[shift:I went from] [rank:3rd] to [nowrank:31st] after [outage:I dc'd]	[outage:回線が切れて]、[shift:入場待ちの][rank:3]番目から[nowrank:31]番目まで戻されました
+[shift:Went from] [rank:10th] to [nowrank:63rd] after [outage:a disconnect]	[outage:切断されて]、[shift:入場待ちの][rank:10]番目から[nowrank:63]番目まで戻されました
+[shift:I went from] [rank:2nd] to [nowrank:33rd] after [outage:a crash]	[outage:ゲームが落ちて]、[shift:入場待ちの][rank:2]番目から[nowrank:33]番目まで戻されました
+[shift:Went from] [rank:21st] to [nowrank:42nd] after [outage:I crashed]	[outage:ゲームが落ちて]、[shift:入場待ちの][rank:21]番目から[nowrank:42]番目まで戻されました
+[shift:I went from] [rank:29th] to [nowrank:90th] after [outage:I got disconnected]	[outage:回線が切れて]、[shift:入場待ちの][rank:29]番目から[nowrank:90]番目まで戻されました
+[shift:Went from] [rank:27th] to [nowrank:41st] after [outage:disconnecting]	[outage:切断されて]、[shift:入場待ちの][rank:27]番目から[nowrank:41]番目まで戻されました
+[pushed:I got pushed back from] [rank:4th] to [nowrank:39th] in [lineup:the queue] after [outage:a dc]	[outage:切断されて]、[lineup:入場待ち]の[rank:4]番目から[nowrank:39]番目まで[pushed:戻されました]
+[pushed:Got sent back from] [rank:8th] to [nowrank:72nd] in [lineup:q] after [outage:a crash]	[outage:ゲームが落ちて]、[lineup:入場待ち]の[rank:8]番目から[nowrank:72]番目まで[pushed:戻されました]
+[shift:I went from] [rank:21st] to [nowrank:53rd] in queue	[shift:入場待ちの][rank:21]番目から[nowrank:53]番目に下がりました
+[shift:Went from] [rank:18th] to [nowrank:43rd] in queue	[shift:入場待ちの][rank:18]番目から[nowrank:43]番目に下がりました
+# @clause departure
+[majority:Most of em] [leaving:rode off]	[majority:ほとんど]は[leaving:馬で立ち去りました]
+[majority:Most of them] [leaving:took off]	[majority:ほとんど]は[leaving:立ち去りました]
+[majority:Most] [leaving:have gone]	[majority:ほとんど]は[leaving:もういません]
+# @clause outbound
+[section:1 grp] [went:headed] [direction:s]	[section:1グループ]は[direction:南]へ[went:向かいました]
+[section:1 group] [went:went] [direction:e]	[section:1グループ]は[direction:東]へ[went:向かいました]
+[section:2 grps] [went:went] [direction:west]	[section:2グループ]は[direction:西]へ[went:向かいました]
+[section:2 groups] [went:went] [direction:west]	[section:2グループ]は[direction:西]へ[went:向かいました]
+[section:Some] [went:went] [direction:ne]	[section:一部]は[direction:北東]へ[went:向かいました]
+[section:Some of them] [went:headed] [direction:n]	[section:一部]は[direction:北]へ[went:向かいました]
+[section:Rest] [went:went] [direction:sw]	[section:残り]は[direction:南西]へ[went:向かいました]
+[section:The other] [went:went] [direction:west]	[section:もう一方]は[direction:西]へ[went:向かいました]
+# @clause outstanding
+Just [resourceplace:the mill] left	あとは[resourceplace:製材所]だけです
+Just [resourceplace:the mine] left	あとは[resourceplace:鉱山]だけです
+# @clause rankchange
+[shift:I went from] [rank:42nd] to [nowrank:87th] after [outage:I disconnected]	[outage:回線が切れて]、[shift:入場待ちの][rank:42]番目から[nowrank:87]番目まで戻されました
+[shift:Went from] [rank:15th] to [nowrank:71st] after [outage:I got dc'd]	[outage:回線が切れて]、[shift:入場待ちの][rank:15]番目から[nowrank:71]番目まで戻されました
+[shift:I went from] [rank:1st] to [nowrank:61st] after [outage:getting disconnected]	[outage:回線が切れて]、[shift:入場待ちの][rank:1]番目から[nowrank:61]番目まで戻されました
+[shift:Went from] [rank:9th] to [nowrank:22nd] after [outage:crashing]	[outage:ゲームが落ちて]、[shift:入場待ちの][rank:9]番目から[nowrank:22]番目まで戻されました
+# "Still" does not imply these are the only ones unless a count is known.
+# @clause missing
+[needed:Still need] [resourceplace:brk mine]	まだ[resourceplace:ブルーロード砦の鉱山]が[needed:必要です]
+[needed:We still need] [resourceplace:the mill]	まだ[resourceplace:製材所]が[needed:必要です]
+[needed:Still need] [resourceplace:the mine] now	まだ[resourceplace:鉱山]が[needed:必要です]
+[needed:We still need] [resourceplace:the farm] now	まだ[resourceplace:農場]が[needed:必要です]
+[needed:Still need] [resourceplace:the farm] and [remainingplace:the mill]	まだ[resourceplace:農場]と[remainingplace:製材所]が[needed:必要です]
+[needed:We still need] [resourceplace:the mine] and [remainingplace:the farm]	まだ[resourceplace:鉱山]と[remainingplace:農場]が[needed:必要です]
+# A bare score does not identify what was counted.
+# @clause progress
+[done:Three] down, [todo:one] [remainingwork:to go]	[done:3]つ終わりました。[remainingwork:残りは][todo:1]つです
+[done:2] down, [todo:three] [remainingwork:left]	[done:2]つ終わりました。[remainingwork:残りは][todo:3]つです
+[done:Four] down, [todo:two] [remainingwork:more to go]	[done:4]つ終わりました。[remainingwork:残りは][todo:2]つです
+[done:Five] down, [todo:1] [remainingwork:more]	[done:5]つ終わりました。[remainingwork:残りは][todo:1]つです
+# @clause rally
+[meet:rally at] [site:the mine]	[site:鉱山]で[meet:集合しましょう]
+[meet:meet up at] [site:the mill]	[site:製材所]で[meet:合流しましょう]
+# Initial observation and later estimate. The numbers can change in either direction.
+# @clause estimate
+[impression:Looked like] [headcount:9] at first, [revised:closer to] [latest:11] now	最初は[headcount:9]人くらいに[impression:見えました]が、今は[latest:11]人[revised:近くいます]
+[impression:It looked like] [headcount:twenty] at first, [revised:more like] [latest:8] now	最初は[headcount:20]人くらいに[impression:見えました]が、今は[latest:8]人[revised:近くいます]
+[impression:Looked like] [headcount:4] at first, [revised:looks like] [latest:7] now	最初は[headcount:4]人くらいに[impression:見えました]が、今は[latest:7]人[revised:くらいいます]
+[impression:It looked like] [headcount:17] [side:dc] at first, [revised:closer to] [latest:13] now	最初は[side:カバナント]が[headcount:17]人くらいに[impression:見えました]が、今は[latest:13]人[revised:近くいます]
+[impression:Looked like] [headcount:8] [side:ep] at first, [revised:more like] [latest:12] now	最初は[side:パクト]が[headcount:8]人くらいに[impression:見えました]が、今は[latest:12]人[revised:近くいます]
+At first [initial:I saw] [headcount:9] [side:ad], [revised:more like] [latest:24] now	最初は[side:ドミニオン]が[headcount:9]人[initial:見えました]が、今は[latest:24]人[revised:近くいます]
+At first [initial:we saw] [headcount:14] [side:reds], [revised:looks like] [latest:10] now	最初は[side:パクト]が[headcount:14]人[initial:見えました]が、今は[latest:10]人[revised:くらいいます]
+# @clause together
+All [travel:riding toward] [site:the mine]	全員[travel:馬で][site:鉱山]に向かっています
+All [travel:running to] [site:sej]	全員[travel:走って][site:セヤヌス基地]に向かっています
+All [enroute:on their way to] [site:ash]	全員[site:アッシュ砦]に[enroute:向かっています]
+All [enroute:heading for] [site:the bridge]	全員[site:橋]に[enroute:向かっています]
+# @clause witnessed
+[onlysaw:I only saw] [observedcount:5] [depart:ride off]	[depart:馬で立ち去る]のを[onlysaw:見たのは][observedcount:5人]だけです
+[onlysaw:We only saw] [observedcount:one] [depart:leave]	[depart:立ち去る]のを[onlysaw:見たのは][observedcount:1人]だけです
+[onlysaw:Only saw] [observedcount:7] [depart:run off]	[depart:走って立ち去る]のを[onlysaw:見たのは][observedcount:7人]だけです
+[onlysaw:Saw only] [observedcount:6] [depart:head out]	[depart:出発する]のを[onlysaw:見たのは][observedcount:6人]だけです
+[onlysaw:I saw only] [observedcount:four] [depart:take off]	[depart:立ち去る]のを[onlysaw:見たのは][observedcount:4人]だけです
+[onlysaw:We saw only] [observedcount:8] of them [depart:ride away]	[depart:馬で立ち去る]のを[onlysaw:見たのは][observedcount:8人]だけです
+[onlysaw:I only saw] [observedcount:2] of them [depart:run away]	[depart:走って立ち去る]のを[onlysaw:見たのは][observedcount:2人]だけです
+# @clause possible
+[section:The others] [uncertainly:may still be] [shelter:in the keep]	[section:ほかの人たち]はまだ[shelter:砦の中]に[uncertainly:いるかもしれません]
+[section:The rest] [uncertainly:might still be] [shelter:near the tower]	[section:残り]はまだ[shelter:塔付近]に[uncertainly:いるかもしれません]
+[section:The rest of them] [uncertainly:could still be] [shelter:by the bridge]	[section:残り]はまだ[shelter:橋のそば]に[uncertainly:いるかもしれません]
+[section:Rest] [uncertainly:might still be hiding] [shelter:inside the tower]	[section:残り]はまだ[shelter:塔の中]に[uncertainly:隠れているかもしれません]
+[section:The others] [uncertainly:may still be hiding] [shelter:at ash]	[section:ほかの人たち]はまだ[shelter:アッシュ砦]に[uncertainly:隠れているかもしれません]
+[section:The rest] [uncertainly:could still be hiding] [shelter:behind the tower]	[section:残り]はまだ[shelter:塔の裏]に[uncertainly:隠れているかもしれません]
+# @clause distance
+[too:Too close to] [landmark:another camp]	[landmark:別の前線キャンプ]に[too:近すぎます]
+[too:We're too close to] [landmark:the other camp]	[landmark:もう一つの前線キャンプ]に[too:近すぎます]
+[too:You're too close to] [landmark:the other fc]	[landmark:もう一つの前線キャンプ]に[too:近すぎます]
+[too:It's too close to] [landmark:another fc]	[landmark:別の前線キャンプ]に[too:近すぎます]
+[too:Too close to] [landmark:the other forward camp]	[landmark:もう一つの前線キャンプ]に[too:近すぎます]
+[too:We're too close to] [landmark:another forward camp]	[landmark:別の前線キャンプ]に[too:近すぎます]
+[too:Too close to] [landmark:the camp]	[landmark:前線キャンプ]に[too:近すぎます]
+[too:It's too close to] [landmark:the FC]	[landmark:前線キャンプ]に[too:近すぎます]
+[distant:Too far from] [landmark:ash]	[landmark:アッシュ砦]から[distant:遠すぎます]
+[distant:We're too far from] [landmark:the bridge]	[landmark:橋]から[distant:遠すぎます]
+[distant:You're too far from] [landmark:the farm]	[landmark:農場]から[distant:遠すぎます]
+# @clause adjustment
+[askmove:Could you] [step:move back] [distance:a bit]	[distance:少し][step:後ろに下がって][askmove:もらえますか]
+[askmove:Can you] [step:back up] [distance:a little bit]	[distance:少し][step:後ろに下がって][askmove:もらえますか]
+[askmove:Could you] [step:step back] [distance:a little]	[distance:少し][step:後ろに下がって][askmove:もらえますか]
+[askmove:Can you] [step:move back] [distance:a bit more]	[distance:もう少し][step:後ろに下がって][askmove:もらえますか]
+[askmove:Can you] [step:move closer] [distance:a little more]	[distance:もう少し][step:近づいて][askmove:もらえますか]
+[askmove:Can you] move [slightly:a bit] [relative:further back]	[slightly:もう少し][relative:後ろに下がって][askmove:もらえますか]
+[askmove:Could you] move [slightly:a little] [relative:farther back]	[slightly:もう少し][relative:後ろに下がって][askmove:もらえますか]
+[askmove:Can you] move [slightly:a little bit] [relative:closer]	[slightly:もう少し][relative:近づいて][askmove:もらえますか]
+# @clause bearing
+[unsure:I couldn't tell] [which:which way] [traveler:he] [routeverb:went]	[traveler:彼]が[which:どちらに][routeverb:行った]か[unsure:分かりませんでした]
+[unsure:We couldn't tell] [which:where] [traveler:they] [routeverb:were heading]	[traveler:彼ら]が[which:どこに][routeverb:向かっていた]か[unsure:分かりませんでした]
+[unsure:I couldn't tell] [which:which direction] [traveler:she] [routeverb:headed]	[traveler:彼女]が[which:どちらに][routeverb:向かった]か[unsure:分かりませんでした]
+[unsure:We couldn't tell] [which:which way] [traveler:he] [routeverb:was going]	[traveler:彼]が[which:どちらに][routeverb:向かっていた]か[unsure:分かりませんでした]
+[unsure:I couldn't tell] [which:which way] [traveler:she] [routeverb:was heading]	[traveler:彼女]が[which:どちらに][routeverb:向かっていた]か[unsure:分かりませんでした]
+[unsure:We couldn't tell] [which:where] [traveler:they] [routeverb:were going]	[traveler:彼ら]が[which:どこに][routeverb:向かっていた]か[unsure:分かりませんでした]
+# @clause interrupted
+[interruption:Got booted] at [rank:19th]	入場待ちの[rank:19]番目で[interruption:落とされ]ました
+[interruption:I got booted] at [rank:23rd]	入場待ちの[rank:23]番目で[interruption:落とされ]ました
+[interruption:Booted] at [rank:32nd]	入場待ちの[rank:32]番目で[interruption:落とされ]ました
+[interruption:I got kicked] at [rank:5th]	入場待ちの[rank:5]番目で[interruption:落とされ]ました
+[interruption:Got kicked] at [rank:14th]	入場待ちの[rank:14]番目で[interruption:落とされ]ました
+[interruption:I dc'd] at [rank:6th]	入場待ちの[rank:6]番目で[interruption:回線が切れ]ました
+[interruption:DC'd] at [rank:34th]	入場待ちの[rank:34]番目で[interruption:回線が切れ]ました
+[interruption:Got dc'd] at [rank:27th]	入場待ちの[rank:27]番目で[interruption:回線が切れ]ました
+[interruption:I got dc'd] at [rank:8th]	入場待ちの[rank:8]番目で[interruption:回線が切れ]ました
+[interruption:I got disconnected] at [rank:44th]	入場待ちの[rank:44]番目で[interruption:切断され]ました
+[interruption:Got disconnected] at [rank:18th]	入場待ちの[rank:18]番目で[interruption:切断され]ました
+[interruption:Disconnected] at [rank:15th]	入場待ちの[rank:15]番目で[interruption:切断され]ました
+[interruption:Crashed] at [rank:41st]	入場待ちの[rank:41]番目で[interruption:ゲームが落ち]ました
+[interruption:I crashed] at [rank:29th]	入場待ちの[rank:29]番目で[interruption:ゲームが落ち]ました
+# @clause departed
+[saw:I saw] [observedcount:four] [depart:leave]	[observedcount:4人]が[depart:立ち去る]のを[saw:見ました]
+[saw:We saw] [observedcount:6] [depart:head out]	[observedcount:6人]が[depart:出発する]のを[saw:見ました]
+# @clause stillthere
+[section:The rest] [remainat:are still] [shelter:near the farm]	[section:残り]はまだ[shelter:農場付近]に[remainat:います]
+[section:The others] [remainat:are still hiding] [shelter:in the keep]	[section:ほかの人たち]はまだ[shelter:砦の中]に[remainat:隠れています]
+[section:The rest] [remainat:still hiding] [shelter:there]	[section:残り]はまだ[shelter:そこ]に[remainat:隠れています]
+# @clause together
+All [heading:heading] [direction:se]	全員[direction:南東]に[heading:向かっています]
+All [heading:headed] [direction:west]	全員[direction:西]に[heading:向かっています]
+# @clause rally
+[meet:meet up at] [resourceplace:the mill at ash]	[resourceplace:アッシュ砦の製材所]で[meet:合流しましょう]
+[meet:group up at] [resourceplace:the mine at brk]	[resourceplace:ブルーロード砦の鉱山]で[meet:集合しましょう]
+# @clause revival
+[revive:Need a rez] [vicinity:near the tower]	[vicinity:塔付近]で[revive:蘇生が必要です]
+[revive:Need a res] [vicinity:at ash mine]	[vicinity:アッシュ砦の鉱山]で[revive:蘇生が必要です]
+[revive:I need a rez] [vicinity:at the farm]	[vicinity:農場]で[revive:蘇生が必要です]
+# @clause captured
+[taking:Got both] [resourceplace:the mine] and [remainingplace:the mill]	[resourceplace:鉱山]と[remainingplace:製材所]は[taking:取りました]
+[taking:We got both] [resourceplace:the farm] and [remainingplace:the mill]	[resourceplace:農場]と[remainingplace:製材所]は[taking:取りました]
+[taking:Took both] [resourceplace:the mill] and [remainingplace:the mine]	[resourceplace:製材所]と[remainingplace:鉱山]は[taking:取りました]
+[taking:We took both] [resourceplace:the mine] and [remainingplace:the farm]	[resourceplace:鉱山]と[remainingplace:農場]は[taking:取りました]
+[taking:We took] [resourceplace:the mill] and [remainingplace:the farm]	[resourceplace:製材所]と[remainingplace:農場]は[taking:取りました]
+[taking:Got] [resourceplace:the farm] and [remainingplace:the mine]	[resourceplace:農場]と[remainingplace:鉱山]は[taking:取りました]
+[taking:We got] [resourceplace:the farm] and [remainingplace:the mill]	[resourceplace:農場]と[remainingplace:製材所]は[taking:取りました]
+[taking:Took] [resourceplace:the farm] and [remainingplace:the mine]	[resourceplace:農場]と[remainingplace:鉱山]は[taking:取りました]
+[taking:We got back] [resourceplace:the mine] and [remainingplace:the farm]	[resourceplace:鉱山]と[remainingplace:農場]は[taking:取り返しました]
+[taking:Took back] [resourceplace:the mine] and [remainingplace:the mill]	[resourceplace:鉱山]と[remainingplace:製材所]は[taking:取り返しました]
+[taking:We retook] [resourceplace:the mill] and [remainingplace:the farm]	[resourceplace:製材所]と[remainingplace:農場]は[taking:取り返しました]
+# @clause outstanding
+[lastone:Just] [resourceplace:the mine] [togo:to go]	[lastone:あとは][resourceplace:鉱山][togo:だけです]
+[lastone:Only] [resourceplace:the farm] [togo:left to take]	[lastone:あとは][resourceplace:農場][togo:だけです]
+[lastone:Just] [resourceplace:the mill] [togo:left to grab]	[lastone:あとは][resourceplace:製材所][togo:だけです]
+[lastone:Only] [resourceplace:the farm] [togo:left to flip]	[lastone:あとは][resourceplace:農場][togo:だけです]
+# @clause uncertain
+[unclear:Not sure about] [unseen:the others]	[unseen:ほかの人]は[unclear:分かりません]
+[unclear:I'm not sure about] [unseen:the rest]	[unseen:残りの人]は[unclear:分かりません]
+[unclear:No idea about] [unseen:the other group]	[unseen:もう一方のグループ]は[unclear:見当がつきません]
+[unclear:Dunno about] [unseen:the rest of them]	[unseen:残りの人]は[unclear:分かりません]
+[unclear:Not sure about] [unseen:the other two]	[unseen:ほかの2人]は[unclear:分かりません]
+# @clause rethink
+[thought:Thought it was just] [force:a couple]	[force:2人][thought:かと思いました]
+[thought:I thought it was] [force:a few]	[force:数人][thought:かと思いました]
+[thought:Thought it was] [force:a dozen]	[force:12人][thought:かと思いました]
+[thought:I thought it was just] [force:six]	[force:6人][thought:かと思いました]
+[thought:Thought there were only] [force:nine]	[force:9人][thought:かと思いました]
+[thought:We thought there were] [force:eight]	[force:8人][thought:かと思いました]
+[thought:I thought there were] [force:four]	[force:4人][thought:かと思いました]
+# @clause correction
+[reality:Turns out there are] [force:six] at [site:brk]	[reality:実際には][site:ブルーロード砦]に[force:6人]います
+[reality:Turns out there's] [force:a dozen] at [site:roe]	[reality:実際には][site:ローベック砦]に[force:12人]います
+[reality:There are actually] [force:a few] at [site:ash]	[reality:実際には][site:アッシュ砦]に[force:数人]います
+[reality:There's actually] [force:a couple] at [site:ales]	[reality:実際には][site:アレスウェル砦]に[force:2人]います
+[reality:Turns out its] [force:five] at [site:bruma]	[reality:実際には][site:ブルーマの街]に[force:5人]います
+[reality:Turns out] [force:15] [side:dc] at [site:ash]	[reality:実際には][site:アッシュ砦]に[side:カバナント]が[force:15人]います
+[reality:Actually] [force:a dozen] [side:reds] at [site:bruma]	[reality:実際には][site:ブルーマの街]に[side:パクト]が[force:12人]います
+# @clause blocked
+[cannotplace:Can't place it] [here:there]	[here:そこ]には[cannotplace:出せません]
+[cannotplace:Can't put it down] [here:here]	[here:ここ]には[cannotplace:出せません]
+[cannotplace:I can't place it] [here:here]	[here:ここ]には[cannotplace:出せません]
+[cannotplace:Can't drop it] [here:there]	[here:そこ]には[cannotplace:出せません]
+[cannotplace:Can't put it up] [here:there]	[here:そこ]には[cannotplace:出せません]
+[cannotplace:Can't set it up] [here:here]	[here:ここ]には[cannotplace:出せません]
+[cannotplace:Can't place a camp] [here:here]	[here:ここ]には[cannotplace:前線キャンプを出せません]
+[cannotplace:Can't put a camp down] [here:there]	[here:そこ]には[cannotplace:前線キャンプを出せません]
+[cannotplace:Can't drop a camp] [here:here]	[here:ここ]には[cannotplace:前線キャンプを出せません]
+# @clause proximity
+[landmark:The other camp] is [distance:too close]	[landmark:もう一つの前線キャンプ]が[distance:近すぎます]
+[landmark:The bridge] is [distance:too far away]	[landmark:橋]が[distance:遠すぎます]
+[landmark:The other FC] is [distance:too far]	[landmark:もう一つの前線キャンプ]が[distance:遠すぎます]
+# @clause turn
+[traveler:She] [turned:rounded] [bend:the corner]	[traveler:彼女]は[bend:角]を[turned:曲がりました]
+[traveler:They] [turned:went around] [bend:the bend]	[traveler:彼ら]は[bend:カーブ]を[turned:曲がりました]
+[traveler:He] [turned:turned] [bend:that corner]	[traveler:彼]は[bend:あの角]を[turned:曲がりました]
+[traveler:They] [turned:went round] [bend:the corner]	[traveler:彼ら]は[bend:角]を[turned:曲がりました]
+[traveler:She] [turned:came around] [bend:the bend]	[traveler:彼女]は[bend:カーブ]を[turned:曲がってきました]
+[traveler:He] [turned:came round] [bend:the corner]	[traveler:彼]は[bend:角]を[turned:曲がってきました]
+# @clause transit
+[column:10 reds] [motion:heading] [direction:east]	[column:パクトが10人][direction:東]へ[motion:向かっています]
+[column:A dozen blues] [motion:are heading] [direction:north]	[column:カバナントが12人][direction:北]へ[motion:向かっています]
+[column:3 groups of ad] [motion:moving] [direction:se]	[column:ドミニオンの3グループが][direction:南東]へ[motion:移動中です]
+[column:A group of 8 ep] [motion:are moving] [direction:west]	[column:パクトの8人組が][direction:西]へ[motion:移動中です]
+[column:A few yellows] [motion:riding] [direction:ne]	[column:ドミニオンが数人][direction:北東]へ[motion:馬で向かっています]
+[column:9 dc] [motion:are riding] [direction:sw]	[column:カバナントが9人][direction:南西]へ[motion:馬で向かっています]
+[column:4 blues] [motion:headed] [direction:e]	[column:カバナントが4人][direction:東]へ[motion:向かいました]
+[column:A couple reds] [motion:went] [direction:s]	[column:パクトが2人][direction:南]へ[motion:向かいました]
+[column:7 ad] [motion:rode] [direction:n]	[column:ドミニオンが7人][direction:北]へ[motion:馬で向かいました]
+[column:14 ep] [motion:are headed] [direction:south]	[column:パクトが14人][direction:南]へ[motion:向かっています]
+[column:5 ep] [motion:running] [direction:north]	[column:パクトが5人][direction:北]へ[motion:走って向かっています]
+[column:4 reds] [motion:are running] [direction:w]	[column:パクトが4人][direction:西]へ[motion:走って向かっています]
+[column:16 ep] [motion:headed] [direction:east] from [origin:sej]	[column:パクトが16人][origin:セヤヌス基地]から[direction:東]へ[motion:向かいました]
+[column:A group of 7 blues] [motion:riding] [direction:sw] from [origin:chal]	[column:カバナントの7人組が][origin:チャルマン砦]から[direction:南西]へ[motion:馬で向かっています]
+[column:A group of 9 reds] [motion:heading] from [origin:brk] to [site:sej]	[column:パクトの9人組が][origin:ブルーロード砦]から[site:セヤヌス基地]へ[motion:向かっています]
+[column:A dozen ad] [motion:moving] from [origin:bruma] to [site:the mill]	[column:ドミニオンが12人][origin:ブルーマの街]から[site:製材所]へ[motion:移動中です]
+[column:Two groups of blues] [motion:riding] [towards:back to] [site:the mine]	[column:カバナントの2グループが][towards:再び][site:鉱山]へ[motion:馬で向かっています]
+[column:9 of them] [motion:moving] [towards:back toward] [site:chal]	[column:そのうち9人が][towards:再び][site:チャルマン砦]へ[motion:移動中です]
+[column:3 grps of blues] [motion:moving] to [site:ash]	[column:カバナントの3グループが][site:アッシュ砦]へ[motion:移動中です]
+[column:A group of 14 yellows] [motion:heading] to [site:roe]	[column:ドミニオンの14人組が][site:ローベック砦]へ[motion:向かっています]
+[column:4 grps of blues] [motion:moving] toward [site:ash]	[column:カバナントの4グループが][site:アッシュ砦]へ[motion:移動中です]
+[column:A group of 15 yellows] [motion:heading] toward [site:roe]	[column:ドミニオンの15人組が][site:ローベック砦]へ[motion:向かっています]
+[column:5 grps of blues] [motion:moving] towards [site:ash]	[column:カバナントの5グループが][site:アッシュ砦]へ[motion:移動中です]
+[column:A group of 16 yellows] [motion:heading] towards [site:roe]	[column:ドミニオンの16人組が][site:ローベック砦]へ[motion:向かっています]
+[column:4 groups of reds] [motion:headed] for [site:bruma]	[column:パクトの4グループが][site:ブルーマの街]へ[motion:向かいました]
+[column:A group of 8 ad] [motion:heading] for [site:the bridge]	[column:ドミニオンの8人組が][site:橋]へ[motion:向かっています]
+# @clause positioned
+[column:A group of 6 dc] [whereabouts:outside ash]	[whereabouts:アッシュ砦の外]に[column:カバナントの6人組が]います
+[column:3 grps of ep] [whereabouts:inside the keep]	[whereabouts:砦の中]に[column:パクトの3グループが]います
+[whereabouts:At the bridge] [column:a dozen ad]	[whereabouts:橋]に[column:ドミニオンが12人]います
+[whereabouts:Near chal] [column:9 blues]	[whereabouts:チャルマン砦付近]に[column:カバナントが9人]います
+[site:Bruma] [column:15 ep]	[site:ブルーマの街]に[column:パクトが15人]います
+[site:Roe mine] [column:3 groups of blues]	[site:ローベック砦の鉱山]に[column:カバナントの3グループが]います
+[column:6 of them] [remain:are still] [whereabouts:at the farm]	[whereabouts:農場]に[remain:まだ][column:そのうち6人が]います
+[column:A group of 11 reds] [remain:still] [whereabouts:near brk]	[whereabouts:ブルーロード砦付近]に[remain:まだ][column:パクトの11人組が]います
+[section:The other group] [remain:is still] [whereabouts:at the farm]	[section:もう一方のグループ]は[remain:まだ][whereabouts:農場]にいます
+[section:The rest] [remain:are still] [whereabouts:near the mill]	[section:残り]は[remain:まだ][whereabouts:製材所付近]にいます
+[section:The rest] [stayed:stayed] [whereabouts:at sej]	[section:残り]は[whereabouts:セヤヌス基地]に[stayed:とどまりました]
+[section:Most] [stayed:stayed behind] [whereabouts:at ash]	[section:ほとんどの人]は[whereabouts:アッシュ砦]に[stayed:とどまりました]
+# @clause outbound
+[section:Most of them] [went:headed] [direction:w]	[section:ほとんどの人]は[direction:西]へ[went:向かいました]
+[section:The remaining group] [went:went] [direction:e]	[section:残ったグループ]は[direction:東]へ[went:向かいました]
+# @clause scout
+[spot:I see] [column:8 blues] [whereabouts:at bruma]	[whereabouts:ブルーマの街]に[column:カバナントが8人]いるのを[spot:確認できます]
+[spot:I can see] [column:4 reds] [whereabouts:outside chal]	[whereabouts:チャルマン砦の外]に[column:パクトが4人]いるのを[spot:確認できます]
+[spot:Just spotted] [column:15 ad] [whereabouts:near ash]	[whereabouts:アッシュ砦付近]に[column:ドミニオンが15人]いるのを[spot:今見かけました]
+[spot:Spotted] [column:a group of 6 dc] [whereabouts:at brk]	[whereabouts:ブルーロード砦]に[column:カバナントの6人組が]いるのを[spot:見かけました]
+[spot:We spotted] [column:5 yellows] [whereabouts:near the bridge]	[whereabouts:橋付近]に[column:ドミニオンが5人]いるのを[spot:見かけました]
+[spot:I spotted] [column:7 ep] [whereabouts:by the mill]	[whereabouts:製材所付近]に[column:パクトが7人]いるのを[spot:見かけました]
+[spot:I just saw] [column:a dozen dc] [whereabouts:by the mine]	[whereabouts:鉱山付近]に[column:カバナントが12人]いるのを[spot:今見かけました]
+[spot:Just saw] [column:5 reds] [whereabouts:near chal]	[whereabouts:チャルマン砦付近]に[column:パクトが5人]いるのを[spot:今見かけました]
+[spot:Saw] [column:2 ad] [whereabouts:at sej]	[whereabouts:セヤヌス基地]に[column:ドミニオンが2人]いるのを[spot:見かけました]
+[spot:I saw] [column:6 ad] [whereabouts:at chal]	[whereabouts:チャルマン砦]に[column:ドミニオンが6人]いるのを[spot:見かけました]
+[spot:We saw] [column:8 ep] [whereabouts:near brk]	[whereabouts:ブルーロード砦付近]に[column:パクトが8人]いるのを[spot:見かけました]
+[column:13 reds] seen [whereabouts:near ash]	[whereabouts:アッシュ砦付近]で[column:パクトが13人]目撃されました
+[column:3 of them] seen [whereabouts:by the farm]	[whereabouts:農場付近]で[column:そのうち3人が]目撃されました
+# Questions use the same sites and sides as reports.
+[askcount:Any idea] how many [side:blues] at [site:roe]	[site:ローベック砦]に[side:カバナント]が何人いるか[askcount:分かりますか]
+[askcount:Anyone know] how many [side:ep] at [site:ash]	[site:アッシュ砦]に[side:パクト]が何人いるか[askcount:分かる人いますか]
+[askcount:Does anyone know] how many [side:yellows] at [site:brk]	[site:ブルーロード砦]に[side:ドミニオン]が何人いるか[askcount:分かる人いますか]
+[askcount:Do you know] how many [side:dc] at [site:sej]	[site:セヤヌス基地]に[side:カバナント]が何人いるか[askcount:分かりますか]
+[askcount:Any idea] how many are at [site:sej]	[site:セヤヌス基地]に何人いるか[askcount:分かりますか]
+[askcount:Anyone know] how many are at [site:the bridge]	[site:橋]に何人いるか[askcount:分かる人いますか]
+[askcount:Do you know] if we can port to [site:chal] yet	もう[site:チャルマン砦]にテレポートできるか[askcount:分かりますか]
+[askcount:Anyone know] if we can port to [site:ales] yet	もう[site:アレスウェル砦]にテレポートできるか[askcount:分かる人いますか]
+[askport:Can we port to] [site:brk] yet	もう[site:ブルーロード砦]に[askport:テレポートできますか]
+[askport:Can you port to] [site:roe] yet	もう[site:ローベック砦]に[askport:テレポートできますか]
+[askport:Can I port to] [site:chal] yet	もう[site:チャルマン砦]に[askport:テレポートできますか]
+[askcount:Anyone see] where [side:ad] went	[side:ドミニオン]がどこに行ったか[askcount:見た人いますか]
+[askcount:Did anyone see] where [side:dc] went	[side:カバナント]がどこに行ったか[askcount:見た人いますか]
+# @clause positioned
+[side:Blues] [whereabouts:near sej] [force:about 11]	[whereabouts:セヤヌス基地付近]に[side:カバナント]が[force:約11人]います
+[side:AD] [whereabouts:at brindle] [force:maybe 8]	[whereabouts:ブリンドル砦]に[side:ドミニオン]が[force:8人ほど]います
+[whereabouts:At bruma] [column:15 reds] [motion:heading] to [site:the farm]	[whereabouts:ブルーマの街]から[column:パクトが15人]、[site:農場]へ[motion:向かっています]
+[whereabouts:Near the mine] [column:7 dc] [motion:riding] to [site:ash]	[whereabouts:鉱山付近]から[column:カバナントが7人]、[site:アッシュ砦]へ[motion:馬で向かっています]
+[whereabouts:At the farm] [column:a dozen blues] [motion:heading] [direction:east]	[whereabouts:農場]から[column:カバナントが12人]、[direction:東]へ[motion:向かっています]
+[whereabouts:Near brk] [column:10 ep] [motion:riding] [direction:nw]	[whereabouts:ブルーロード砦付近]から[column:パクトが10人]、[direction:北西]へ[motion:馬で向かっています]

@@ -1,0 +1,33 @@
+# Change relative structure, word order and the source of change.
+lore	For years, the crown has been hidden in the temple.	長年、王冠は神殿の中に隠されている。
+lore	The letter has been hidden for months beneath the floor.	手紙は何カ月も床下に隠されている。
+lore	The dagger has been hidden under the bed for three years.	短剣は3年間ベッドの下に隠されている。
+lore	A silver key hidden in the wall for many years.	長年壁の中に隠されていた銀の鍵。
+lore	A letter that may have been written by a soldier.	兵士が書いたかもしれない手紙。
+lore	This sword could have been forged before the battle.	この剣は戦いの前に鍛えられたかもしれない。
+lore	The portrait has been painted over twice, but the face is still visible.	肖像は2回上塗りされているが、顔はまだ見える。
+lore	The signature has been scratched out and the date painted over.	署名は削り取られ、日付は上塗りされている。
+lore	The name was rubbed off, but the date was not.	名前はこすり落とされたが、日付はこすり落とされなかった。
+lore	Nobody knows why this flame never goes out.	なぜこの炎が決して消えないのか、誰も知らない。
+lore	No one knows who has opened the chest.	誰が宝箱を開けたのか、誰も知らない。
+lore	The door has never been opened, and nobody knows why.	扉は一度も開けられたことがなく、その理由は誰も知らない。
+lore	The paper is thin as a leaf, the ink dark as night.	紙は葉のように薄く、インクは夜のように暗い。
+lore	Only the pages are wet, not the cover.	濡れているのはページだけで、表紙は濡れていない。
+lore	The hilt is cold, but not the blade.	冷たいのは柄で、刃は冷たくない。
+lore	The first page is dry and the last still wet.	最初のページは乾いていて、最後のページはまだ濡れている。
+lore	The blade is as sharp as a knife, but the tip is dull.	刃はナイフのように鋭いが、先端は鈍い。
+lore	The writing on the page has faded away.	ページの文字は色あせて消えている。
+lore	The years have eaten away at the inscription.	碑文は長い年月にむしばまれている。
+lore	The waves have worn away the edges of the stone.	石の縁は波に削られている。
+lore	The edges of the shield have been eaten away by rust.	盾の縁は錆にむしばまれている。
+lore	The edge of the knife has been sharpened.	ナイフの刃先は研がれている。
+lore	This old house remembers every winter.	この古い家はすべての冬を覚えている。
+lore	The dagger has never seen the light of day.	短剣は一度も日の目を見たことがない。
+effect	You cannot gain any more stacks until all stacks expire.	すべてのスタックが切れるまで追加のスタックは得られない。
+effect	Until you leave combat, this effect can't occur again.	戦闘を離れるまでこの効果は再発動しない。
+effect	This effect cannot activate until 5 seconds have passed.	5秒が経過するまでこの効果は発動しない。
+effect	You can gain stacks until the effect ends.	効果が終了するまでスタックを得られる。
+chat	Think we can make it back without getting caught?	捕まらずに戻れると思う？
+chat	Can I get through without being noticed by the guards?	衛兵に気づかれずに通り抜けられるかな？
+chat	Think we can get the scroll without anyone seeing us?	誰にも見つからずに星霜の書を取れると思う？
+chat	Can we sneak out without the boss noticing?	ボスに気づかれずにこっそり抜け出せるかな？

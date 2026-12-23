@@ -1,0 +1,29 @@
+# Second pass. New combinations and exceptions.
+lore	No one has ever worn this amulet.	このアミュレットは誰も身に着けたことがない。
+lore	This box has never been locked.	この箱は一度も施錠されたことがない。
+lore	Not all of the pages have been torn out.	すべてのページが破り取られたわけではない。
+lore	None of the letters have been read.	どの手紙も読まれていない。
+lore	This seal has not yet been broken.	この封印はまだ破られていない。
+lore	The book has been read, but the letter has not.	本は読まれているが、手紙は読まれていない。
+lore	The lock has been broken and repaired many times.	錠は何度も壊されては修理されている。
+lore	The key no longer fits this door.	鍵は今はもうこの扉に合わない。
+lore	The blade has never been sharpened or polished.	刃は一度も研がれたり磨かれたりしたことがない。
+lore	A name has been scratched out.	名前が削り取られている。
+lore	The name of the owner has been rubbed off.	持ち主の名前はこすり落とされている。
+lore	The armor is not as light as it seems.	鎧は見た目ほど軽くない。
+lore	This mirror is as dark as a moonless night.	この鏡は月のない夜のように暗い。
+lore	The stone feels like ice.	石は氷のように感じられる。
+lore	The blade drinks the blood of its victims.	刃は犠牲者の血を吸う。
+lore	The old house seems to be asleep.	古い家は眠っているようだ。
+lore	A sword that has never drawn blood.	一度も血を流させたことがない剣。
+lore	This blade has seen better days.	この刃も今ではすっかり傷んでいる。
+lore	Only the last page has been removed.	最後のページだけが取り除かれている。
+lore	The box is empty, but the lid has never been opened.	箱は空だが、蓋は一度も開けられたことがない。
+lore	The door has been left open.	扉は開けたままになっている。
+lore	The words have been written in blood.	文字は血で書かれている。
+lore	No trace of ink remains.	インクの痕跡は少しも残っていない。
+lore	The silver ring looks like gold, but it is not.	銀の指輪は金に見えるが、金ではない。
+effect	You can only gain 3 stacks every 12 seconds.	スタックは12秒につき3つしか得られない。
+effect	You may gain only one stack every 2 minutes.	スタックは2分につき1つしか得られない。
+chat	Do you think we can sneak in before the guards notice us?	衛兵に見つかる前に忍び込めると思う？
+chat	Think I can get back before they spot me?	見つかる前に戻れると思う？

@@ -1,0 +1,713 @@
+# Synthetic chat. Cycle, topic, English source and independent Japanese reference.
+a	inc	inc roe farm 12+ ep from sej	セヤヌス基地からローベック砦の農場にパクトが12人以上接近中
+a	inc	20+ blues inc brk from chal	チャルマン砦からブルーロード砦にカバナントが20人以上接近中
+a	inc	AD inc from nikel to ash lm!	ニケリ基地からアッシュ砦の製材所にドミニオンが接近中！
+a	inc	10-15 reds heading to ales mine	パクトが10〜15人、アレスウェル砦の鉱山に向かっています
+a	inc	ep inc chal fd 30+ need help asap	チャルマン砦の正門にパクトが30人以上接近中。至急応援お願いします
+a	inc	inc 8 dc at bleaks from the north	北から侵入者の基地にカバナントが8人接近中
+a	inc	about 15 yellows at bruma	ブルーマの街にドミニオンが約15人
+a	inc	roe bd inc 6 blues	ローベック砦の裏門にカバナントが6人接近中
+a	inc	large group of EP heading from Arrius to Blue Road Keep.	パクトの大集団がアリウス砦からブルーロード砦に向かっています。
+a	inc	any eyes on sej? how many reds are there?	セヤヌス基地の様子が分かる人いますか？パクトは何人いますか？
+a	inc	15+ AD at ash, not ales.	アレスウェル砦ではなくアッシュ砦にドミニオンが15人以上います。
+a	inc	nvm, false alarm. roe is clear now.	訂正、誤報です。ローベック砦はもう安全です。
+a	state	chal ua, fd at 35%, inner still up	チャルマン砦が攻撃されています。正門は残り35%。内門はまだ無事です
+a	state	BRK is no longer lit. Can we port there now?	ブルーロード砦への攻撃は収まりました。もうそこにテレポートできますか？
+a	state	ash mine flipped, farm still ours	アッシュ砦の鉱山の支配陣営が変わりました。農場はまだ味方のものです
+a	state	We just lost the farm at Roe. DC took the mill too.	ローベック砦の農場を取られたところです。カバナントに製材所も取られました。
+b	travel	Can't port to Chal, all 3 rss are red.	資源拠点3か所がすべてパクト領なので、チャルマン砦にテレポートできません。
+b	travel	If we lose the mine at Ash too, we won't be able to port back until we get a resource back.	アッシュ砦の鉱山まで取られると、資源拠点を1つ取り返すまでテレポートで戻れません。
+b	travel	Is the port to Roe still cut? I can ride from Nikel if it is.	ローベック砦へのテレポートはまだ使えませんか？そうならニケリ基地から馬で行けます。
+b	travel	If you can't port to BRK, ride from Arrius and meet us at the farm.	ブルーロード砦にテレポートできなければ、アリウス砦から馬で来て農場で合流してください。
+b	travel	Port to ales is back up. No need to ride anymore.	アレスウェル砦へのテレポートが復旧しました。もう馬で行く必要はありません。
+b	crown	Where's crown headed? I'm still stuck in a loading screen.	リーダーはどこに向かっていますか？まだロード画面から進めません。
+b	crown	Stay on crown and don't chase them to the farm.	リーダーから離れず、農場まで深追いしないでください。
+b	crown	Wait for crown before you go in, we're still missing half the group.	まだグループの半分が来ていないので、中に入る前にリーダーを待ってください。
+b	camp	fc up west of sej, rez at camp pls	セヤヌス基地の西に前線キャンプが出ています。キャンプで復活してください
+b	camp	Camp is down. Don't release yet, I can rez you.	前線キャンプは使えません。まだ復活地点に戻らないでください。私が蘇生できます。
+b	scroll	Who has our scroll? Last seen at Chal mine heading towards Bleakers.	こちらの星霜の書を持っているのは誰ですか？最後に確認したのはチャルマン砦の鉱山で、侵入者の基地に向かっていました。
+b	scroll	Scroll runner just passed Sej on the way to Alessia.	星霜の書の運び手がアレッシア砦に向かう途中でセヤヌス基地を通過したところです。
+b	scroll	Our scroll is back at the temple. Thanks for the escort!	こちらの星霜の書は神殿に戻りました。護衛ありがとう！
+b	long	If we can't port to Roe, regroup at Nikel instead. Otherwise meet at Roe mine.	ローベック砦にテレポートできなければ、代わりにニケリ基地で再集合しましょう。そうでなければローベック砦の鉱山で合流しましょう。
+b	long	Don't leave until we get the def tick, then follow crown to Ash.	防衛ティックが入るまで離れず、そのあとリーダーについてアッシュ砦へ向かってください。
+b	long	By the time we got to Chal, the fight was already over.	チャルマン砦に着いた頃には、もう戦闘は終わっていました。
+c	inc	25+ EP coming from Ales to Chal, need numbers!	アレスウェル砦からチャルマン砦にパクトが25人以上接近中。もっと人数が必要です！
+c	inc	inc ad x12 roe fd from se	南東からローベック砦の正門にドミニオンが12人接近中
+c	inc	20ish blues at brk mine	ブルーロード砦の鉱山にカバナントが約20人
+c	inc	DC ball group moving from Glade to Ash.	カバナントのボールグループがグレイドミスト砦からアッシュ砦に移動中です。
+c	inc	EP inc Roe from Ash, not Nikel.	ニケリ基地ではなくアッシュ砦からローベック砦にパクトが接近中です。
+c	inc	Any reds left at Sej or is it clear?	セヤヌス基地にまだパクトがいますか？もう安全ですか？
+c	inc	nvm not dc, it's ad	訂正、カバナントではなくドミニオンです
+c	state	FD 55% outer 20% inner 100%	正門は残り55%。外壁は残り20%。内門は残り100%
+c	state	Ash is flagged again. Can anyone confirm how many are there?	アッシュ砦がまた攻撃されています。現地の敵の人数を確認できる人はいますか？
+c	state	We still own the farm, but we lost the mine and the mill.	農場はまだ味方のものですが、鉱山と製材所は取られました。
+c	route	If you can't port to Ash ride from Glade instead. Don't wait for me.	アッシュ砦にテレポートできなければ、代わりにグレイドミスト砦から馬で来てください。私を待たないでください。
+c	route	If Roe is still flagged, we'll have to ride from Alessia.	ローベック砦がまだ攻撃されているなら、アレッシア砦から馬で行くしかありません。
+c	scroll	AD picked up our scroll at BRK and is heading to Sej.	ドミニオンがブルーロード砦でこちらの星霜の書を拾い、セヤヌス基地に向かっています。
+c	camp	Any camps up near Chal? I'm on cooldown for 2 mins.	チャルマン砦の近くに使える前線キャンプはありますか？私はあと2分クールダウン中です。
+c	chat	lfg gh ep, can heal or dps	グレイホストのパクトでグループを探しています。ヒーラーかDPSを出せます
+c	chat	Anyone running a group in Gray Host? I can bring a healer.	グレイホストでグループを組んでいる人いますか？ヒーラーを出せます。
+c	chat	still in q for gh, 17 ahead of me	まだグレイホストの入場待ちです。前に17人います
+c	chat	got dc'd again, can someone reinv me when I'm back?	また回線が切れました。戻ったら誰か再招待してもらえますか？
+c	chat	did anyone else miss the def tick?	ほかにも防衛ティックをもらえなかった人いますか？
+c	chat	Thanks for the group, gonna log after the next tick.	グループありがとう。次のティックが入ったらログアウトします。
+d	inc	Inc 15 ep chal fd	チャルマン砦の正門にパクトが15人接近中
+d	inc	AD inc from the south, 12+	南からドミニオンが12人以上接近中
+d	inc	DC incoming to Ales mine from the east, need help now!	東からアレスウェル砦の鉱山にカバナントが接近中。今すぐ応援お願いします！
+d	state	Can anyone confirm if Roe is still flagged?	ローベック砦がまだ攻撃されているか確認できる人はいますか？
+d	state	No port to Ash atm. Wait for tick then port to Chal.	今はアッシュ砦にテレポートできません。ティックが入るのを待ってからチャルマン砦にテレポートしてください。
+d	crown	crown dc'd, pass lead pls	リーダーの回線が切れました。リーダーを交代してください
+d	crown	I was following crown but got stuck in a load screen.	リーダーについていっていたのですが、ロード画面から進めなくなりました。
+d	queue	GH queue is 42. Anyone running a group in Blackreach?	グレイホストは42人待ちです。ブラックリーチでグループを組んでいる人いますか？
+d	ap	How much AP did you get from that tick?	さっきのティックで同盟ポイントはいくら入りましたか？
+d	travel	Are we going to Ash or Ales?	行き先はアッシュ砦とアレスウェル砦のどちらですか？
+d	chat	Anyone else getting crazy lag or is it just me?	ほかにもラグがひどい人いますか？私だけですか？
+d	chat	I can stay for another 20 minutes but then I have to go.	あと20分はいられますが、そのあとは抜けないといけません。
+d	chat	I didn't mean to leave the group, can you invite me back?	グループを抜けるつもりはありませんでした。再招待してもらえますか？
+d	chat	Not sure if anyone still needs it, but I can share the quest.	まだ必要な人がいるか分かりませんが、クエストを共有できます。
+d	chat	I can wait a bit if you're almost done.	もうすぐ終わるなら少し待てます。
+d	chat	Let's give it one more try before we call it a night.	今日はここまでにする前に、もう一度挑戦しましょう。
+d	chat	If I get kicked back to the login screen again I'm calling it a night.	またログイン画面に戻されたら、今日はもう落ちます。
+d	chat	Sorry about the lag, I thought you were right behind me.	ラグでごめん、すぐ後ろにいると思っていました。
+d	social	I'm fine with waiting a bit longer if you're almost done, just let me know.	もうすぐ終わるならもう少し待てるので、ひと声かけてください。
+d	trade	If I buy all 7, would you accept 33.25k ea instead of 35k?	7個とも買うなら、1個35,000ゴールドのところを33,250ゴールドで譲ってもらえますか？
+e	inc	BRK ua 10+ AD	ブルーロード砦がドミニオン10人以上に攻撃されています
+e	inc	10 dc near ales mine	アレスウェル砦の鉱山付近にカバナントが10人
+e	inc	We have 2 groups at Chal.	チャルマン砦に味方が2グループいます。
+e	inc	20+ inc from the south to brk farm	南からブルーロード砦の農場に敵が20人以上接近中
+e	state	We can't port to Ash because all 3 resources are red.	資源拠点3か所がすべてパクト領なので、アッシュ砦にテレポートできません。
+e	state	AD took all three resources at Chal.	ドミニオンがチャルマン砦の資源拠点を3か所とも取りました。
+e	state	Chal flagged, can't port	チャルマン砦が攻撃されています。テレポートできません
+e	camp	Is there a camp up at Ales?	アレスウェル砦に使える前線キャンプはありますか？
+e	camp	no camp at ash	アッシュ砦に前線キャンプはありません
+e	camp	Don't release. Camp is up.	復活地点に戻らないでください。前線キャンプが出ています。
+e	chat	lfg ep gh can heal	グレイホストのパクトでグループを探しています。ヒーラーを出せます
+e	chat	any groups in gh?	グレイホストで活動中のグループはありますか？
+e	chat	dc'd, back in q	回線が切れて、また入場待ちです
+e	chat	Anyone able to share the scout quest?	偵察クエストを共有できる人いますか？
+e	scroll	Anyone got eyes on the scroll?	星霜の書の位置が分かる人いますか？
+e	scroll	DC heading north with scroll	カバナントが星霜の書を持って北に向かっています
+e	crown	Crown disconnected, can someone pass lead?	リーダーの回線が切れました。誰かリーダーを交代してもらえますか？
+e	chat	I can stay for another 10 mins, but then I have to go.	あと10分はいられますが、そのあとは抜けないといけません。
+# Final evaluation written after the last translation changes. Keep separate from teacher and development rounds.
+audit	inc	18-22 blues inc Roe lm from the north	北からローベック砦の製材所にカバナントが18〜22人接近中
+audit	inc	inc at Fort Warden front gate 14+ reds from Rayles!	レイレス砦からウォーデン砦の正門にパクトが14人以上接近中！
+audit	inc	around 9 yellows near Blue Road Keep mine, need help now!	ブルーロード砦の鉱山付近にドミニオンが約9人。今すぐ応援お願いします！
+audit	inc	2 groups of blues at Bruma. Any eyes on Vlas?	ブルーマの街にカバナントが2グループいます。ヴラスタルスの街の様子が分かる人いますか？
+audit	inc	Not sure how many, maybe a dozen reds just rode past the mill.	正確な人数は分かりませんが、パクトが十数人ほど馬で製材所を通り過ぎたところです。
+audit	inc	DC inc Fort Ash from Nikel, not Glade.	グレイドミスト砦ではなくニケリ基地からアッシュ砦にカバナントが接近中です。
+audit	state	Ales flagged 20+ reds, outer at 40%, inner still up	アレスウェル砦がパクト20人以上に攻撃されています。外壁は残り40%。内門はまだ無事です
+audit	state	Nvm, wrong faction. 13 blues and 6 yellows at Chal farm.	訂正、陣営を間違えました。チャルマン砦の農場にカバナントが13人、ドミニオンが6人。
+audit	state	The mine is blue again but both of the other resources are still red.	鉱山はカバナント領に戻りましたが、ほかの資源拠点2か所はまだパクト領です。
+audit	route	If we lose the mill at Brindle too, we can't port back until we get the farm back.	ブリンドル砦の製材所まで取られると、農場を取り返すまでテレポートで戻れません。
+audit	route	We can't port to Glade, all three rss are yellow. We'll have to ride from Rayles instead.	資源拠点3か所がすべてドミニオン領なので、グレイドミスト砦にテレポートできません。代わりにレイレス砦から馬で行くしかありません。
+audit	route	Regroup at Fare instead if we can't port to Black Boot. Otherwise meet at Black Boot farm.	ブラックブート砦にテレポートできなければ、代わりにフェアユール砦で再集合しましょう。そうでなければブラックブート砦の農場で合流しましょう。
+audit	route	If you can't port to Chal, ride from Bleaks and meet us at the mine.	チャルマン砦にテレポートできなければ、侵入者の基地から馬で来て鉱山で合流してください。
+audit	route	By the time we got to Alessia, the keep had already flipped. Is port up at Sej?	アレッシア砦に着いた頃には、もう砦の支配陣営が変わっていました。セヤヌス基地へのテレポートは使えますか？
+audit	camp	fc up sw of brindle, don't release yet	ブリンドル砦の南西に前線キャンプが出ています。まだ復活地点に戻らないでください
+audit	camp	No camp at Drakelowe. Anyone need a rez at Drake mine?	ドレイクロー砦に前線キャンプはありません。ドレイクロー砦の鉱山で蘇生が必要な人はいますか？
+audit	camp	Is the camp west of Chal still up or did it go down?	チャルマン砦の西の前線キャンプはまだ使えますか？もう使えなくなりましたか？
+audit	crown	Crown crashed, wait for the rest of the group. Don't go in yet, we're still regrouping.	リーダーのゲームが落ちました。残りのメンバーを待ってください。まだ再集合しているところなので、まだ中に入らないでください。
+audit	crown	Don't leave until we get the def tick, then follow crown to Fort Warden.	防衛ティックが入るまで離れず、そのあとリーダーについてウォーデン砦へ向かってください。
+audit	scroll	Our scroll runner just passed Blue Road Keep on the way to Arrius.	味方の星霜の書の運び手がアリウス砦に向かう途中でブルーロード砦を通過したところです。
+audit	scroll	EP picked up the scroll at Glade and is heading to Ash. Any eyes on the scroll?	パクトがグレイドミスト砦で星霜の書を拾い、アッシュ砦に向かっています。星霜の書の位置が分かる人いますか？
+audit	scroll	We lost sight of the runner somewhere between Sej and Alessia.	セヤヌス基地とアレッシア砦の間で星霜の書の運び手を見失いました。
+audit	party	LFG DC Blackreach, can heal or dps	ブラックリーチのカバナントでグループを探しています。ヒーラーかDPSを出せます
+audit	party	Still in queue for Gray Host, 53 ahead of me. Can someone share the scout quest?	まだグレイホストの入場待ちです。前に53人います。偵察クエストを誰か共有してもらえますか？
+audit	party	Can I get an invite when a spot opens up? I'm still 7th in queue.	空きができたら招待してもらえますか？まだ入場待ちの7番目です。
+audit	chat	Got dc'd, back in q. If I get disconnected again, don't wait for me.	回線が切れて、また入場待ちです。また回線が切れたら、私を待たないでください。
+audit	chat	I can stay another 25 mins, but then I need to leave.	あと25分はいられますが、そのあとは抜けないといけません。
+audit	chat	Not sure if you're still looking, but I can join. I didn't mean to decline the invite, can you send another invite?	まだ募集しているか分かりませんが、参加できます。招待を断るつもりはありませんでした。もう一度招待してもらえますか？
+audit	chat	Sorry, I thought you were still here. I can wait a bit if you're almost there.	ごめん、まだここにいると思っていました。もうすぐ着くなら少し待てます。
+audit	chat	I'd be happy to stay if you still need me, but my group is waiting on me.	まだ私が必要なら残りたいのですが、グループのみんなが私を待っています。
+# 1.16.0 development, the old audit is now a regression set.
+f	inc	Not sure how many, maybe a dozen blues just rode past Nikel.	正確な人数は分かりませんが、カバナントが十数人ほど馬でニケリ基地を通り過ぎたところです。
+f	inc	About a dozen reds inc Bleaks from the south!	南から侵入者の基地にパクトが約12人接近中！
+f	inc	Idk how many, maybe 15 AD just passed the farm.	正確な人数は分かりませんが、ドミニオンが15人ほど農場を通過したところです。
+f	inc	Half a dozen blues riding past Ash mine	カバナントが6人、馬でアッシュ砦の鉱山を通り過ぎています
+f	inc	A couple of yellows at Sej	セヤヌス基地にドミニオンが2人
+f	inc	At least 13 reds heading to Blue Road Keep	パクトが13人以上、ブルーロード砦に向かっています
+f	inc	A few blues just ran past the lumber mill.	カバナントが数人、製材所を走って通り過ぎたところです。
+f	inc	Two dozen EP inc Chal fd from the west	西からチャルマン砦の正門にパクトが24人接近中
+f	state	The farm is yellow again, but the other two resources are still blue.	農場はドミニオン領に戻りましたが、ほかの資源拠点2か所はまだカバナント領です。
+f	state	Ash mine is red again but the other two are still blue.	アッシュ砦の鉱山はパクト領に戻りましたが、ほかの資源拠点2か所はまだカバナント領です。
+f	state	LM blue again, other 2 rss still red	製材所はカバナント領に戻りました。ほかの資源拠点2か所はまだパクト領です
+f	state	The mill is still yellow. The mine is red again.	製材所はまだドミニオン領です。鉱山はパクト領に戻りました。
+f	state	The mine and farm are still red.	鉱山と農場はまだパクト領です。
+f	state	Brindle farm is blue again but the mill is still yellow.	ブリンドル砦の農場はカバナント領に戻りましたが、製材所はまだドミニオン領です。
+f	state	The farm at Ales is still blue.	アレスウェル砦の農場はまだカバナント領です。
+f	state	All three resources at Chal are red again.	チャルマン砦の資源拠点3か所すべてがパクト領に戻りました。
+g	camp	Is the FC east of Glade still up or did it go down?	グレイドミスト砦の東の前線キャンプはまだ使えますか？もう使えなくなりましたか？
+g	camp	Camp sw of Sej still up?	セヤヌス基地の南西の前線キャンプはまだ使えますか？
+g	camp	Is there still a camp north of Blue Road Keep?	ブルーロード砦の北にまだ前線キャンプはありますか？
+g	camp	Is the camp at Roe mine still up?	ローベック砦の鉱山の前線キャンプはまだ使えますか？
+g	camp	FC near Nikel down, need another camp	ニケリ基地付近の前線キャンプは使えなくなりました。新しい前線キャンプが必要です
+g	camp	The camp NW of Ales is down.	アレスウェル砦の北西の前線キャンプは使えなくなりました。
+g	camp	Is the camp still up west of Ash?	アッシュ砦の西の前線キャンプはまだ使えますか？
+g	camp	Is the camp near Bruma still up or is it down?	ブルーマの街付近の前線キャンプはまだ使えますか？もう使えなくなりましたか？
+g	scroll	We lost sight of the scroll runner somewhere between Chal and Bleaks.	チャルマン砦と侵入者の基地の間で星霜の書の運び手を見失いました。
+g	scroll	Lost the runner between Nikel and Roe	ニケリ基地とローベック砦の間で星霜の書の運び手を見失いました
+g	scroll	Last saw the runner heading east from Sej.	星霜の書の運び手を最後に見たときは、セヤヌス基地から東に向かっていました。
+g	scroll	I lost sight of our scroll runner near the farm.	農場付近で味方の星霜の書の運び手を見失いました。
+g	scroll	Can't see the runner anymore. Any eyes on the scroll?	もう星霜の書の運び手が見えません。星霜の書の位置が分かる人いますか？
+g	scroll	Any eyes on the runner between Ash and Glade?	アッシュ砦とグレイドミスト砦の間で星霜の書の運び手を見た人いますか？
+g	scroll	Lost visual on the scroll south of Vlas	ヴラスタルスの街の南で星霜の書を見失いました
+g	scroll	We lost sight of the runner near Fort Warden. Last saw him heading south.	ウォーデン砦付近で星霜の書の運び手を見失いました。最後に見たときは南に向かっていました。
+h	queue	Can I get an inv when a slot opens up? Still 21st in q.	空きができたら招待してもらえますか？まだ入場待ちの21番目です。
+h	queue	I'm 13th in the queue. Invite me when you have room.	入場待ちの13番目です。空きができたら招待してください。
+h	queue	I'm still 32nd in queue for Gray Host.	まだグレイホストの入場待ちの32番目です。
+h	queue	I'm 1st in q now!	今は入場待ちの1番目です！
+h	queue	Still 11 ahead of me in queue	入場待ちでまだ前に11人います
+h	queue	I'm #27 in the queue. Can you hold my spot?	入場待ちの27番目です。私の枠を取っておいてもらえますか？
+h	queue	23rd in queue, inv when there's room pls	入場待ちの23番目です。空きができたら招待お願いします
+h	queue	Can you invite me if a spot opens up? I can heal.	空きができたら招待してもらえますか？ヒーラーを出せます。
+h	queue	Still 43rd in q for GH, don't wait for me.	まだグレイホストの入場待ちの43番目です。私を待たないでください。
+h	chat	I'd be happy to stay if you still need me, but my friends are waiting for me.	まだ私が必要なら残りたいのですが、友達が私を待っています。
+h	chat	I'd love to help if you need a healer, but my group is waiting for me.	ヒーラーが必要なら手伝いたいのですが、グループのみんなが私を待っています。
+h	chat	If you still need me, I can stay for another 20 minutes.	まだ私が必要なら、あと20分いられます。
+h	chat	I can stay another 15 mins if you still need a tank.	まだタンクが必要なら、あと15分いられます。
+h	chat	I'd stay longer, but I have to get up early tomorrow.	もう少し残りたいのですが、明日は早起きしないといけません。
+h	chat	I'd love to join but I'm still in queue.	参加したいのですが、まだ入場待ちです。
+h	chat	If u still need a healer I can help, but I need to leave in 10 mins.	まだヒーラーが必要なら手伝えますが、あと10分で抜けないといけません。
+h	chat	I'd be happy to help, but I promised my guild I'd run trials with them.	手伝いたいのですが、ギルドのみんなと試練に行く約束をしています。
+h	chat	I can fill in until you find a replacement.	代わりの人が見つかるまで、私が穴埋めできます。
+i	inc	Not sure on numbers but looks like a dozen reds inc BRK from Ash	正確な人数は分かりませんが、アッシュ砦からブルーロード砦にパクトが約12人接近中
+i	inc	Half a dozen EP rode past the mine heading towards Roe	パクトが6人、馬で鉱山を通り過ぎてローベック砦に向かっています
+i	inc	saw about 12 reds heading from Roe to Nikel	パクトが約12人、ローベック砦からニケリ基地に向かうのを見ました
+i	inc	Maybe 15 yellows just rode past the mill, heading to Ash	ドミニオンが15人ほど、馬で製材所を通り過ぎてアッシュ砦に向かっています
+i	state	The mine and the mill are still yellow.	鉱山と製材所はまだドミニオン領です。
+i	state	Roe farm blue again, mine and lm still red	ローベック砦の農場はカバナント領に戻りました。鉱山と製材所はまだパクト領です
+i	state	Two of the three resources are still red.	資源拠点3か所のうち2か所はまだパクト領です。
+i	state	Chal farm flipped back to blue, mine still red	チャルマン砦の農場はカバナント領に戻りました。鉱山はまだパクト領です
+i	camp	fc down west of bleaks, need another asap	侵入者の基地の西の前線キャンプは使えなくなりました。至急新しい前線キャンプが必要です
+i	camp	camp still up at brk?	ブルーロード砦の前線キャンプはまだ使えますか？
+i	camp	Is the camp nw of Glade gone or can we still use it?	グレイドミスト砦の北西の前線キャンプはもうなくなりましたか？まだ使えますか？
+i	camp	Camp east of Ash still up. FC near the mine down.	アッシュ砦の東の前線キャンプはまだ使えます。鉱山付近の前線キャンプは使えなくなりました。
+i	scroll	lost sight of runner between brk and sej, last seen heading east	ブルーロード砦とセヤヌス基地の間で星霜の書の運び手を見失いました。最後に目撃されたときは東に向かっていました
+i	scroll	Any eyes on our runner? Lost sight of him near Brindle.	味方の星霜の書の運び手の位置が分かる人いますか？ブリンドル砦付近で見失いました。
+i	scroll	Last seen heading west from Ales	最後に目撃されたときはアレスウェル砦から西に向かっていました
+i	scroll	Anyone seen the scroll runner?	星霜の書の運び手を見た人いますか？
+j	queue	Got dc'd, now I'm 21st in queue	回線が切れて、今は入場待ちの21番目です
+j	queue	If a spot opens up can I get an inv?	空きができたら招待してもらえますか？
+j	queue	Still 18th in q. Can you save my spot until I get in?	まだ入場待ちの18番目です。入れるまで私の枠を取っておいてもらえますか？
+j	queue	Was 3rd in queue, now I'm 27th.	入場待ちの3番目でしたが、今は27番目です。
+j	chat	I'll stay until you find a healer but I need to leave in 10 mins	ヒーラーが見つかるまで残りますが、あと10分で抜けないといけません
+j	chat	I can stay if u still need me	まだ私が必要なら残れます
+j	chat	I can't stay much longer. My group is waiting on me.	もうあまり長くはいられません。グループのみんなが私を待っています。
+j	chat	I'd love to join, but I've only got 20 mins before I have to log off.	参加したいのですが、ログアウトまであと20分しかありません。
+j	chat	We can wait if you're on your way, but let us know if you can't make it.	こちらに向かっているなら待てますが、来られない場合は知らせてください。
+j	trade	Will you take 75k for both if I can pick them up in 10 mins?	10分後に取りに行けるなら、両方合わせて75,000ゴールドで譲ってもらえますか？
+j	trade	Can you do 1.25m for all if I pick them up in 15 minutes?	15分後に取りに行くなら、全部で1,250,000ゴールドにしてもらえますか？
+j	trade	If I pick it up in 5 mins, would you accept 90k?	5分後に取りに行くなら、90,000ゴールドで譲ってもらえますか？
+k	camp	Is the camp still up?	前線キャンプはまだ使えますか？
+k	camp	FC still up?	前線キャンプはまだ使えますか？
+k	camp	Is the camp down?	前線キャンプは使えなくなりましたか？
+k	camp	FC at Ash is still up?	アッシュ砦の前線キャンプはまだ使えますか？
+k	camp	Anyone know if the camp is still up?	前線キャンプがまだ使えるか分かる人いますか？
+k	camp	Camp still up west of Roe?	ローベック砦の西の前線キャンプはまだ使えますか？
+k	inc	Looks like about 12 AD inc BRK	ブルーロード砦にドミニオンが約12人接近中
+k	inc	Looks like 30 reds incoming from the east	東からパクトが約30人接近中
+k	queue	12th in q for BR	ブラックリーチの入場待ちの12番目です
+k	queue	I got dc'd, now I'm 7th in queue.	回線が切れて、今は入場待ちの7番目です。
+k	queue	Just got disconnected, now I'm #37 in the queue.	回線が切れて、今は入場待ちの37番目です。
+k	queue	Was 9th in q, now I'm 41st in queue.	入場待ちの9番目でしたが、今は41番目です。
+# 1.16.0 fresh evaluation. No development on this block.
+fresh	inc	Can't tell how many, maybe a dozen yellows just rode past the farm.	正確な人数は分かりませんが、ドミニオンが十数人ほど馬で農場を通り過ぎたところです。
+fresh	inc	At least 27 blues inc Ales mine from the northeast!	北東からアレスウェル砦の鉱山にカバナントが27人以上接近中！
+fresh	inc	Just saw half a dozen reds heading from Bruma to Bleaks.	パクトが6人、ブルーマの街から侵入者の基地に向かうのをたった今見ました。
+fresh	inc	A dozen or so reds just rode past Sej, heading towards Blue Road Keep.	パクトが約12人、馬でセヤヌス基地を通り過ぎてブルーロード砦に向かっています。
+fresh	inc	Not sure how many but I'd say 15 to 20 blues on the way to Nikel.	正確な人数は分かりませんが、カバナントが15〜20人ほどニケリ基地に向かっています。
+fresh	inc	About half a dozen AD at Fort Warden. Another group just left.	ウォーデン砦にドミニオンが約6人います。別のグループはたった今出発しました。
+fresh	state	The lumber mill is red again but the other 2 rss are still yellow.	製材所はパクト領に戻りましたが、ほかの資源拠点2か所はまだドミニオン領です。
+fresh	state	Ales mine flipped back to blue, farm and mill still yellow	アレスウェル砦の鉱山はカバナント領に戻りました。農場と製材所はまだドミニオン領です
+fresh	state	All 3 rss at Blue Road Keep are red again. Can we port to Chal?	ブルーロード砦の資源拠点3か所すべてがパクト領に戻りました。チャルマン砦にテレポートできますか？
+fresh	state	The mine and the farm are still blue. The mill at Roe is still red.	鉱山と農場はまだカバナント領です。ローベック砦の製材所はまだパクト領です。
+fresh	state	We flipped the farm back, but the other two are still theirs.	農場は取り返しましたが、ほかの資源拠点2か所はまだ敵のものです。
+fresh	state	The farm is blue again but the mine is still red. 12+ reds inc from Chal.	農場はカバナント領に戻りましたが、鉱山はまだパクト領です。チャルマン砦からパクトが12人以上接近中。
+fresh	camp	FC north of Fort Warden still up or is it down?	ウォーデン砦の北の前線キャンプはまだ使えますか？もう使えなくなりましたか？
+fresh	camp	Does anyone know if the camp between Nikel and Ash is still up?	ニケリ基地とアッシュ砦の間の前線キャンプがまだ使えるか分かる人いますか？
+fresh	camp	Camp down south of Bruma, need another FC	ブルーマの街の南の前線キャンプは使えなくなりました。新しい前線キャンプが必要です
+fresh	camp	Is the forward camp near Fare gone or is it still up?	フェアユール砦付近の前線キャンプはもうなくなりましたか？まだ使えますか？
+fresh	camp	FC by the lumber mill still up. Don't release yet.	製材所付近の前線キャンプはまだ使えます。まだ復活地点に戻らないでください。
+fresh	camp	Can anyone put another camp up just east of the bridge?	橋のすぐ東に前線キャンプをもう1つ出してもらえますか？
+fresh	scroll	We lost visual on their runner somewhere between Blue Road Keep and Sej.	ブルーロード砦とセヤヌス基地の間で敵の星霜の書の運び手を見失いました。
+fresh	scroll	Has anyone seen our scroll runner? Last seen heading NE from Glade.	味方の星霜の書の運び手を見た人いますか？最後に目撃されたときはグレイドミスト砦から北東に向かっていました。
+fresh	scroll	Lost track of the runner near Bruma. I last saw the runner heading south from Bleaks.	ブルーマの街付近で星霜の書の運び手を見失いました。星霜の書の運び手を最後に見たときは、侵入者の基地から南に向かっていました。
+fresh	scroll	Any eyes on the scroll runner west of Ales?	アレスウェル砦の西で星霜の書の運び手を見た人いますか？
+fresh	scroll	Can't see our runner anymore, last seen heading SW	もう味方の星霜の書の運び手が見えません。最後に目撃されたときは南西に向かっていました
+fresh	scroll	We lost him just after he crossed the bridge toward Alessia.	彼がアレッシア砦に向かって橋を渡った直後に見失いました。
+fresh	queue	Can you inv me when someone drops? I'm still 112th in the queue.	誰かが抜けたら招待してもらえますか？まだ入場待ちの112番目です。
+fresh	queue	I crashed, now I'm #63 in q. Can you hold my spot until I'm in?	ゲームが落ちて、今は入場待ちの63番目です。入れるまで私の枠を取っておいてもらえますか？
+fresh	queue	Still 102nd in queue for Ravenwatch, don't wait for me.	まだレイヴンウォッチの入場待ちの102番目です。私を待たないでください。
+fresh	queue	I was first in line and got kicked all the way back to 54th.	先頭で待っていたのに、切断されて54番目まで戻されました。
+fresh	queue	Still 17 people ahead of me in the queue. If you have room, can you reinvite me?	入場待ちでまだ前に17人います。空きがあればもう一度招待してもらえますか？
+fresh	queue	Was 31st in the queue, now I'm 2nd. Inv me when you have a spot.	入場待ちの31番目でしたが、今は2番目です。空きができたら招待してください。
+fresh	chat	I'd love to stay if you still need a healer, but my guild is waiting for me.	まだヒーラーが必要なら残りたいのですが、ギルドのみんなが私を待っています。
+fresh	chat	If u need a replacement I can tank but I gotta leave in 15.	代わりの人が必要ならタンクを出せますが、あと15分で抜けないといけません。
+fresh	chat	I'll help until your healer comes back, but I need to log off in 35 mins.	ヒーラーが戻るまで手伝いますが、あと35分でログアウトしないといけません。
+fresh	chat	I can stay for another 45 mins if you're short a healer.	ヒーラーが足りないなら、あと45分いられます。
+fresh	trade	If I can pick them up in 25 mins, will you take 1.45m for both?	25分後に取りに行けるなら、両方合わせて1,450,000ゴールドで譲ってもらえますか？
+fresh	chat	We can wait if you're almost here but let us know if you can't make it.	もうすぐ着くなら待てますが、来られない場合は知らせてください。
+# 1.17.0 development
+l	inc	Not sure how many, I'd say 8 to 13 AD on the way to Blue Road Keep.	正確な人数は分かりませんが、ドミニオンが8〜13人ほどブルーロード砦に向かっています。
+l	inc	Idk how many but probably 14-18 reds headed for Sej	正確な人数は分かりませんが、パクトが14〜18人ほどセヤヌス基地に向かっています
+l	inc	I reckon 11 to 19 yellows heading to Roe farm	ドミニオンが11〜19人ほどローベック砦の農場に向かっています
+l	inc	Between 10 and 15 blues inc Bruma from the north	北からブルーマの街にカバナントが10〜15人接近中
+l	inc	inc Chal fd 17 - 24 reds from Ash	アッシュ砦からチャルマン砦の正門にパクトが17〜24人接近中
+l	inc	About 6 to 9 blues at Ales mine	アレスウェル砦の鉱山にカバナントが約6〜9人
+l	inc	I'd say about 20 EP are on their way to Glade.	パクトが約20人、グレイドミスト砦に向かっています。
+l	inc	Not sure on numbers, but maybe 5 to 8 yellows omw to Nikel	正確な人数は分かりませんが、ドミニオンが5〜8人ほどニケリ基地に向かっています
+l	inc	8 to 15 EP at Bruma. Another group just arrived.	ブルーマの街にパクトが8〜15人います。別のグループはたった今到着しました。
+l	inc	A few reds at Chal farm. The other group just left.	チャルマン砦の農場にパクトが数人います。もう一方のグループはたった今出発しました。
+l	inc	4–7 AD on their way to Ash	ドミニオンが4〜7人、アッシュ砦に向かっています
+l	inc	Maybe 12 to 20 blues inc Fort Warden from the East!	東からウォーデン砦にカバナントが12〜20人ほど接近中！
+m	state	We took the mill back but the other two are still theirs.	製材所は取り返しましたが、ほかの資源拠点2か所はまだ敵のものです。
+m	state	We flipped the mine back, but the other two are still blue.	鉱山は取り返しましたが、ほかの資源拠点2か所はまだカバナント領です。
+m	state	Got the farm back. Other 2 still theirs.	農場は取り返しました。ほかの資源拠点2か所はまだ敵のものです。
+m	state	They took the mill back but the other two are still ours.	製材所は敵に取り返されましたが、ほかの資源拠点2か所はまだ味方のものです。
+m	state	We took back Ash mine but the farm is still theirs	アッシュ砦の鉱山は取り返しましたが、農場はまだ敵のものです
+m	state	The farm is ours again. The other two are still theirs.	農場は再び味方のものになりました。ほかの資源拠点2か所はまだ敵のものです。
+m	state	We lost the farm, but the mine and the mill are still ours.	農場は取られましたが、鉱山と製材所はまだ味方のものです。
+m	state	We recaptured the farm at Roe but the other 2 rss are still yellow.	ローベック砦の農場は取り返しましたが、ほかの資源拠点2か所はまだドミニオン領です。
+m	camp	Can someone put up another FC just south of the farm?	農場のすぐ南に前線キャンプをもう1つ出してもらえますか？
+m	camp	Could anyone drop a camp right north of Nikel?	ニケリ基地のすぐ北に前線キャンプを出してもらえますか？
+m	camp	Can u put a camp up near the tower?	塔付近に前線キャンプを出してもらえますか？
+m	camp	Can we get another camp between Chal and Bleaks?	チャルマン砦と侵入者の基地の間に前線キャンプをもう1つ出してもらえますか？
+m	camp	FC down just west of the bridge, need another asap	橋のすぐ西の前線キャンプは使えなくなりました。至急新しい前線キャンプが必要です
+m	camp	Need a camp right by Alessia Bridge	アレッシア橋のすぐそばに前線キャンプが必要です
+m	camp	Can anyone set up a forward camp SW of Ales mine?	アレスウェル砦の鉱山の南西に前線キャンプを出してもらえますか？
+m	camp	Put another camp up east of the milegate pls	マイルゲートの東に前線キャンプをもう1つ出してください
+n	scroll	I lost her right after she crossed the bridge towards Bruma.	彼女がブルーマの街に向かって橋を渡った直後に見失いました。
+n	scroll	We lost them just before they crossed the river toward Glade.	彼らがグレイドミスト砦に向かって川を渡る直前に見失いました。
+n	scroll	Lost him after he crossed Alessia Bridge.	彼がアレッシア橋を渡った後で見失いました。
+n	scroll	Just after he crossed the bridge toward Roe, we lost sight of him.	彼がローベック砦に向かって橋を渡った直後に見失いました。
+n	scroll	We lost sight of the runner just after he crossed the river.	彼が川を渡った直後に星霜の書の運び手を見失いました。
+n	scroll	We lost sight of her before she crossed the bridge.	彼女が橋を渡る前に見失いました。
+n	scroll	They crossed the bridge toward Sej.	彼らはセヤヌス基地に向かって橋を渡りました。
+n	scroll	Lost sight of our runner right after they crossed the bridge towards Fort Ash	彼らがアッシュ砦に向かって橋を渡った直後に味方の星霜の書の運び手を見失いました
+n	queue	I was first in queue and got kicked back to 23rd.	先頭で待っていたのに、切断されて23番目まで戻されました。
+n	queue	Was 3rd in q and got kicked all the way back to 81st	入場待ちの3番目だったのに、切断されて81番目まで戻されました
+n	queue	I was 2nd in line but got disconnected and went back to 12th.	入場待ちの2番目だったのに、切断されて12番目まで戻されました。
+n	queue	I was 11th in the queue, got kicked back to #42	入場待ちの11番目だったのに、切断されて42番目まで戻されました
+n	queue	I was second in line and got kicked back to 33rd.	入場待ちの2番目だったのに、切断されて33番目まで戻されました。
+n	queue	Was 6th in queue and crashed, now I'm 48th.	入場待ちの6番目でしたが、ゲームが落ちて、今は48番目です。
+n	queue	I was first in line. Now I'm 7th in queue.	先頭で待っていました。今は入場待ちの7番目です。
+n	queue	Was 21st in q, now I'm 4th	入場待ちの21番目でしたが、今は4番目です
+o	chat	If you need a healer I can heal but gotta go in 20	ヒーラーが必要ならヒーラーを出せますが、あと20分で抜けないといけません
+o	chat	If you need a tank, I can fill in, but I gotta log off in 25.	タンクが必要なら穴埋めできますが、あと25分でログアウトしないといけません。
+o	chat	I can help if u need me but I gotta leave in 30	私が必要なら手伝えますが、あと30分で抜けないといけません
+o	chat	I can tank if you're short a tank but I have to go in 12 mins	タンクが足りないならタンクを出せますが、あと12分で抜けないといけません
+o	chat	If you're still looking for a healer I can join but I gotta go in 1 hour.	まだヒーラーを探しているなら参加できますが、あと1時間で抜けないといけません。
+o	chat	Can fill if u need a replacement but gotta leave in 10	代わりの人が必要なら穴埋めできますが、あと10分で抜けないといけません
+o	chat	I can stay until you find a tank but I gotta go in 45	タンクが見つかるまで残れますが、あと45分で抜けないといけません
+o	chat	If you need another dps I can dps but have to leave in 25m.	DPSがもう1人必要ならDPSを出せますが、あと25分で抜けないといけません。
+o	chat	If u need a replacement I can tank but I gotta leave in 90 seconds.	代わりの人が必要ならタンクを出せますが、あと90秒で抜けないといけません。
+o	chat	I can fill in if you're short a healer but I have to head out in 1h 15m	ヒーラーが足りないなら穴埋めできますが、あと1時間15分で抜けないといけません
+o	chat	If you're still looking I can help, but I need to leave in 5.	まだ募集しているなら手伝えますが、あと5分で抜けないといけません。
+o	chat	I can heal but I gotta go in 10	ヒーラーを出せますが、あと10分で抜けないといけません
+o	chat	I can tank for you if you need one more, but I gotta head out in 15 min.	あと1人必要ならタンクを出せますが、あと15分で抜けないといけません。
+o	chat	I can cover until you find a replacement but gotta log in 10	代わりの人が見つかるまで代わりに入れますが、あと10分でログアウトしないといけません
+o	chat	If you still need heals I can join but I have to go in half an hour.	まだヒーラーが必要なら参加できますが、あと30分で抜けないといけません。
+o	chat	If u need a replacement I can tank but I have to leave in 15 mins.	代わりの人が必要ならタンクを出せますが、あと15分で抜けないといけません。
+p	queue	I was first in the queue when I disconnected, now I'm 45th.	先頭で待っていましたが、回線が切れて、今は45番目です。
+p	queue	was 2nd in q but got kicked to 45th	入場待ちの2番目だったのに、切断されて45番目まで戻されました
+p	queue	I was 13th in queue then I crashed and now I'm 60th.	入場待ちの13番目でしたが、ゲームが落ちて、今は60番目です。
+p	queue	I was first in line, got kicked all the way back to #87. Can someone hold my spot until I get in?	先頭で待っていたのに、切断されて87番目まで戻されました。入れるまで私の枠を取っておいてもらえますか？
+p	inc	I think there are 12 to 18 blues on their way to roe	カバナントが12〜18人ほどローベック砦に向かっています
+p	inc	between 5 and 7 ep at brk, other grp just left	ブルーロード砦にパクトが5〜7人います。もう一方のグループはたった今出発しました
+p	inc	Looks like there's about a dozen reds heading for Sej from Alessia.	パクトが約12人、アレッシア砦からセヤヌス基地に向かっています。
+p	inc	Not sure how many but I think 20 to 30 AD are heading to Ash from Nikel.	正確な人数は分かりませんが、ドミニオンが20〜30人ほどニケリ基地からアッシュ砦に向かっています。
+p	camp	Can someone put up another camp just east of Alessia Bridge please?	アレッシア橋のすぐ東に前線キャンプをもう1つ出してもらえますか？
+p	camp	Can someone put another camp up right next to the bridge?	橋のすぐそばに前線キャンプをもう1つ出してもらえますか？
+p	camp	Can anyone please put a camp up just west of the mill?	製材所のすぐ西に前線キャンプを出してもらえますか？
+p	scroll	We lost the runner right before he crossed the bridge to Roe.	彼がローベック砦に向かって橋を渡る直前に星霜の書の運び手を見失いました。
+p	scroll	I lost sight of her right after she crossed the river towards Ash, last seen heading east	彼女がアッシュ砦に向かって川を渡った直後に見失いました。最後に目撃されたときは東に向かっていました
+p	state	We took back the mill, other 2 still theirs. Need a camp just north of the bridge.	製材所は取り返しました。ほかの資源拠点2か所はまだ敵のものです。橋のすぐ北に前線キャンプが必要です。
+p	chat	If you're still looking I can fill in but I have to leave in 30, is that ok?	まだ募集しているなら穴埋めできますが、あと30分で抜けないといけません。それでもいいですか？
+p	chat	Can heal if you still need me, but I gotta log off in 35, is that okay?	まだ私が必要ならヒーラーを出せますが、あと35分でログアウトしないといけません。それでもいいですか？
+p	chat	If you still need a healer I can heal but gotta go in 15	まだヒーラーが必要なら私が担当できますが、あと15分で抜けないといけません
+p	chat	If you need a tank I can tank but I need to go in 40 minutes.	タンクが必要なら私が担当できますが、あと40分で抜けないといけません。
+# 1.17.0 new, held out until grammar and vocabulary were fixed.
+unseen	inc	I'm not sure how many, but I'd say 18 to 25 EP heading to Ales from Bleaks.	正確な人数は分かりませんが、パクトが18〜25人ほど侵入者の基地からアレスウェル砦に向かっています。
+unseen	inc	Probably 5–9 blues on their way to Ash mine	カバナントが5〜9人ほどアッシュ砦の鉱山に向かっています
+unseen	inc	About 20, maybe closer to 30, riding toward Glade.	20人くらい、もしかすると30人近くが馬でグレイドミスト砦に向かっています。
+unseen	inc	inc at Sej between 13 and 16 bananas from the west	西からセヤヌス基地にドミニオンが13〜16人接近中
+unseen	inc	I think there's about half a dozen DC headed for Fort Ash.	カバナントが約6人、アッシュ砦に向かっています。
+unseen	group	At least 18 EP at Brindle farm. The other group is on the way.	ブリンドル砦の農場にパクトが18人以上います。もう一方のグループはこちらに向かっています。
+unseen	group	9 to 13 yellows at Blue Road Keep, another grp just rode off	ブルーロード砦にドミニオンが9〜13人います。別のグループはたった今馬で立ち去りました
+unseen	group	Most of them left but there are still a couple hiding by the tower.	ほとんどは立ち去りましたが、まだ2人ほど塔のそばに隠れています。
+unseen	group	Two dozen reds at Fort Warden. Another group just got here.	ウォーデン砦にパクトが24人います。別のグループはたった今到着しました。
+unseen	group	One group went north, the rest went back to the mine.	1グループは北へ、残りは鉱山に戻りました。
+unseen	state	We flipped the mine at Glade back, but both other resources are still theirs.	グレイドミスト砦の鉱山は取り返しましたが、ほかの資源拠点2か所はまだ敵のものです。
+unseen	state	They took back Brindle mill. The other two are still ours.	ブリンドル砦の製材所は敵に取り返されました。ほかの資源拠点2か所はまだ味方のものです。
+unseen	state	We retook the mine but the farm and the mill are still yellow.	鉱山は取り返しましたが、農場と製材所はまだドミニオン領です。
+unseen	state	We have two of the three back, just need the farm now.	3か所のうち2か所は取り返しました。あとは農場だけです。
+unseen	state	Got the mill back, other two still theirs. Can anyone drop a camp just south of Ash?	製材所は取り返しました。ほかの資源拠点2か所はまだ敵のものです。アッシュ砦のすぐ南に前線キャンプを出してもらえますか？
+unseen	camp	Could you put another forward camp up right east of the tower?	塔のすぐ東に前線キャンプをもう1つ出してもらえますか？
+unseen	camp	Can someone please put up an FC between Roe and Nikel?	ローベック砦とニケリ基地の間に前線キャンプを出してもらえますか？
+unseen	camp	Anyone able to drop a new camp right next to the farm?	農場のすぐそばに新しい前線キャンプを出してもらえますか？
+unseen	camp	No room for a camp here, try a bit further back.	ここは前線キャンプを出す場所がないので、もう少し後ろで試してください。
+unseen	camp	Is the FC just north of the milegate still up? Can you put another camp up by the river?	マイルゲートのすぐ北の前線キャンプはまだ使えますか？川付近に前線キャンプをもう1つ出してもらえますか？
+unseen	scroll	We lost her just before she crossed Alessia Bridge toward Sej.	彼女がセヤヌス基地に向かってアレッシア橋を渡る直前に見失いました。
+unseen	scroll	Lost sight of the scroll runner after they crossed the river to Chal.	彼らがチャルマン砦に向かって川を渡った後で星霜の書の運び手を見失いました。
+unseen	scroll	Right after he crossed the bridge toward Blue Road Keep, I lost him.	彼がブルーロード砦に向かって橋を渡った直後に見失いました。
+unseen	scroll	Last I saw, she was about to cross the bridge, then I lost her.	最後に見たとき、彼女は橋を渡ろうとしていましたが、その後見失いました。
+unseen	scroll	We lost sight of their runner right after he crossed the bridge. Last seen heading NW.	彼が橋を渡った直後に敵の星霜の書の運び手を見失いました。最後に目撃されたときは北西に向かっていました。
+unseen	queue	I was fourth in line and got kicked all the way back to 102nd.	入場待ちの4番目だったのに、切断されて102番目まで戻されました。
+unseen	queue	Was 23rd in q when I dc'd, now I'm #71.	入場待ちの23番目でしたが、回線が切れて、今は71番目です。
+unseen	queue	I was next in line but crashed and got sent back to 39th.	先頭で待っていたのに、ゲームが落ちて39番目まで戻されました。
+unseen	queue	I went from 2nd to 59th after a random disconnect.	突然切断されて、入場待ちの2番目から59番目まで戻されました。
+unseen	queue	I was 8th in queue, then I got disconnected and now I'm 111th. Can you save my spot until I'm in?	入場待ちの8番目でしたが、回線が切れて、今は111番目です。入れるまで私の枠を取っておいてもらえますか？
+unseen	chat	If u still need help I can fill in but I gotta head out in 25, is that ok?	まだ助けが必要なら穴埋めできますが、あと25分で抜けないといけません。それでもいいですか？
+unseen	chat	If you're short a tank I can tank, but I have to leave in half an hour.	タンクが足りないなら私が担当できますが、あと30分で抜けないといけません。
+unseen	chat	I can stay until your healer gets back but I need to log out in 1h 20m.	ヒーラーが戻るまで残れますが、あと1時間20分でログアウトしないといけません。
+unseen	chat	I'd tank for you but I've got to pick up the kids in 20.	タンクをやりたいのですが、あと20分で子どもを迎えに行かないといけません。
+unseen	chat	Can dps if you need a replacement but gotta leave in 35. My friends are waiting for me.	代わりの人が必要ならDPSを出せますが、あと35分で抜けないといけません。友達が私を待っています。
+# Q - Revising a count and splitting up.
+q	inc	Roughly 32, maybe closer to 24, riding towards Ales.	32人くらい、もしかすると24人近くが馬でアレスウェル砦に向かっています。
+q	inc	Around 8 maybe more like 12 heading to Blue Road Keep	8人くらい、もしかすると12人近くがブルーロード砦に向かっています
+q	inc	A dozen riding to Bruma	12人が馬でブルーマの街に向かっています
+q	inc	About 16, maybe closer to 22, reds at Chal.	チャルマン砦にパクトが16人くらい、もしかすると22人近くいます。
+q	inc	13 blues riding toward Ash mine	カバナントが13人、馬でアッシュ砦の鉱山に向かっています
+q	group	Most left, but a few are still hiding near the mine.	ほとんどは立ち去りましたが、まだ数人が鉱山付近に隠れています。
+q	group	Most of them rode off but there are still 4 hiding by the river	ほとんどは馬で立ち去りましたが、まだ4人が川のそばに隠れています
+q	group	Most of them are gone but a couple are still hiding at Ash farm.	ほとんどはもういませんが、まだ2人ほどアッシュ砦の農場に隠れています。
+q	group	Two groups went SE, the other group went back to Bleaks	2グループは南東へ、もう一方のグループは侵入者の基地に戻りました
+q	group	One grp headed west while the rest headed east.	1グループは西へ、残りは東へ向かいました。
+q	group	One group went to the mill and the others went back to Sej.	1グループは製材所へ、ほかの人たちはセヤヌス基地に戻りました。
+q	group	Half of them went north, the rest went south.	半分は北へ、残りは南へ向かいました。
+# R - Recovered objectives and camp placement.
+r	state	We got 2 of 3 back, only need the mine now.	3か所のうち2か所は取り返しました。あとは鉱山だけです。
+r	state	Got two of the three back, just need the mill	3か所のうち2か所は取り返しました。あとは製材所だけです
+r	state	We have 2/3 back, just need Chal farm.	3か所のうち2か所は取り返しました。あとはチャルマン砦の農場だけです。
+r	state	We took 2 of the 3 resources back. Only the mine left.	資源拠点3か所のうち2か所は取り返しました。あとは鉱山だけです。
+r	state	We got one of the three back, still need the mine and the mill.	3か所のうち1か所は取り返しました。あとは鉱山と製材所です。
+r	state	We've got 2 of the 3 rss back, just need the farm at Ash.	資源拠点3か所のうち2か所は取り返しました。あとはアッシュ砦の農場だけです。
+r	state	We retook the mine. Just need the farm now.	鉱山は取り返しました。あとは農場だけです。
+r	camp	No space for another camp here, try a little farther back	ここは前線キャンプをもう1つ出す場所がないので、もう少し後ろで試してください
+r	camp	There's no room for an FC here, try further north.	ここは前線キャンプを出す場所がないので、もっと北で試してください。
+r	camp	No room for a forward camp here. Try a little further south.	ここは前線キャンプを出す場所がありません。もう少し南で試してください。
+r	camp	Not enough room for a camp there, try closer to the mine.	そこは前線キャンプを出す場所がないので、もっと鉱山に近い場所で試してください。
+r	camp	No room for another FC here so try a bit farther east	ここは前線キャンプをもう1つ出す場所がないので、もう少し東で試してください
+r	camp	No room for a new camp here, try just north of the tower.	ここは新しい前線キャンプを出す場所がないので、塔のすぐ北で試してください。
+r	camp	No space for a camp there, try near the bridge.	そこは前線キャンプを出す場所がないので、橋付近で試してください。
+# S - Observations and changes of position.
+s	scroll	Last we saw, he was about to cross the river, then we lost him.	最後に見たとき、彼は川を渡ろうとしていましたが、その後見失いました。
+s	scroll	Last I saw they were about to cross Alessia Bridge, then I lost sight of them	最後に見たとき、彼らはアレッシア橋を渡ろうとしていましたが、その後見失いました
+s	scroll	She was about to cross the river toward Roe but we lost her.	彼女はローベック砦に向かって川を渡ろうとしていましたが、見失いました。
+s	scroll	He was crossing the bridge when I lost him.	彼が橋を渡っている途中で見失いました。
+s	scroll	Last time I saw her, she was crossing the river toward Sej.	最後に見たとき、彼女はセヤヌス基地に向かって川を渡っていました。
+s	scroll	Last I saw, they were heading toward Ash and then I lost them.	最後に見たとき、彼らはアッシュ砦に向かっていましたが、その後見失いました。
+s	scroll	They crossed the bridge, then we lost track of them.	彼らは橋を渡りましたが、その後見失いました。
+s	queue	Went from 8th to 102nd after a DC.	切断されて、入場待ちの8番目から102番目まで戻されました。
+s	queue	I went from #11 to #82 after I got disconnected	回線が切れて、入場待ちの11番目から82番目まで戻されました
+s	queue	After a random DC, I went from first to 71st.	突然切断されて、入場待ちの1番目から71番目まで戻されました。
+s	queue	I went from 14th to 97th in queue after a crash.	ゲームが落ちて、入場待ちの14番目から97番目まで戻されました。
+s	queue	Went from 31st to 9th after I dc'd.	回線が切れて、入場待ちの31番目から9番目に進みました。
+s	queue	I went from 21st to 21st after a disconnect.	切断されましたが、入場待ちの順位は21番目のままです。
+s	queue	Went from 63rd to 41st in q	入場待ちの63番目から41番目に進みました
+s	queue	I went from 12th to 49th in line.	入場待ちの12番目から49番目に下がりました。
+s	queue	After I crashed, I went from 7th to 103rd in the queue.	ゲームが落ちて、入場待ちの7番目から103番目まで戻されました。
+# T - Offers, family obligations and abbreviated durations.
+t	chat	I'd heal for you but I gotta pick up my daughter in 15.	ヒーラーをやりたいのですが、あと15分で娘を迎えに行かないといけません。
+t	chat	I would tank but I have to pick my son up in 30 mins	タンクをやりたいのですが、あと30分で息子を迎えに行かないといけません
+t	chat	I'd join if you need one more but I've got to get the kids from school in 45.	あと1人必要なら参加したいのですが、あと45分で学校に子どもを迎えに行かないといけません。
+t	chat	I can fill in but gotta head to work in half an hour.	穴埋めできますが、あと30分で仕事に行かないといけません。
+t	chat	I'd help but I need to make dinner in an hour	手伝いたいのですが、あと1時間で夕食を作らないといけません
+t	chat	I can stay until you find a healer but I have to pick up my kids in 35 m.	ヒーラーが見つかるまで残れますが、あと35分で子どもを迎えに行かないといけません。
+t	chat	If you still need me I'd love to help but I gotta put the kids to bed in 10.	まだ私が必要なら手伝いたいのですが、あと10分で子どもを寝かしつけないといけません。
+t	chat	Can heal but gotta pick the kids up in 22, is that ok?	ヒーラーを出せますが、あと22分で子どもを迎えに行かないといけません。それでもいいですか？
+t	chat	I'd dps for you but I have to leave in 1h 5m.	DPSをやりたいのですが、あと1時間5分で抜けないといけません。
+t	chat	I have to pick my daughter up in 25 minutes.	あと25分で娘を迎えに行かないといけません。
+t	chat	Gotta leave for work in 12	あと12分で仕事に行かないといけません
+t	chat	I'd stay longer but I've got to log off in 50 seconds.	もう少し残りたいのですが、あと50秒でログアウトしないといけません。
+t	chat	I could help but I need to walk the dog in 8 mins.	手伝えそうですが、あと8分で犬の散歩に行かないといけません。
+t	chat	I'd tank if you still need one but gotta pick up my son in 40	まだあと1人必要ならタンクをやりたいのですが、あと40分で息子を迎えに行かないといけません
+# U - Multiple events and less punctuation.
+u	group	About 18, maybe closer to 25, blues riding towards Nikel. One group headed west, the rest went back to Ash.	カバナントが18人くらい、もしかすると25人近く、馬でニケリ基地に向かっています。1グループは西へ、残りはアッシュ砦に戻りました。
+u	group	Most of em left but theres still a couple hiding behind the tower	ほとんどは立ち去りましたが、まだ2人ほど塔の裏に隠れています
+u	group	1 grp went nw rest went back to the farm	1グループは北西へ、残りは農場に戻りました
+u	group	Some went to the mine, the rest went south.	一部は鉱山へ、残りは南へ向かいました。
+u	group	One group went north and the other south	1グループは北へ、もう一方は南へ向かいました
+u	inc	I'd say 14, maybe closer to 20, headed for the mill	14人くらい、もしかすると20人近くが製材所に向かっています
+u	state	Got 2/3 back just need lm now	3か所のうち2か所は取り返しました。あとは製材所だけです
+u	state	We got two out of three back, just the farm left. Can anyone put up an FC near the mine?	3か所のうち2か所は取り返しました。あとは農場だけです。鉱山付近に前線キャンプを出してもらえますか？
+u	camp	No room for fc here try a bit further back pls	ここは前線キャンプを出す場所がないので、もう少し後ろで試してください
+u	camp	There's no space for another camp here, try between the mine and Ash.	ここは前線キャンプをもう1つ出す場所がないので、鉱山とアッシュ砦の間で試してください。
+u	scroll	Last I saw him, he was about to cross the bridge towards Sej, then we lost sight of him.	最後に見たとき、彼はセヤヌス基地に向かって橋を渡ろうとしていましたが、その後見失いました。
+u	scroll	Last we saw they were crossing the river then lost em	最後に見たとき、彼らは川を渡っていましたが、その後見失いました
+u	queue	Got dc'd and went from 6th to 88th in q. Can you save my spot until I'm in?	回線が切れて、入場待ちの6番目から88番目まで戻されました。入れるまで私の枠を取っておいてもらえますか？
+u	queue	After a dc I went from #4 to #119.	切断されて、入場待ちの4番目から119番目まで戻されました。
+u	chat	I'd love to join but gotta pick my kids up from school in 20 mins.	参加したいのですが、あと20分で学校に子どもを迎えに行かないといけません。
+u	chat	If u still need help I can fill in but I gotta leave for work in 25. Is that ok?	まだ助けが必要なら穴埋めできますが、あと25分で仕事に行かないといけません。それでもいいですか？
+# V - Combined reports, corrections, and a following request.
+v	group	About 10, maybe closer to 16, EP at Ales, most of them left but a couple are still hiding near the mine.	アレスウェル砦にパクトが10人くらい、もしかすると16人近くいます。ほとんどは立ち去りましたが、まだ2人ほど鉱山付近に隠れています。
+v	group	8 blues at Ash, one group went east, the rest went back to Roe.	アッシュ砦にカバナントが8人います。1グループは東へ、残りはローベック砦に戻りました。
+v	group	Around 17, maybe closer to 13, riding to Sej, need help asap	17人くらい、もしかすると13人近くが馬でセヤヌス基地に向かっています。至急応援お願いします
+v	group	One grp headed SW, rest went back to the tower, most left but 5 are still hiding by the bridge.	1グループは南西へ、残りは塔に戻りました。ほとんどは立ち去りましたが、まだ5人が橋のそばに隠れています。
+v	state	Got 2/3 back, just need the mill now, can anyone drop an fc near Roe?	3か所のうち2か所は取り返しました。あとは製材所だけです。ローベック砦付近に前線キャンプを出してもらえますか？
+v	state	They took back the mine, we have two of the three back, just need the mine.	鉱山は敵に取り返されました。3か所のうち2か所は取り返しました。あとは鉱山だけです。
+v	camp	We got the farm back, no room for a camp here, try a bit further north.	農場は取り返しました。ここは前線キャンプを出す場所がないので、もう少し北で試してください。
+v	scroll	Last I saw, he was crossing the bridge, then I lost him, any eyes on Ash?	最後に見たとき、彼は橋を渡っていましたが、その後見失いました。アッシュ砦の様子が分かる人いますか？
+v	queue	I went from 3rd to 85th after a disconnect, can you save my spot until I'm in?	切断されて、入場待ちの3番目から85番目まで戻されました。入れるまで私の枠を取っておいてもらえますか？
+v	queue	After a crash, I went from #5 to #60. I'm still 58th in q.	ゲームが落ちて、入場待ちの5番目から60番目まで戻されました。まだ入場待ちの58番目です。
+v	chat	I could help but I've got to pick my son up from school in 15, is that okay?	手伝えそうですが、あと15分で学校に息子を迎えに行かないといけません。それでもいいですか？
+v	chat	I'd join but I have to make dinner in 20. Can I get an invite when a spot opens up?	参加したいのですが、あと20分で夕食を作らないといけません。空きができたら招待してもらえますか？
+# W - Ambiguous verb stems, counts and ordinary conversation.
+w	chat	I am riding my horse.	馬に乗っています。
+w	chat	They are riding.	彼らは乗っています。
+w	chat	I have to get rid of it	それを取り除かなければなりません
+w	state	Still need the farm	まだ農場が必要です
+w	state	We still need the mill and the mine.	まだ製材所と鉱山が必要です。
+w	state	We got 2 of 3 back, still need the mill.	3か所のうち2か所は取り返しました。あとは製材所だけです。
+w	group	Most of them left but there are still a few hiding behind the bridge.	ほとんどは立ち去りましたが、まだ数人が橋の裏に隠れています。
+w	chat	I'd like to join but I have to leave for work in 55 minutes.	参加したいのですが、あと55分で仕事に行かないといけません。
+w	chat	I'd like to help but I've got to go pick up my daughter in 25.	手伝いたいのですが、あと25分で娘を迎えに行かないといけません。
+w	chat	I'd like to heal but I need to pick the kids up from school in 35.	ヒーラーをやりたいのですが、あと35分で学校に子どもを迎えに行かないといけません。
+w	chat	I'd like to tank for you but I gotta go to work in 90 mins.	タンクをやりたいのですが、あと90分で仕事に行かないといけません。
+w	chat	I'd love to come but I've got to go pick my son up in 45.	行きたいのですが、あと45分で息子を迎えに行かないといけません。
+# Novel - Written after the 1.18 grammar and teacher pairs were frozen.
+novel	inc	Around 27, maybe closer to 19, riding toward Blue Road Keep.	27人くらい、もしかすると19人近くが馬でブルーロード砦に向かっています。
+novel	inc	About 7 maybe more like 11 AD riding towards Sej	ドミニオンが7人くらい、もしかすると11人近く、馬でセヤヌス基地に向かっています
+novel	inc	Looked like 10 at first, more like 20 now, all riding to Ash.	最初は10人くらいに見えましたが、今は20人近くいます。全員馬でアッシュ砦に向かっています。
+novel	inc	Roughly 23, possibly closer to 28, on their way to Roe mine.	23人くらい、もしかすると28人近くがローベック砦の鉱山に向かっています。
+novel	group	Most of em rode off but there's still a couple hiding near Alessia Bridge.	ほとんどは馬で立ち去りましたが、まだ2人ほどアレッシア橋付近に隠れています。
+novel	group	Most of them just left, but 3 are still hiding behind the tower	ほとんどはたった今立ち去りましたが、まだ3人が塔の裏に隠れています
+novel	group	Only saw two leave, the rest might still be in the tower.	立ち去るのを見たのは2人だけです。残りはまだ塔の中にいるかもしれません。
+novel	group	One grp went sw and the other ne. The rest went back to Fort Warden.	1グループは南西へ、もう一方は北東へ向かいました。残りはウォーデン砦に戻りました。
+novel	group	2 grps headed to Ales while the other group fell back to the bridge	2グループはアレスウェル砦へ、もう一方のグループは橋に下がりました
+novel	group	About 9, maybe closer to 14, reds at Ash farm, some went east, the rest headed back to the mine.	アッシュ砦の農場にパクトが9人くらい、もしかすると14人近くいます。一部は東へ、残りは鉱山に戻りました。
+novel	state	We've got two of three back, only need the mine at Fort Warden now.	3か所のうち2か所は取り返しました。あとはウォーデン砦の鉱山だけです。
+novel	state	We took 1/3 back, still need the farm and the mine.	3か所のうち1か所は取り返しました。あとは農場と鉱山です。
+novel	state	Two down, one to go. Meet at the lumber mill.	2か所は取りました。残りは1か所です。製材所で集合しましょう。
+novel	state	We have 2 out of 3 resources back. Just the mine left.	資源拠点3か所のうち2か所は取り返しました。あとは鉱山だけです。
+novel	camp	No space for a forward camp here so try a little farther SW.	ここは前線キャンプを出す場所がないので、もう少し南西で試してください。
+novel	camp	No room for an FC there, try closer to Bruma.	そこは前線キャンプを出す場所がないので、もっとブルーマの街に近い場所で試してください。
+novel	camp	Too close to the other camp, can you move back a little?	もう一つの前線キャンプに近すぎます。少し後ろに下がってもらえますか？
+novel	camp	Not enough space for another camp here try between Ales and the farm pls	ここは前線キャンプをもう1つ出す場所がないので、アレスウェル砦と農場の間で試してください
+novel	scroll	Last we saw her, she was just about to cross the river toward Chal, then we lost her.	最後に見たとき、彼女はチャルマン砦に向かって川をちょうど渡ろうとしていましたが、その後見失いました。
+novel	scroll	They were crossing Alessia Bridge towards Sej when we lost sight of them.	彼らがセヤヌス基地に向かってアレッシア橋を渡っている途中で見失いました。
+novel	scroll	Last I saw he was heading towards the mill but I lost track of him	最後に見たとき、彼は製材所に向かっていましたが、見失いました
+novel	scroll	I lost her before I could tell which way she went.	どちらに行ったか分かる前に彼女を見失いました。
+novel	queue	After I got disconnected I went from 12th to 114th in line.	回線が切れて、入場待ちの12番目から114番目まで戻されました。
+novel	queue	I went from #47 to #6 after a random disconnect.	突然切断されて、入場待ちの47番目から6番目に進みました。
+novel	queue	Got booted at #3 and now I'm all the way back at #80	入場待ちの3番目で落とされて、今は80番目まで戻されました
+novel	queue	Went from 43rd to 43rd in the queue	入場待ちの順位は43番目のままです
+novel	chat	I would heal for you but I gotta pick my daughter up from school in 18 mins.	ヒーラーをやりたいのですが、あと18分で学校に娘を迎えに行かないといけません。
+novel	chat	I'd like to help if you still need me but I need to leave for work in 1h 15m. Is that okay?	まだ私が必要なら手伝いたいのですが、あと1時間15分で仕事に行かないといけません。それでもいいですか？
+novel	chat	Can't stay long, school run in ten.	長くはいられません。あと10分で学校に送り迎えに行きます。
+novel	chat	If u need a sub I can fill in but gotta walk the dog in 35, is that ok?	代わりの人が必要なら穴埋めできますが、あと35分で犬の散歩に行かないといけません。それでもいいですか？
+novel	chat	I'd love to tank but I've got to pick up my husband in 40. My friends are waiting for me.	タンクをやりたいのですが、あと40分で夫を迎えに行かないといけません。友達が私を待っています。
+novel	chat	I've got to go pick the kids up in 28.	あと28分で子どもを迎えに行かないといけません。
+# X - Ambiguous counters, evidence on either side, and conflicting contexts.
+x	state	2 down, 1 to go. Meet at Roe farm.	2か所は取りました。残りは1か所です。ローベック砦の農場で集合しましょう。
+x	state	One down, two to go. Regroup at the mine.	1か所は取りました。残りは2か所です。鉱山で再集合しましょう。
+x	state	We took the mill back. Two down, one left.	製材所は取り返しました。2か所は取りました。残りは1か所です。
+x	state	One down, two left. Still need the mine and the farm.	1か所は取りました。残りは2か所です。まだ鉱山と農場が必要です。
+x	state	Two down one to go. Just need the farm.	2か所は取りました。残りは1か所です。あとは農場だけです。
+x	state	2 down 1 left, meet at Ash mine.	2か所は取りました。残りは1か所です。アッシュ砦の鉱山で集合しましょう。
+x	state	Two down, one to go. Meet at the bridge.	2つ終わりました。残りは1つです。橋で合流しましょう。
+x	group	Two down, one to go. Rez the healer first.	2人倒れました。残りは1人です。先にヒーラーを蘇生してください。
+x	group	One down, two left. Need a rez.	1人倒れました。残りは2人です。蘇生が必要です。
+x	state	Three down, two to go. Meet at the farm.	3つ終わりました。残りは2つです。農場で合流しましょう。
+x	state	We took the farm back. Two down, one to go. Need a rez.	農場は取り返しました。2つ終わりました。残りは1つです。蘇生が必要です。
+x	state	Two down, one left. Need a rez. Meet at Ash mine.	2人倒れました。残りは1人です。蘇生が必要です。アッシュ砦の鉱山で合流しましょう。
+# Y - Revised estimates and observations versus guesses.
+y	inc	Looked like 18 at first, more like 25 now, all heading to Roe.	最初は18人くらいに見えましたが、今は25人近くいます。全員ローベック砦に向かっています。
+y	inc	At first it looked like twenty, closer to ten now. All riding towards Sej.	最初は20人くらいに見えましたが、今は10人近くいます。全員馬でセヤヌス基地に向かっています。
+y	inc	Looked like five at first, more like twelve now, all running toward the tower	最初は5人くらいに見えましたが、今は12人近くいます。全員走って塔に向かっています
+y	inc	Looked like 7 blues at first, more like 16 now.	最初はカバナントが7人くらいに見えましたが、今は16人近くいます。
+y	inc	At first I saw 11 reds, looks like 22 now, all riding to Bruma.	最初はパクトが11人見えましたが、今は22人くらいいます。全員馬でブルーマの街に向かっています。
+y	inc	Looked like 24 at first, closer to 15 now, all moving to the farm.	最初は24人くらいに見えましたが、今は15人近くいます。全員農場に向かっています。
+y	group	I only saw three leave, the others could still be in the tower.	立ち去るのを見たのは3人だけです。ほかの人たちはまだ塔の中にいるかもしれません。
+y	group	Only saw one ride off, the rest might still be near Ash.	馬で立ち去るのを見たのは1人だけです。残りはまだアッシュ砦付近にいるかもしれません。
+y	group	We only saw 4 run off. The rest may still be at the mill.	走って立ち去るのを見たのは4人だけです。残りはまだ製材所にいるかもしれません。
+y	group	Only saw five of them leave but the rest could still be inside the keep	立ち去るのを見たのは5人だけです。ただ、残りはまだ砦の中にいるかもしれません
+y	group	The others might still be hiding behind the tower.	ほかの人たちはまだ塔の裏に隠れているかもしれません。
+y	group	Saw only two leave, the rest may still be hiding near the bridge.	立ち去るのを見たのは2人だけです。残りはまだ橋付近に隠れているかもしれません。
+y	group	I only saw a couple ride off, the rest might still be inside Ash.	馬で立ち去るのを見たのは2人ほどだけです。残りはまだアッシュ砦の中にいるかもしれません。
+y	group	Only saw 6 leave. Rest might still be by the river.	立ち去るのを見たのは6人だけです。残りはまだ川のそばにいるかもしれません。
+# Z - Range, requests, and losing sight before a direction is known.
+z	camp	Too close to another FC, could you back up a bit?	別の前線キャンプに近すぎます。少し後ろに下がってもらえますか？
+z	camp	We're too close to the other forward camp. Can you move back a little bit?	もう一つの前線キャンプに近すぎます。少し後ろに下がってもらえますか？
+z	camp	Too close to the tower, can you move a little further back?	塔に近すぎます。もう少し後ろに下がってもらえますか？
+z	camp	Too far from the mine, could you move a bit closer?	鉱山から遠すぎます。もう少し近づいてもらえますか？
+z	camp	Too close to the other camp. Try a little farther north.	もう一つの前線キャンプに近すぎます。もう少し北で試してください。
+z	camp	Too close to Ash farm, can you back up a little?	アッシュ砦の農場に近すぎます。少し後ろに下がってもらえますか？
+z	scroll	I lost him before I could see which way he went.	どちらに行ったか分かる前に、彼を見失いました。
+z	scroll	We lost them before we could tell where they went.	どこに行ったか分かる前に、彼らを見失いました。
+z	scroll	Before I could tell which way she went, I lost sight of her.	どちらに行ったか分かる前に、彼女を見失いました。
+z	scroll	Lost track of him before I could tell which direction he headed	どちらに向かったか分かる前に、彼を見失いました
+z	scroll	I lost sight of them before I could see where they were heading.	どこに向かっていたか分かる前に、彼らを見失いました。
+z	scroll	Before we could see which way he was going, we lost him.	どちらに向かっていたか分かる前に、彼を見失いました。
+z	scroll	Last I saw, he was crossing the river. I lost him.	最後に見たとき、彼は川を渡っていました。その後、彼を見失いました。
+z	scroll	She was heading toward Roe. We lost her.	彼女はローベック砦に向かっていました。その後、彼女を見失いました。
+# AA - Disconnections. Distinguish queue rank, explicit place and current position.
+aa	queue	Got booted at #7 and now I'm back at #119.	入場待ちの7番目で落とされて、今は119番目まで戻されました。
+aa	queue	I got kicked at 13th, now I'm all the way back at 92nd	入場待ちの13番目で落とされて、今は92番目まで戻されました
+aa	queue	DC'd at #4, now back at #55.	入場待ちの4番目で回線が切れて、今は55番目まで戻されました。
+aa	queue	Disconnected at 21st in q and now I'm #34.	入場待ちの21番目で切断されて、今は34番目です。
+aa	queue	I crashed at #9 and now I'm back to #72	入場待ちの9番目でゲームが落ちて、今は72番目まで戻されました
+aa	queue	Got booted at #65, now I'm back at #11.	入場待ちの65番目で落とされて、今は11番目です。
+aa	queue	I got dc'd at 12th in queue, now I'm all the way back at #12.	入場待ちの12番目で回線が切れて、今は12番目です。
+aa	queue	Booted at #2 now back to #83	入場待ちの2番目で落とされて、今は83番目まで戻されました
+aa	queue	I got disconnected at #8 in the queue and now I'm 72nd.	入場待ちの8番目で切断されて、今は72番目です。
+aa	queue	Got kicked at 2nd in line, now I'm back at 22nd in queue.	入場待ちの2番目で落とされて、今は22番目まで戻されました。
+aa	queue	I got booted at #6. Now I'm all the way back at #117.	入場待ちの6番目で落とされました。今は117番目まで戻されました。
+aa	queue	Got dc'd at #10 and now I'm all the way back at #107. Can you save my spot until I'm in?	入場待ちの10番目で回線が切れて、今は107番目まで戻されました。入れるまで私の枠を取っておいてもらえますか？
+# AB - Spoken deadlines and abbreviated real-life reasons.
+ab	chat	Can't stay long, school run in fifteen.	長くはいられません。あと15分で学校に送り迎えに行きます。
+ab	chat	I can't stay long. School run in 25 mins.	長くはいられません。あと25分で学校に送り迎えに行きます。
+ab	chat	Can't stay long, work in twenty-five	長くはいられません。あと25分で仕事です
+ab	chat	Gotta go soon, dinner in ten.	もうすぐ抜けないといけません。あと10分で夕食です。
+ab	chat	School pickup in thirty five minutes.	あと35分で学校に迎えに行きます。
+ab	chat	I can tank but gotta leave in twenty.	タンクを出せますが、あと20分で抜けないといけません。
+ab	chat	I'd like to help but I gotta pick my daughter up in forty-five mins.	手伝いたいのですが、あと45分で娘を迎えに行かないといけません。
+ab	chat	Can't stay much longer, work starts in half an hour.	もうあまり長くはいられません。あと30分で仕事が始まります。
+ab	chat	If you still need help I can fill in but gotta go in fifteen minutes, is that okay?	まだ助けが必要なら穴埋めできますが、あと15分で抜けないといけません。それでもいいですか？
+ab	chat	I'd join but I've got to walk the dog in ten.	参加したいのですが、あと10分で犬の散歩に行かないといけません。
+ab	chat	I have to head to work in one hour.	あと1時間で仕事に行かないといけません。
+ab	chat	I'd stay but I have to log out in thirty seconds.	残りたいのですが、あと30秒でログアウトしないといけません。
+ab	chat	I have to pick the kids up in twenty four.	あと24分で子どもを迎えに行かないといけません。
+ab	chat	Can't stay long, my shift starts in 1h 10m.	長くはいられません。あと1時間10分で仕事が始まります。
+# AC - Reversed context and shorthand outside the first examples.
+ac	state	We retook the farm. Two down, one left.	農場は取り返しました。2か所は取りました。残りは1か所です。
+ac	state	Two down, one to go. Need a rez at the mill.	2人倒れました。残りは1人です。製材所で蘇生が必要です。
+ac	state	Two down, one left. Meet at the farm at Ash.	2か所は取りました。残りは1か所です。アッシュ砦の農場で集合しましょう。
+ac	state	One down, two to go. Just the farm left.	1つ終わりました。残りは2つです。あとは農場だけです。
+ac	group	I saw two leave, the rest might still be there.	2人が立ち去るのを見ました。残りはまだそこにいるかもしれません。
+ac	group	Only saw three leave. The rest are still in the tower.	立ち去るのを見たのは3人だけです。残りはまだ塔の中にいます。
+ac	group	We saw a few ride off, the others are still near the mine.	数人が馬で立ち去るのを見ました。ほかの人たちはまだ鉱山付近にいます。
+ac	inc	Twenty three blues riding toward Ash	カバナントが23人、馬でアッシュ砦に向かっています
+ac	inc	About fifteen, maybe closer to twenty-five, riding toward Sej	15人くらい、もしかすると25人近くが馬でセヤヌス基地に向かっています
+ac	inc	Looked like 20 at first, more like 11 now. All heading north.	最初は20人くらいに見えましたが、今は11人近くいます。全員北に向かっています。
+ac	camp	Too close to the other FC, can you move back a bit please?	もう一つの前線キャンプに近すぎます。少し後ろに下がってもらえますか？
+ac	camp	We're too far from the farm, can u move a little closer pls?	農場から遠すぎます。もう少し近づいてもらえますか？
+ac	scroll	I lost her. Last I saw, she was heading toward Nikel.	彼女を見失いました。最後に見たとき、彼女はニケリ基地に向かっていました。
+ac	scroll	We lost them. Last we saw them, they were about to cross the river.	彼らを見失いました。最後に見たとき、彼らは川を渡ろうとしていました。
+ac	queue	I was 2nd in q, now I'm back at #75.	入場待ちの2番目でしたが、今は75番目まで戻されました。
+ac	chat	Can't stay long, school run in ten, sorry	ごめんなさい、長くはいられません。あと10分で学校に送り迎えに行きます
+# Blind - new post-freeze examples for 1.19.0.
+blind	state	2 down one more to go. Meet at the mine at Chal.	2か所は取りました。残りは1か所です。チャルマン砦の鉱山で集合しましょう。
+blind	state	We got the mine back. One down, two left. We still need the farm and the mill.	鉱山は取り返しました。1か所は取りました。残りは2か所です。まだ農場と製材所が必要です。
+blind	state	Two down, one left. Rally at Brindle farm.	2か所は取りました。残りは1か所です。ブリンドル砦の農場で集合しましょう。
+blind	state	Two down, one to go. Meet at Alessia Bridge.	2つ終わりました。残りは1つです。アレッシア橋で合流しましょう。
+blind	state	Got both the farm and the mine, just the mill to go.	農場と鉱山は取りました。あとは製材所だけです。
+blind	group	One down, 2 more. Need a res near the bridge.	1人倒れました。残りは2人です。橋付近で蘇生が必要です。
+blind	group	We only saw 8 of them run away, the others could still be hiding inside the tower.	走って立ち去るのを見たのは8人だけです。ほかの人たちはまだ塔の中に隠れているかもしれません。
+blind	group	I saw three ride away. The rest are still hiding by the river.	3人が馬で立ち去るのを見ました。残りはまだ川のそばに隠れています。
+blind	group	Only saw the two on horseback leave, not sure about the others.	立ち去るのを見たのは馬に乗った2人だけで、ほかの人は分かりません。
+blind	group	Saw only one run off but the rest might still be there	走って立ち去るのを見たのは1人だけです。ただ、残りはまだそこにいるかもしれません
+blind	inc	Looked like a dozen at first, closer to twenty now, all riding to Glade.	最初は12人くらいに見えましたが、今は20人近くいます。全員馬でグレイドミスト砦に向かっています。
+blind	inc	Looked like fifteen yellows at first, more like twenty three now. All headed NW.	最初はドミニオンが15人くらいに見えましたが、今は23人近くいます。全員北西に向かっています。
+blind	inc	At first we saw 21 EP, closer to 18 now, all running to Ash farm	最初はパクトが21人見えましたが、今は18人近くいます。全員走ってアッシュ砦の農場に向かっています
+blind	inc	Twenty-nine dc riding towards Bruma.	カバナントが29人、馬でブルーマの街に向かっています。
+blind	inc	Thought it was just a few, turns out there's at least a dozen at Sej.	数人かと思ったら、セヤヌス基地に少なくとも12人います。
+blind	camp	Too close to another forward camp, could you step back a little more?	別の前線キャンプに近すぎます。もう少し後ろに下がってもらえますか？
+blind	camp	We're too close to the river, can you move a bit further back pls?	川に近すぎます。もう少し後ろに下がってもらえますか？
+blind	camp	Can't place it here, other camp's too close.	ここには出せません。もう一つの前線キャンプが近すぎます。
+blind	camp	Too far from Fort Warden. Can u move a little closer?	ウォーデン砦から遠すぎます。もう少し近づいてもらえますか？
+blind	scroll	I lost him. Last I saw he was heading towards Brindle.	彼を見失いました。最後に見たとき、彼はブリンドル砦に向かっていました。
+blind	scroll	We lost sight of her before we could tell where she was going.	どこに向かっていたか分かる前に彼女を見失いました。
+blind	scroll	Before I could see which direction they went, I lost them.	どちらに行ったか分かる前に、彼らを見失いました。
+blind	scroll	Last we saw she was crossing the river toward Blue Road Keep. We lost her.	最後に見たとき、彼女はブルーロード砦に向かって川を渡っていました。その後、彼女を見失いました。
+blind	scroll	Lost him as soon as he rounded the corner.	彼が角を曲がった途端に見失いました。
+blind	queue	I got booted at 23rd in line and now I'm all the way back at #151.	入場待ちの23番目で落とされて、今は151番目まで戻されました。
+blind	queue	DC'd at #18. Now I'm back at #104.	入場待ちの18番目で回線が切れました。今は104番目まで戻されました。
+blind	queue	Crashed at #74 now back at #24	入場待ちの74番目でゲームが落ちて、今は24番目です
+blind	queue	Was almost in, got kicked to the back of the queue again.	もう少しで入れるところで落とされて、また入場待ちの最後尾です。
+blind	queue	Got disconnected at #12, now I'm #77 in q.	入場待ちの12番目で切断されて、今は77番目です。
+blind	chat	Can't stay much longer school pickup in twenty-five mins	もうあまり長くはいられません。あと25分で学校に迎えに行きます
+blind	chat	I'd love to help but I have to pick my son up in thirty two minutes.	手伝いたいのですが、あと32分で息子を迎えに行かないといけません。
+blind	chat	If u need another dps I can fill in but gotta go in twenty, is that ok?	DPSがもう1人必要なら穴埋めできますが、あと20分で抜けないといけません。それでもいいですか？
+blind	chat	Gotta go soon, class starts in eighteen minutes.	もうすぐ抜けないといけません。あと18分で授業が始まります。
+blind	chat	Give me five, then I can cover until your healer gets back.	5分待ってください。その後はヒーラーが戻るまで代わりに入れます。
+blind	chat	School run in ten, then I'll be back in about an hour.	あと10分で学校に送り迎えに行きます。1時間くらいで戻ります。
+ad	location	Ash farm 9 reds	アッシュ砦の農場にパクトが9人います
+ad	location	at chal mine about a dozen blues	チャルマン砦の鉱山にカバナントが約12人います
+ad	location	at the bridge 6 ep heading to sej	橋からパクトが6人、セヤヌス基地へ向かっています
+ad	location	reds at nikel maybe 15	ニケリ基地にパクトが15人ほどいます
+ad	location	Just spotted a dozen ep outside Chal.	チャルマン砦の外にパクトが12人いるのを今見かけました。
+ad	location	i see 7 ad riding towards roe	ドミニオンが7人、ローベック砦へ馬で向かっているのを確認できます
+ad	location	theres at least a dozen reds outside roe	ローベック砦の外にパクトが12人以上います
+ad	location	12 reds seen at roe	ローベック砦でパクトが12人目撃されました
+ad	group	Two grps of ad went north the rest stayed at the mill.	ドミニオンの2グループが北へ向かいました。残りは製材所にとどまりました。
+ad	group	group of 10+ reds coming from roe	ローベック砦からパクトの10人以上のグループが接近中
+ad	group	15 reds moving from ash to ales	パクトが15人アッシュ砦からアレスウェル砦へ移動中です
+ad	group	half a dozen dc heading back to the mine	カバナントが6人再び鉱山へ向かっています
+ad	group	12 blues headed north from chal	カバナントが12人チャルマン砦から北へ向かいました
+ad	group	6 ep went east the rest went west	パクトが6人東へ向かいました。残りは西へ向かいました
+ad	question	@Ava.2, any1 know how many blues are at Roe?	@Ava.2、ローベック砦にカバナントが何人いるか分かる人いますか？
+ad	question	anyone got eyes on the farm at ash?	アッシュ砦の農場の様子が分かる人いますか？
+ad	question	Any idea if we can port to Bruma yet?	もうブルーマの街にテレポートできるか分かりますか？
+ad	question	any1 see where the reds went?	パクトがどこに行ったか見た人いますか？
+ae	count	I thought it was 7 turns out there are at least 19 blues at Chal.	7人かと思ったら、チャルマン砦にカバナントが少なくとも19人います。
+ae	count	I only saw 5 on foot leave, not sure about the rest.	立ち去るのを見たのは徒歩の5人だけで、残りの人は分かりません。
+ae	tracking	Lost her right after she turned the corner.	彼女が角を曲がった直後に見失いました。
+ae	control	we took the farm and the mine back just the mill left	農場と鉱山は取り返しました。あとは製材所だけです
+ae	control	We got the farm back two down one to go meet at the mine	農場は取り返しました。2か所は取りました。残りは1か所です。鉱山で集合しましょう
+ae	control	We got the farm back two down one to go. Meet at the mine.	農場は取り返しました。2か所は取りました。残りは1か所です。鉱山で集合しましょう。
+ae	camp	@Ava.2, can u put anothr camp up just n of Ales?	@Ava.2、アレスウェル砦のすぐ北に前線キャンプをもう1つ出してもらえますか？
+ae	queue	I was 19th in q now I'm 12th inv me when you have a spot.	入場待ちの19番目でしたが、今は12番目です。空きができたら招待してください。
+ae	queue	Still 12th in q can u hold my spot for 5 min?	まだ入場待ちの12番目です。5分間、私の枠を取っておいてもらえますか？
+ae	queue	i got dc'd and now im back at the end of the queue	回線が切れて、入場待ちの最後尾です
+ae	queue	any chance you can save me a spot?	私の枠を取っておいてもらえますか？
+ae	party	waiting on one more then we can go	あと1人待っています。そろったら出発できます
+ae	party	i can stay for another ten if u need me	私が必要ならあと10分ほど残れます
+ae	party	I can fill in for about 15 mins	15分くらいなら穴埋めできます
+ae	party	Gimme five then I can cover until your healer gets back	5分待ってください。その後はヒーラーが戻るまで代わりに入れます
+ae	party	School run in five then I'll be back in about thirty minutes	あと5分で学校に送り迎えに行きます。30分くらいで戻ります
+ae	party	brb in five	5分で戻ります
+ae	party	gimme 10 mins ill be back	10分待ってください。戻ってきます
+# 1.20.0 evaluation after code freeze. Transfer within the areas developed in this release.
+field	location	At the mill 11 yellows heading west	製材所からドミニオンが11人、西へ向かっています
+field	location	Blue Road Keep mine half a dozen blues	ブルーロード砦の鉱山にカバナントが6人います
+field	location	Just saw two grps of reds by the bridge.	橋付近にパクトの2グループがいるのを今見かけました。
+field	location	EP outside Bruma abt 14	ブルーマの街の外にパクトが約14人います
+field	location	There are a dozen DC inside the tower.	塔の中にカバナントが12人います。
+field	group	grp of 18 reds riding north from sej	パクトの18人組がセヤヌス基地から北へ馬で向かっています
+field	group	7 ad went sw the others headed back to Glade.	ドミニオンが7人南西へ向かいました。ほかの人たちはグレイドミスト砦に戻りました。
+field	group	Some went to Bruma, most stayed at the mine.	一部はブルーマの街へ向かいました。ほとんどの人は鉱山にとどまりました。
+field	group	I can see 9 EP moving toward Ales.	パクトが9人、アレスウェル砦へ移動しているのを確認できます。
+field	group	Two groups of yellows are heading back towards Roe.	ドミニオンの2グループがローベック砦に戻ろうとしています。
+field	question	Does anyone know how many AD are at Brindle farm?	ブリンドル砦の農場にドミニオンが何人いるか分かる人いますか？
+field	question	any1 know if we can port to Blue Road Keep yet?	もうブルーロード砦にテレポートできるか分かる人いますか？
+field	question	Any eyes on the mine at Fort Warden?	ウォーデン砦の鉱山の様子が分かる人いますか？
+field	count	Thought there were only 5, turns out there are two dozen at Bruma.	5人かと思ったら、ブルーマの街に24人います。
+field	count	Looked like half a dozen blues at first more like fifteen now all riding to Roe.	最初はカバナントが6人くらいに見えましたが、今は15人近くいます。全員馬でローベック砦に向かっています。
+field	count	We only saw the four on foot head out, no idea about the others.	出発するのを見たのは徒歩の4人だけで、ほかの人は見当がつきません。
+field	control	We got both the mine & the mill just the farm to go.	鉱山と製材所は取りました。あとは農場だけです。
+field	tracking	We lost track of them the second they went round the bend.	彼らがカーブを曲がった途端に見失いました。
+field	camp	Can't put it down there, other FC's too close.	そこには出せません。もう一つの前線キャンプが近すぎます。
+field	queue	Almost got in but got booted to the end of the q again.	もう少しで入れるところで落とされて、また入場待ちの最後尾です。
+field	queue	Still 28th in q can u save my spot for ten minutes?	まだ入場待ちの28番目です。10分間、私の枠を取っておいてもらえますか？
+field	party	Give me 90 secs then I can tank til your tank is back.	90秒待ってください。その後はタンクが戻るまでタンクを出せます。
+field	party	School pickup in fifteen, then I should be back in about half an hour.	あと15分で学校に迎えに行きます。30分くらいで戻れると思います。
+field	party	Just waiting on a tank then we can queue.	タンクを待っています。そろったら順番待ちに登録できます。
+field	party	Can fill in for another 25 mins if ur short a healer.	ヒーラーが足りないならあと25分ほど穴埋めできます。
+# Broader conversations. Include negation, corrections, uncertainty, common requests and mixed topics.
+open	question	Any update on Bruma? Can we still port to Ash?	ブルーマの街の状況に変化はありますか？アッシュ砦にまだテレポートできますか？
+open	question	Anyone else stuck on the loading screen trying to get into Cyro?	ほかにもシロディールに入ろうとしてロード画面のまま動かない人いますか？
+open	question	How many blues at Roe mine? Still there?	ローベック砦の鉱山にカバナントは何人いますか？まだいますか？
+open	question	Does anyone have eyes on Glade?	グレイドミスト砦の様子が分かる人いますか？
+open	location	About 16 reds at Alessia Bridge. Another grp just showed up.	アレッシア橋にパクトが約16人います。別のグループがたった今現れました。
+open	location	No idea how many are left, I only saw the ones on the road.	何人残っているか分かりません。道にいた人しか見ていません。
+open	location	10+ bananas inc from the west to Nikel	西からニケリ基地にドミニオンが10人以上接近中
+open	group	Did they go past the farm or turn back before they got there?	農場を通り過ぎたんですか？それとも着く前に引き返したんですか？
+open	group	One group headed to Ash and the other went east.	1グループはアッシュ砦へ、もう一方は東へ向かいました。
+open	group	They split up when they saw us, no clue where the rest went.	こちらに気づいて散り散りになりました。残りがどこへ行ったかは分かりません。
+open	control	Got 2/3 back only need the mill at Brindle now	3か所のうち2か所は取り返しました。あとはブリンドル砦の製材所だけです
+open	control	We had all three a minute ago, who's still at the mine?	さっきまで3か所ともこちらのものでした。まだ鉱山にいるのは誰ですか？
+open	control	It's ours again. Sorry, wrong keep.	また味方のものになりました。ごめん、別の砦の話でした。
+open	tracking	Last I saw her, she was crossing the river toward Sej.	最後に見たとき、彼女はセヤヌス基地に向かって川を渡っていました。
+open	tracking	Pretty sure that was their runner, ours is still here.	あれはたぶん敵の運び手です。味方の運び手はまだここにいます。
+open	camp	Can someone put another camp up just NW of the tower?	塔のすぐ北西に前線キャンプをもう1つ出してもらえますか？
+open	camp	FC by Ash gone or am I just out of range?	アッシュ砦付近の前線キャンプはなくなったんですか？それとも私が範囲外なだけですか？
+open	queue	Went from #61 to #14 in q. Don't wait for me.	入場待ちの61番目から14番目に進みました。私を待たないでください。
+open	queue	Been at 1 for ten minutes now, is the queue bugged?	もう10分も入場待ちの1番目のままです。順番待ちの不具合ですか？
+open	queue	If it puts me at the back again I'm calling it a night.	また最後尾に戻されたら今日はもう終わりにします。
+open	party	I'd love to help but I gotta pick my kid up from school in 35 mins.	手伝いたいのですが、あと35分で学校に子どもを迎えに行かないといけません。
+open	party	Go ahead without me, I'll catch up once I'm in.	先に行ってください。入れたら追いつきます。
+open	party	I can stay until you find a tank, but I need to go in 12 mins.	タンクが見つかるまで残れますが、あと12分で抜けないといけません。
+open	trade	WTS 425k whisper if interested	425,000ゴールドで売ります。興味があればささやきください
+open	trade	If I take all three now would you knock 15k off the total?	今3つ全部買うなら、合計から15,000ゴールド引いてもらえますか？

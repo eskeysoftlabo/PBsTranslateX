@@ -1,0 +1,41 @@
+# Separate first-pass references. Keep out of runtime and development feedback.
+lore	A tiny carving of a sleeping lion.	眠る獅子の小さな彫刻。
+lore	A sketch of a running horse.	走る馬のスケッチ。
+lore	This banner bears the crest of an ancient family.	この旗には名家の紋章が描かれている。
+lore	A small shield with a wolf engraved on its surface.	表面に狼が刻まれた小さな盾。
+lore	A page torn from a young sailor's journal.	若い船乗りの日記から破り取られた1ページ。
+lore	A silver locket with a faded portrait inside.	中に色あせた肖像が入った銀のロケット。
+lore	This faded map is too fragile to unfold.	この色あせた地図はもろすぎて広げられない。
+lore	The letters are too small to read.	文字は小さすぎて読めない。
+lore	A wooden statue of a warrior holding a shield.	盾を持った戦士の木製の像。
+lore	An ivory box with a name carved into its lid.	蓋に名前が彫られた象牙の箱。
+lore	This torch still burns even when submerged in water.	この松明は水に沈めても火が消えない。
+lore	A torn page from the captain's diary.	船長の日記から破り取られた1ページ。
+lore	A portrait of a queen wearing an ancient crown.	古代の王冠をかぶった女王の肖像。
+lore	The hilt bears the initials of a knight.	柄には騎士の頭文字が刻まれている。
+lore	A cup with a handle made of bone.	骨でできた取っ手の付いた杯。
+lore	A broken sword once owned by an old soldier.	年老いた兵士がかつて所有していた壊れた剣。
+lore	The writing is too faded to decipher.	文字は色あせていて解読できない。
+lore	The scent of smoke lingers in the wooden chest.	木製の宝箱には煙の香りが残っている。
+lore	A marble statue of a dragon guarding a treasure chest.	宝箱を守るドラゴンの大理石の像。
+lore	This ancient book is said to contain a forgotten spell.	この古代の本には忘れ去られた呪文が記されていると言われている。
+lore	A small bottle filled with a sweet, dark liquid.	甘く黒っぽい液体で満たされた小さな瓶。
+lore	A dagger with a blade forged from steel.	鋼から鍛え上げた刃の付いた短剣。
+lore	A bronze statue of a flying eagle.	飛ぶ鷲の青銅の像。
+lore	A weathered scroll written by a traveling merchant.	旅の商人が書いた古びた巻物。
+lore	The inscription can only be seen in moonlight.	碑文は月明かりの下でしか見えない。
+lore	A rusted key found beneath a ruined tower.	崩れた塔の下で見つかった錆びた鍵。
+effect	When you deal direct damage, gain 3 stacks for each enemy hit.	直接ダメージを与えると、攻撃が命中した敵1体につき3スタックを得る。
+effect	If you enter combat, gain a stack for 8 seconds.	戦闘が始まると、8秒間、1スタックを得る。
+effect	When you leave combat, all stacks are removed.	戦闘が終了すると、すべてのスタックを失う。
+effect	Instantly restores 2,550 Magicka and grants immunity to immobilizations for 5 seconds.	即座にマジカを2,550回復し、5秒間移動不能を無効化する。
+effect	While you are sneaking, you gain 250 Movement Speed for each enemy nearby.	隠密中、周囲の敵1体につき移動速度が250増加する。
+effect	You gain a stack every 2 seconds while in combat.	戦闘中、2秒ごとに1スタックを得る。
+chat	anybody still need heals	まだ回復が必要な人いる？
+chat	Anyone need a dps	火力役が必要な人いる？
+chat	If someone had 72 k HP, went goliath and grabbed the scroll, would that work?	体力が7万2000ある人が骨の巨人に変身して、星霜の書を拾ったら、うまくいくかな？
+chat	What if I go goliath and pick up the scroll in the lava?	骨の巨人に変身して、溶岩の中で星霜の書を拾ったらどうかな？
+chat	just a thought... if we use a warden portal, could it work?	ふと思ったんだけど、みんなでウォーデンのポータルで転移したら、うまくいくかな？
+chat	62.5k hp	体力6万2500
+chat	If the tank grabbed the scroll with heals and used the warden gate would it work?	タンクが回復を受けながら星霜の書を拾って、ウォーデンのポータルで転移したら、うまくいくかな？
+chat	If I use the portal before the healer dies, will I survive?	ヒーラーが倒れる前にポータルを使えば生き残れるかな？

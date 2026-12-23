@@ -1,0 +1,49 @@
+# Category	Input	Japanese reference. Newly authored, separate from collected text.
+lore	This ancient pendant once belonged to a Nord warrior.	この古代のペンダントはかつてノルドの戦士のものだった。
+lore	A wooden statue of a wolf.	狼の木製の像。
+lore	A golden ring adorned with rubies.	ルビーで飾られた金色の指輪。
+lore	The lid is engraved with a dragon.	蓋にはドラゴンが刻まれている。
+lore	This letter was written by an old sailor.	この手紙は年老いた船乗りが書いたものだ。
+lore	The cup smells faintly of cinnamon.	杯からはシナモンのかすかな香りがする。
+lore	This dark ale tastes of honey and smoke.	この黒ビールは蜂蜜と煙の味がする。
+lore	This small mask was once worn by a priest.	この小さな仮面は司祭がかつて身に着けていたものだ。
+lore	This ring is said to grant good luck to its wearer.	この指輪は身に着けた者に幸運をもたらすと言われている。
+lore	A faded portrait of a Breton knight.	ブレトンの騎士の色あせた肖像。
+lore	No one remembers who first wore this crown.	この王冠を最初にかぶったのが誰か、覚えている者はいない。
+lore	A strange crystal found in a cave.	洞窟で見つかった奇妙な水晶。
+lore	The silver amulet is inscribed with strange symbols.	銀のアミュレットには奇妙な紋様が刻まれている。
+lore	This map depicts an ancient city.	この地図には古代の都市が描かれている。
+lore	A weathered book filled with handwritten notes.	手書きのメモで埋め尽くされた古びた本。
+lore	A gift from a traveling scholar.	旅の学者からの贈り物。
+lore	This goblet was made of pure gold.	この杯は純金でできている。
+lore	It is said that this cloak once belonged to a thief.	このマントはかつて盗賊のものだったと言われている。
+lore	A broken seal bearing the mark of the Mages Guild.	魔術師ギルドの印をあしらった壊れた印章。
+lore	This small gem emits a soft blue light.	この小さな宝石は柔らかな青い光を放つ。
+lore	This statue is older than the city itself.	この像は街そのものより古い。
+lore	Only a trace of the original inscription remains.	元の碑文はわずかに痕跡を残すのみだ。
+lore	A mysterious bottle containing a bitter drink.	ほろ苦い飲み物が入った謎めいた瓶。
+lore	The scent of fresh mint lingers in this cup.	この杯には新鮮なミントの香りが残っている。
+set	(4 items) Adds 1,082 Maximum Magicka	(4アイテム) 最大マジカを1,082追加
+set	(1 item) Adds 5% Healing Taken	(1アイテム) 被回復量を5%追加
+set	(3 items) Adds 107 Stamina Recovery, Adds 107 Magicka Recovery	(3アイテム) スタミナ再生を107追加。マジカ再生を107追加
+set	When you take direct damage, gain 800 Armor for 6 seconds.	直接ダメージを受けると、6秒間、防御力が800増加する。
+set	When you heal an ally, you have a 12% chance to restore 420 Stamina.	味方を回復すると、12%の確率でスタミナを420回復する。
+set	When you block an attack, gain Major Resolve for 4 seconds.	攻撃を防御すると、4秒間、強固(強)を得る。
+set	While you are sneaking, increase your Movement Speed by 16%.	隠密中、移動速度が16%増加する。
+set	This effect can occur once every 3.5 seconds and the heal scales off your Max Magicka.	この効果は3.5秒につき最大1回発動する。回復量は最大マジカに応じて変動する。
+set	When you deal damage, you restore 50 Health every second for 4 seconds.	ダメージを与えると、4秒間、毎秒体力を50回復する。
+set	After dodging an attack, your next ability costs 10% less.	攻撃を回避すると、次のアビリティの消費コストが10%減少する。
+set	While in combat, you gain 160 Spell Resistance for each enemy nearby.	戦闘中、周囲の敵1体につき呪文耐性が160増加する。
+set	Your attacks have a 25% chance to heal you for 700 Health.	攻撃時、25%の確率で体力を700回復する。
+trait	Increases Physical and Spell Penetration by 1,200.	物理・呪文貫通力が1,200増加する。
+trait	Reduces the cost of Sprint and Block by 3.5%.	ダッシュと防御の消費コストが3.5%減少する。
+trait	Increases this item's sell price by 85%.	このアイテムの売却価格が85%増加する。
+trait	Increases your Critical Chance by 4% while in combat.	戦闘中、クリティカル率が4%増加する。
+food	Increase Max Magicka by 3,150 and Stamina Recovery by 250 for 90 minutes.	90分間、最大マジカが3,150、スタミナ再生が250増加する。
+food	Increase Health and Stamina Recovery by 177 for 1 hour.	1時間、体力再生とスタミナ再生が177増加する。
+food	Increase Max Stamina by 3200, Health Recovery by 190, and Max Health by 3700 for 2 hours.	2時間、最大スタミナが3200、体力再生が190、最大体力が3700増加する。
+food	Restore 2910 Stamina immediately.	即座にスタミナを2910回復する。
+food	Grants Major Intellect which increases your Magicka Recovery by 30% for 36.2 seconds.	知力(強)を付与し、36.2秒間、マジカ再生が30%増加する。
+glyph	Truly Superb Glyph of Magicka	真に最上のグリフ (マジカ)
+glyph	Adds |cFFDDAA684|r Maximum Health.	最大体力を|cFFDDAA684|r追加。
+glyph	Deals 820 Magic Damage and restores 320 Stamina.	820の魔法ダメージを与える。スタミナを320回復する。

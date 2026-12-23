@@ -1,0 +1,112 @@
+# Synthetic development examples and separately scored audit. Fields: cycle, topic, English, Japanese.
+a	deal	Will u take 800k for both if I pick them up now?	今すぐ取りに行くなら、両方合わせて800,000ゴールドで譲ってもらえますか？
+a	deal	Would you accept 1.25m for the lot?	全部まとめて1,250,000ゴールドで譲ってもらえますか？
+a	deal	If I buy all 3, could you do 27.5k each?	3個とも買うなら、1個27,500ゴールドにしてもらえますか？
+a	deal	Can u knock 15% off if I buy the whole stack?	1スタック丸ごと買うなら、15%値引きしてもらえますか？
+a	deal	I can go as low as 425k, but only if you cover the COD fee.	代金引換の手数料をそちらが負担する場合に限り、425,000ゴールドまで値下げできます。
+a	deal	I won't go below 310k. That's my lowest.	310,000ゴールドより安くは売れません。これが最低価格です。
+a	deal	I can't go higher than 285k, sorry.	ごめんなさい、285,000ゴールドより多くは払えません。
+a	deal	How about 90k each or 250k for all three?	1個90,000ゴールド、3個まとめてなら250,000ゴールドでどうですか？
+a	deal	Is 120k for both or each?	120,000ゴールドは両方合わせた値段ですか、それとも1個あたりですか？
+a	deal	If you're still selling, I'll take both for 725,000 gold.	まだ売っているなら、両方合わせて725,000ゴールドで買います。
+a	deal	Would you trade |H1:item:8|h[指輪]|h for 35k instead?	代わりに|H1:item:8|h[指輪]|hを35,000ゴールドで譲ってもらえますか？
+a	deal	Price is firm unless you buy both.	両方買う場合を除き、値下げはできません。
+a	deal	Can you hold it for me until I get off work?	仕事が終わるまで取り置きしてもらえますか？
+a	deal	I'm interested but I only have 180k. Would you take that?	興味はありますが、180,000ゴールドしか持っていません。その金額で譲ってもらえますか？
+b	party	If the tank doesn't make it back in five minutes I'm happy to swap, just don't kick him yet.	5分以内にタンクが戻らなければ私が代わります。まだ彼をキックしないでください。
+b	party	Unless everyone agrees, let's not skip the last boss.	全員の同意がない限り、ラスボスは飛ばさないようにしましょう。
+b	party	Don't pull until the healer is back and everyone is inside, even if the tank is ready.	タンクの準備ができていても、ヒーラーが戻って全員が中に入るまで戦闘を始めないでください。
+b	party	If no one else needs the necklace, could you save it for my alt instead of breaking it down?	ほかにそのネックレスが必要な人がいなければ、分解せずにサブキャラ用に取っておいてもらえますか？
+b	party	I'll stay for one more run as long as we don't skip the quest.	クエストを飛ばさないなら、あと1周残ります。
+b	party	If we wipe again, we can try normal instead. Otherwise let's keep going.	また全滅したら、代わりにノーマルに挑戦できます。そうでなければ続けましょう。
+b	party	Only pull if everyone is ready and the healer is here.	全員の準備ができていてヒーラーがいる場合だけ、戦闘を始めてください。
+b	party	Don't kick the healer unless they ask to leave.	ヒーラー本人が抜けたいと言わない限り、キックしないでください。
+b	party	If we're still missing a healer after 10 mins, I can switch.	10分たってもヒーラーが足りなければ、私が代われます。
+b	party	Even if we wipe, please don't leave until we've tried it twice.	全滅しても、2回試すまでは抜けないでください。
+b	guild	Got room in a casual trading guild? I'd rather not pay dues until I get my first sale.	気軽に遊べる交易ギルドに空きはありますか？初めて商品が売れるまでは会費を払わずに済むと助かります。
+b	social	Thank you for staying even though the group kept wiping, it really meant a lot.	何度も全滅したのに残ってくれてありがとう。本当にうれしかったです。
+b	social	I would've joined if I'd known you were still looking.	まだ募集していると知っていたら参加したのに。
+b	social	No pressure if you're busy. I can always ask someone else.	忙しければ無理しなくて大丈夫です。ほかの人にも頼めます。
+c	deal	Would u take 455k instead of 500k if I pay the COD fee?	代金引換の手数料をこちらが負担するなら、500,000ゴールドのところを455,000ゴールドで譲ってもらえますか？
+c	deal	If you buy 4 stacks, I can do 18k per stack instead of 20k. Otherwise it's 20k each.	4スタック買うなら、1スタック20,000ゴールドのところを18,000ゴールドにできます。そうでなければ1個20,000ゴールドです。
+c	deal	Can we split the difference and do 275k?	間を取って275,000ゴールドでどうですか？
+c	deal	I can drop it from 1.5m to 1.35m if you take them all.	全部まとめて引き取るなら、1,500,000ゴールドから1,350,000ゴールドに値下げできます。
+c	deal	Would you take 10% off if I buy 5 or more?	5個以上買うなら、10%値引きしてもらえますか？
+c	deal	I'll pay 12.5k ea, but no more than 100k total.	1個12,500ゴールド払いますが、合計で100,000ゴールドまでです。
+c	deal	If you can do 300k for both, I'll buy them now.	両方合わせて300,000ゴールドにしてもらえるなら、今すぐ両方買います。
+c	deal	Can't go any lower, sry. 320k is my final offer.	ごめんなさい、これ以上は値下げできません。320,000ゴールドが最終提示額です。
+c	deal	Would u take 45k/ea if I buy at least 10?	10個以上買うなら、1個45,000ゴールドで譲ってもらえますか？
+c	deal	If you won't go below 750k, I'll pass. Thanks anyway!	750,000ゴールドより値下げできないなら、今回は見送ります。とにかくありがとう！
+c	deal	Can you do 80k for both if I pick them up now and pay the COD fee?	今すぐ取りに行って代金引換の手数料をこちらが負担するなら、両方合わせて80,000ゴールドにしてもらえますか？
+c	party	Don't start until everyone is ready and the tank is back, even if we're running late.	予定より遅れていても、全員の準備ができてタンクが戻るまで始めないでください。
+c	party	If the healer doesn't get back in 3 min, I can heal. Otherwise I'll stay on DPS.	3分以内にヒーラーが戻らなければヒーラーを出せます。そうでなければDPSのままでいきます。
+c	party	Please don't pull unless everyone is ready and the healer is here.	全員の準備ができていてヒーラーがいる場合を除き、戦闘を始めないでください。
+c	party	As long as we have time, let's try one more time. If we wipe again, let's switch to normal.	時間があるなら、もう一度挑戦しましょう。また全滅したら、ノーマルに切り替えましょう。
+c	social	If I'd known you needed a tank, I would've stayed.	タンクが必要だと知っていたら残ったのに。
+c	social	No worries if you can't make it tonight, we can reschedule.	今夜来られなければ気にしないでください。日程は変更できます。
+c	party	If nobody else needs the ring, could you keep it for my alt instead of deconstructing it?	ほかにその指輪が必要な人がいなければ、分解せずにサブキャラ用に取っておいてもらえますか？
+d	deal	Any chance you'd take 125k?	125,000ゴールドで譲ってもらえませんか？
+d	deal	If u drop it to 40k I'll take it	40,000ゴールドまで下げてもらえるなら、買います
+d	deal	I'll take them all if you can do 11k each	1個11,000ゴールドにしてもらえるなら、全部買います
+d	deal	Would u take 25k each if I buy 2 stacks of wax?	ドレウグのワックスを2スタック買うなら、1個25,000ゴールドで譲ってもらえますか？
+d	deal	I can go down to 230k if you pay the fee, otherwise 250k firm.	手数料をそちらが負担するなら、230,000ゴールドまで値下げできます。そうでなければ250,000ゴールドで値下げ不可です。
+d	deal	If you can do 140k for both, I'll take them. Otherwise I'll pass.	両方合わせて140,000ゴールドにしてもらえるなら、買います。そうでなければ今回は見送ります。
+d	deal	Can you hold it till reset if I pay half now?	今半額を払うなら、リセットまで取り置きしてもらえますか？
+d	deal	If ur willing to go down to 95k I'll take it	95,000ゴールドまで下げてもらえるなら、買います
+d	deal	Would u take 210k if I buy all 5 and u cover cod?	5個とも買って代金引換の手数料をそちらが負担するなら、210,000ゴールドで譲ってもらえますか？
+d	deal	50k for both?	両方合わせて50,000ゴールド？
+d	deal	Thanks for the offer, but that's more than I can afford.	提案ありがとう。でも、その金額は出せません。
+d	party	If we wipe again, let's take a break unless everyone wants to keep going.	また全滅したら、全員が続行を希望しない限り、休憩しましょう。
+d	social	I'm not sure if I can make it tonight, but I'll let you know after work.	今夜参加できるかまだ分かりませんが、仕事が終わったら連絡します。
+d	social	I don't mind waiting as long as you let me know.	知らせてくれるなら、待っても大丈夫です。
+d	social	If you don't mind waiting, I can help after this run.	待ってもらえるなら、この周回が終わったら手伝えます。
+# First review (19/24 before feedback), subsequently reused as development cycle e.
+e	deal	Could you do 16.75k/ea if I buy at least 8?	8個以上買うなら、1個16,750ゴールドにしてもらえますか？
+e	deal	If you cover the fee, I'll sell it for 1.075m. Otherwise I'll pass.	手数料をそちらが負担するなら、1,075,000ゴールドで売ります。そうでなければ今回は見送ります。
+e	deal	Any chance you could do 580k for the pair if we trade in person?	直接取引するなら、両方合わせて580,000ゴールドにしてもらえませんか？
+e	deal	I won't take less than 399k unless you take the lot.	全部まとめて引き取る場合を除き、399,000ゴールド未満では売りません。
+e	deal	I'll give you 58k for the lot, provided that you pay the COD fee.	代金引換の手数料をそちらが負担するなら、全部まとめて58,000ゴールド出します。
+e	deal	Would you be willing to knock another 5k off if I come to you?	こちらからそちらに行くなら、あと5,000ゴールド値引きしてもらえますか？
+e	deal	I can give you a 7.5% discount, but only if you buy 6 stacks.	6スタック買う場合に限り、7.5%値引きできます。
+e	deal	Can we meet halfway at 127,500 gold? I can pay now.	間を取って127,500ゴールドでどうですか？今すぐ払えます。
+e	deal	Would you take 92k each or 170k for both?	1個92,000ゴールド、両方合わせてなら170,000ゴールドで譲ってもらえますか？
+e	deal	If you can lower it to 312k, I'll buy it today. Can you send it COD?	312,000ゴールドまで下げてもらえるなら、今日買います。代金引換で送ってもらえますか？
+e	deal	Can't afford 2m, would 1.8 work if I paid up front?	200万は出せません。先払いなら180万でどうですか？
+e	deal	If you're still selling, can you hold it for me until tomorrow morning? I'll pay 646k for both.	まだ売っているなら、明日の朝まで取り置きしてもらえますか？両方合わせて646,000ゴールド払います。
+e	party	Even if we're short on time, don't open the door until the tank is back and everyone has the quest.	時間が足りなくても、タンクが戻って全員がクエストを受けるまで扉を開けないでください。
+e	party	We can try vet only if the tank is here and the healer is ready. Otherwise let's switch to normal.	タンクがいてヒーラーの準備ができている場合に限り、ベテランに挑戦できます。そうでなければノーマルに切り替えましょう。
+e	party	If the healer doesn't return in ten minutes I'll switch, just don't kick her yet.	10分以内にヒーラーが戻らなければ私が代わります。まだ彼女をキックしないでください。
+e	party	If we're still short a tank after 15 mins, I can tank. Otherwise I'll stay on DPS.	15分たってもタンクが足りなければ、タンクを出せます。そうでなければDPSのままでいきます。
+e	party	Please don't leave until we've tried it three times, even if we wipe again.	また全滅しても、3回試すまでは抜けないでください。
+e	party	If we can't find a replacement before reset, we'll have to call it.	リセットまでに代わりの人が見つからなければ、今回はここまでにしましょう。
+e	party	If no one else needs the shield, can you trade it to me instead of breaking it down?	ほかにその盾が必要な人がいなければ、分解せずに私に譲ってもらえますか？
+e	guild	Any spots in a beginner-friendly PvE guild? I don't mind paying dues as long as they're optional.	初心者に優しいPvEギルドに空きはありますか？任意なら会費を払っても大丈夫です。
+e	social	Thanks for sticking around even though you were busy, I really appreciate it!	忙しかったのに最後まで付き合ってくれてありがとう。本当に感謝しています！
+e	social	If I'd known there was room, I would've joined. I might be late, but I'll let you know after work.	空きがあると知っていたら参加したのに。遅れるかもしれませんが、仕事が終わったら連絡します。
+e	social	We can reschedule if you're short on time. No pressure if you can't make it.	時間がなければ日程は変更できます。来られなければ無理しなくて大丈夫です。
+e	social	Would've loved to join, but by the time I got home you guys were already done.	ぜひ参加したかったけど、帰宅したときにはみんなもう終わっていました。
+# Final independent examples after cycle e. No adjustments to the translator from this block.
+audit	deal	If I buy all 7, would you accept 33.25k ea instead of 35k?	7個とも買うなら、1個35,000ゴールドのところを33,250ゴールドで譲ってもらえますか？
+audit	deal	I can knock another 12k off provided that you pick it up now.	今すぐ取りに来るなら、あと12,000ゴールド値引きできます。
+audit	deal	Any chance you'd take 1.625m for both if I cover COD?	代金引換の手数料をこちらが負担するなら、両方合わせて1,625,000ゴールドで譲ってもらえませんか？
+audit	deal	If you can't go below 89k, I'll pass. Thanks for the offer, but that's too much for me.	89,000ゴールドより値下げできないなら、今回は見送ります。提案ありがとう。でも、私には高すぎます。
+audit	deal	Can you give me a 6.25% discount if I buy 9 stacks of dreugh wax?	ドレウグのワックスを9スタック買うなら、6.25%値引きしてもらえますか？
+audit	deal	I could stretch to 850k, but only if you throw in the other one.	もう1個おまけしてくれるなら、頑張って850,000ゴールドまで出せます。
+audit	deal	Can u take another 3.5% off if I pay upfront? I can pick them up tonight.	先払いなら、あと3.5%値引きしてもらえますか？今夜取りに行けます。
+audit	deal	I won't go over 640k. Can we split the difference and do 620k?	640,000ゴールドより多くは出しません。間を取って620,000ゴールドでどうですか？
+audit	deal	I'll buy them all if you can do 82k per stack and cover the COD fee.	1スタック82,000ゴールドにしてもらえて代金引換の手数料をそちらが負担するなら、全部買います。
+audit	deal	Could you sell |H1:item:422|h[首飾り]|h for 129.5k instead?	代わりに|H1:item:422|h[首飾り]|hを129,500ゴールドで譲ってもらえますか？
+audit	deal	If you're willing to wait, I can hold it until tomorrow. Otherwise it's 37k per item.	待ってもらえるなら、明日まで取り置きできます。そうでなければ1個37,000ゴールドです。
+audit	deal	Can you do 3 for 70k or is it strictly 25k a piece?	3個で70,000ゴールドにしてもらえますか？それとも1個25,000ゴールドで値下げ不可ですか？
+audit	party	Unless someone objects, let's switch to normal. If we wipe again, let's call it a night.	反対する人がいない限り、ノーマルに切り替えましょう。また全滅したら、今夜はここまでにしましょう。
+audit	party	If we can't find a sub before midnight, let's take a break. Otherwise let's keep going.	深夜0時までに代役が見つからなければ、休憩しましょう。そうでなければ続けましょう。
+audit	party	Don't go in until everyone has the quest and the healer is ready, even if we're running late.	予定より遅れていても、全員がクエストを受けてヒーラーの準備ができるまで中に入らないでください。
+audit	party	If we're still missing a tank after 8 minutes, I'll swap. Don't kick the tank unless they ask to leave.	8分たってもタンクが足りなければ、私が代わります。タンク本人が抜けたいと言わない限り、キックしないでください。
+audit	party	Even if we don't clear, I'll stay for one more run as long as we wait for everyone.	クリアできなくても、全員を待つなら、あと1周残ります。
+audit	party	Unless we get another healer in the next couple of minutes, can one of the DPS switch?	あと数分でもう1人ヒーラーが来なければ、DPSの誰かが代わってくれますか？
+audit	guild	Is there room in a chill trading guild? I don't mind paying weekly dues as long as they're reasonable.	気軽に遊べる交易ギルドに空きはありますか？無理のない金額なら毎週会費を払っても大丈夫です。
+audit	guild	Any room in an active trials guild? I can tank as long as someone else can heal.	活動が盛んな試練ギルドに空きはありますか？ほかの人がヒーラーを出せるなら、タンクを出せます。
+audit	social	I wanted to help, but by the time I finished loading you guys were already gone.	手伝いたかったけど、ロードを終えたときにはみんなもういなくなっていました。
+audit	social	No pressure if you're short on time. I can always ask someone else if you can't make it tonight.	時間がなければ無理しなくて大丈夫です。今夜来られなければほかの人にも頼めます。
+audit	social	I would've waited if I'd known you were coming. Thanks for helping even though it took so long!	来ると知っていたら待っていたのに。とても時間がかかったのに手伝ってくれてありがとう！
+audit	social	I'm fine with waiting a bit longer if you're almost done, just let me know.	もうすぐ終わるならもう少し待てるので、ひと声かけてください。

@@ -1,0 +1,225 @@
+# set	category	direction	input	reference
+dev	party	ja	一緒にダンジョンに行ってくれる人募集	Anyone want to run a dungeon with me?
+dev	party	ja	誰か一緒にランダムダンジョン行きませんか？	Anyone want to run a random dungeon with me?
+dev	party	ja	今夜ベテランダンジョンに行ける人いますか？	Anyone up for a veteran dungeon tonight?
+dev	party	ja	試練に行きたい人いますか	Anyone up for a trial?
+dev	party	ja	ノーマルダンジョンのタンク募集	Looking for a tank for a normal dungeon.
+dev	party	ja	あとヒーラー1人とDPS2人募集	Looking for 1 more healer and 2 more DPS.
+dev	party	ja	一緒にクエストを手伝ってくれる人いませんか？	Can anyone help me with a quest?
+dev	party	ja	ワールドボスを倒すのを手伝ってくれる人募集	Can anyone help me kill a world boss?
+dev	party	ja	まだ空きありますか？	Any spots left?
+dev	party	ja	ヒーラーで参加してもいいですか？	Can I join as a healer?
+dev	party	ja	タンクかヒーラー出せます	I can tank or heal.
+dev	party	ja	誰かグループに招待してくれませんか？	Can someone invite me to the group?
+dev	party	ja	一緒にデイリーをやる人募集	Anyone want to do dailies with me?
+dev	party	ja	初心者でも大丈夫ですか？	Is it OK if I'm new?
+dev	party	en	any1 wanna run a dungeon w/ me?	誰か一緒にダンジョンに行きませんか？
+dev	party	en	anyone down for a random vet?	誰かランダムベテランダンジョンに行きませんか？
+dev	party	en	lf1m dd for rnd pst	ランダムノーマルダンジョンのDPSをあと1人募集、ささやいてください
+dev	party	en	lf2m 1t 1h vcr+3 kwtd	ベテランのクラウドレスト+3であと2人募集、タンク1人とヒーラー1人、ギミック理解者限定
+dev	party	en	lfm vSS need 2dd last boss only	ベテランのサンスパイアでDPS2人募集、ラスボスのみ
+dev	party	en	lf 1 tank 2 dps for pledges	アンドーンテッドの誓いにタンク1人とDPS2人募集
+dev	party	en	heals lfg rnd	ヒーラーでランダムノーマルダンジョンのグループを探しています
+dev	party	en	dd lf grp for vet pledges	ベテランの誓いにDPSで参加希望
+dev	party	en	got room for a healer?	ヒーラーの空きはありますか？
+dev	party	en	can tank or heal if needed	必要ならタンクかヒーラーを出せます
+dev	party	en	need 1 more dps then we're good	あとDPSが1人いれば揃います
+dev	party	en	anyone still need the quest?	まだクエストが必要な人はいますか？
+dev	short	en	sry dc inv pls	ごめん、回線が落ちました、再招待お願いします
+dev	short	en	brb 2m bio	トイレ休憩、2分で戻ります
+dev	short	en	afk 5 min food	食事で5分離席します
+dev	short	en	mb didn't see the aoe	ごめん、範囲攻撃が見えていませんでした
+dev	short	en	rdy when u r	そっちがよければいつでも行けます
+dev	short	en	sec swapping to heals	ちょっと待って、ヒーラーに切り替えます
+dev	short	en	omw dont pull yet	今向かっています、まだ戦闘を始めないでください
+dev	short	en	first time here idk mechs	ここは初めてで、ギミックが分かりません
+dev	short	en	no rush take ur time	急がなくていいよ、ゆっくりで大丈夫
+dev	short	en	gg ty4g glhf	お疲れさま、グループありがとう、楽しんでね
+dev	short	en	lf port to vvardenfell pls	ヴァーデンフェルへの移動を手伝ってください
+dev	short	en	any1 got a spare soul gem?	誰か余っている魂石を持っていませんか？
+dev	short	en	WTB 25 dreugh wax 12k ea pst	ドレウグのワックスを25個、1個12kで買います、ささやいてください
+dev	short	en	PC on |H1:item:123|h[Tempering Alloy]|h pls	|H1:item:123|h[Tempering Alloy]|hの相場を教えてください
+dev	short	pvp	ep inc chal fd 20+	チャルマン砦の正門にパクトが20人以上接近中
+dev	short	pvp	10 ad at ales farm	アレスウェル砦の農場にドミニオンが10人
+dev	short	pvp	dc inc from roe	ローベック砦からカバナントが接近中
+dev	short	pvp	inc farm need help asap	農場に敵が接近中、至急応援お願いします
+dev	short	pvp	@Mira rez me pls	@Mira、蘇生お願いします
+dev	short	ja	ごめん落ちた、再招待お願いします	Sorry, I disconnected. Please reinvite me.
+dev	short	ja	トイレ行ってきます、2分で戻ります	Bio break, be back in 2 minutes.
+dev	short	ja	初見です、ギミックわかりません	First time here, I don't know the mechanics.
+dev	short	ja	あと5分待ってください	Please wait 5 more minutes.
+dev	short	ja	今向かってるのでまだ始めないで	I'm on my way, please don't start yet.
+dev	short	ja	まだボスを攻撃しないでください	Please don't attack the boss yet.
+dev	short	ja	蘇生お願いします	Please rez me.
+dev	short	ja	タンクに着替えてきます	I'll switch to my tank.
+dev	short	ja	クエスト共有お願いします	Please share the quest.
+dev	short	ja	招待ありがとう、よろしくお願いします	Thanks for the invite, looking forward to playing with you!
+dev	long	en	sry guys first time here so idk the mechs can someone explain before we pull?	みんなごめん、ここは初めてでギミックが分からないので、戦闘前に誰か説明してもらえますか？
+dev	long	en	If you still need a healer, I can switch after this dungeon.	まだヒーラーが必要なら、このダンジョンが終わったら代われます。
+dev	long	en	I can tank if you need one but I'll have to switch characters first.	必要ならタンクを出せますが、先にキャラを切り替えないといけません。
+dev	long	en	Please don't pull the boss until everyone is ready, the healer is still loading.	全員の準備ができるまでボス戦を始めないでください、ヒーラーはまだロード中です。
+dev	long	en	Wait for the tank to get back before you start the next fight.	タンクが戻ってから次の戦闘を始めてください。
+dev	long	en	If we wipe again let's take a break and try again in 10 minutes.	また全滅したら休憩して、10分後にもう一度挑戦しましょう。
+dev	long	en	I got kicked out of the game and now I'm stuck on the loading screen.	ゲームから落とされて、今ロード画面で止まっています。
+dev	long	en	I'm doing the quest so please wait for me before you go through the door.	クエスト中なので、扉を通る前に待ってください。
+dev	long	en	Let me know when you're ready and I'll send you an invite.	準備ができたら教えてください、招待を送ります。
+dev	long	en	I already have the helm, so if anyone needs it just whisper me.	兜はもう持っているので、必要な人はささやいてください。
+dev	long	en	Does anyone know where I can pick up the daily quest for this event?	このイベントのデイリークエストをどこで受けられるか誰か知っていますか？
+dev	long	en	We only need one more healer for vSS, then we can start as soon as everyone is ready.	ベテランのサンスパイアにヒーラーがあと1人必要です。全員の準備ができ次第始められます。
+dev	long	en	I'm happy to help with the world boss but I only have about 15 minutes before I have to log off.	ワールドボスは喜んで手伝いますが、ログアウトまであと15分くらいしかありません。
+dev	long	en	Don't worry if you haven't done this before, we'll explain the mechanics as we go.	初めてでも心配しないでください。進みながらギミックを説明します。
+dev	long	pvp	we need to defend chal until reinforcements arrive then we can push roe	援軍が来るまでチャルマン砦を防衛して、それからローベック砦を攻めましょう
+dev	long	ja	初見なのでギミックがわかりません。誰か説明してくれませんか？	It's my first time here, so I don't know the mechanics. Can someone explain?
+dev	long	ja	みんなの準備ができるまでボスを攻撃しないでください。	Please don't attack the boss until everyone is ready.
+dev	long	ja	ヒーラーがまだロード中なので、少し待ってください。	The healer is still loading, so please wait a moment.
+dev	long	ja	もしまだタンクが必要なら、キャラを変えてきます。	If you still need a tank, I'll switch characters.
+dev	long	ja	今のダンジョンが終わったら手伝いに行きます。	I'll come help when I'm done with this dungeon.
+dev	long	ja	今日の夜、一緒にベテランダンジョンに行ってくれる人募集。初心者でも大丈夫です！	Anyone want to run a veteran dungeon with me tonight? Beginners are welcome!
+dev	long	ja	あと10分で落ちないといけないので、これが最後です。	I have to log off in 10 minutes, so this is my last run.
+dev	long	ja	回線が落ちたので、もう一度招待してもらえますか？	I disconnected, could you invite me again?
+dev	long	ja	クエストを読んでいるので先に行かないでください。	I'm reading the quest, so please don't go ahead without me.
+dev	long	ja	もしよかったら、明日一緒に試練に行きませんか？	Would you like to run a trial with me tomorrow?
+dev	long	ja	まだクエストが終わっていないので、少し待ってもらえますか？	I haven't finished the quest yet, could you wait a moment?
+dev	long	ja	準備ができたら教えてください。すぐに招待します。	Let me know when you're ready. I'll invite you right away.
+dev	long	ja	せっかく誘ってくれたのにごめん、今日はもう寝ます。	Sorry I can't make it, thanks for inviting me. I'm going to bed now.
+dev	social	en	how's everyone doing tonight?	今夜はみんな調子どう？
+dev	social	en	mind if I tag along?	一緒に行ってもいいですか？
+dev	social	en	thanks for waiting for me	待ってくれてありがとう
+dev	social	en	sorry to keep you waiting	お待たせしてごめんなさい
+dev	social	en	no worries, happens to the best of us	気にしないで、誰にでもあることだよ
+dev	social	en	gotta go, thanks for the runs!	もう行かないと、周回ありがとう！
+dev	social	en	I wish I could join you but I have to work tomorrow.	一緒に行きたいけど、明日は仕事です。
+dev	social	en	I'll be right back, someone's at the door.	すぐ戻ります、誰か来たようです。
+dev	social	ja	せっかくだからもう一周しませんか？	Since we're here, want to do one more run?
+dev	social	ja	気にしないで、よくあることだよ	No worries, it happens.
+dev	social	ja	待ってくれてありがとう！	Thanks for waiting for me!
+dev	social	ja	また一緒に遊びましょう！	Let's play together again!
+dev	social	ja	英語が苦手なので翻訳を使っています。	My English isn't very good, so I'm using a translator.
+dev	social	ja	ごめん、明日は仕事なので今日はもう落ちます。	Sorry, I have work tomorrow, so I'm logging off now.
+dev	social	ja	久しぶり！元気にしてた？	Long time no see! How have you been?
+audit	party	ja	明日一緒にノーマルダンジョン行ってくれる人いますか？	Anyone want to run a normal dungeon with me tomorrow?
+audit	party	ja	ベテラン試練のヒーラー募集	Looking for a healer for a veteran trial.
+audit	party	ja	今から一緒にワールドボス倒しませんか？	Anyone want to kill a world boss with me now?
+audit	party	en	lf3m 1h 2dd vKA pst	カイネズ・アイギスのベテランにあと3人、ヒーラー1人とDPS2人を募集。ささやいてください
+audit	party	en	room for a tank?	タンク枠は空いてますか？
+audit	party	en	anybody wanna run pledges with me tonight?	今夜誰か一緒に誓いをやりませんか？
+audit	party	en	tank lfg vCR+2	タンクでvCR+2のグループを探しています
+audit	party	ja	あとDPSが2人必要です	We still need two DPS.
+audit	short	en	brb 3 mins bio	トイレ休憩、3分で戻ります
+audit	short	en	sry dced can u reinv?	ごめん、切断されたので再招待してもらえますか？
+audit	short	en	omw 1 min dont start yet	あと1分で着くので、まだ始めないで
+audit	short	en	can heal if u still need	まだ必要ならヒーラーを出せます
+audit	short	en	WTS 30 kuta 5k ea cod	クタを30個、1個5kで代金引換で売ります
+audit	short	pvp	15 ep at chal mine	チャルマン砦の鉱山にパクトが15人
+audit	short	pvp	ad inc from ales	アレスウェル砦からドミニオンが接近中
+audit	short	ja	すみません、あと3分待ってください	Sorry, please wait 3 more minutes.
+audit	short	ja	DPSで参加してもいいですか？	Can I join as DPS?
+audit	short	ja	回線落ちた、再招待してくれる？	I disconnected, can you reinvite me?
+audit	short	en	lf port to summerset pls	サマーセットへの移動を手伝ってください
+audit	long	ja	初めてなので、ギミックを説明してもらえますか？	It's my first time, could you explain the mechanics?
+audit	long	ja	全員の準備ができるまで始めないでください。	Please don't start until everyone's ready.
+audit	long	ja	まだヒーラーが必要なら、ダンジョンが終わったら参加します。	If you still need a healer, I'll join after the dungeon.
+audit	long	ja	あと20分で落ちないといけないので、もう一周だけ行けます。	I have to log off in 20 minutes, so I can only do one more run.
+audit	long	ja	ちょっと待って。今キャラを変えてるので、先に行かないで。	Wait a second. I'm switching characters, please don't go ahead.
+audit	long	ja	今夜一緒に試練に行ってくれる人募集。初見の方も歓迎です！	Anyone want to run a trial with me tonight? First-timers are welcome!
+audit	long	ja	ボスを倒したら街に戻って装備を修理してきます。	Once we kill the boss I'll go back to town to repair my gear.
+audit	long	en	if u still need a tank i can switch after this trial	まだタンクが必要ならこの試練の後に代われます
+audit	long	en	pls dont start until the tank is back, I'm still loading	タンクが戻るまで始めないでください、私はまだロード中です
+audit	long	en	I'm new here and don't know the mechanics, can somebody explain them before we start?	ここは初めてでギミックが分からないので、始める前に誰か説明してくれませんか？
+audit	long	en	Let me know when you're back and I'll invite you again.	戻ってきたら教えてください、もう一度招待します。
+audit	long	en	We can try again in 5 minutes if everyone is still around.	みんながまだいれば5分後にもう一度挑戦できます。
+audit	long	en	If we wipe again, let's take a break and try again in 15 minutes.	また全滅したら休憩して15分後に再挑戦しましょう。
+audit	long	en	I can help with the quest but I have to log off in 30 minutes.	クエストを手伝えますが30分後にログアウトしないといけません。
+audit	long	en	I haven't done this dungeon before so let me know if I'm doing something wrong.	このダンジョンは初めてなので、間違っていたら教えてください。
+audit	long	pvp	hold roe until help arrives then push chal	援軍が到着するまでローベック砦を守ってからチャルマン砦を攻めてください
+audit	social	ja	今日はありがとう！また明日一緒に遊ぼう！	Thanks for today! Let's play together again tomorrow!
+audit	social	ja	ごめん、子供が起きたから少し離席します。	Sorry, my kid woke up, I need to go AFK for a bit.
+audit	social	en	sorry for the wait, my game crashed	待たせてごめん、ゲームが落ちました
+audit	social	en	ty for waiting, really appreciate it!	待ってくれてありがとう、本当に助かります！
+audit	social	en	I'd love to come but I have to get up early tomorrow.	行きたいけど、明日は早起きしないといけません。
+field	long	en	I can join after work. If you're new here, let me know. We can start once everyone is here.	仕事が終わったら参加できます。ここが初めてなら教えてください。全員が揃い次第始められます。
+field	long	en	Don't open the door until the tank is back. If you need the quest, stay with the group.	タンクが戻るまで扉を開けないでください。クエストが必要ならグループから離れないでください。
+field	long	en	If you get the marker, move away from the group and avoid the red circles.	マーカーが付いたらグループから離れ、赤い円を避けてください。
+field	long	en	I'm waiting for a friend who just logged in, so please don't queue yet.	今ログインしたフレンドを待っているので、まだ順番待ちに入らないでください。
+field	long	en	I've been running this dungeon for 45 minutes and still no luck. Anyone need the staff before I decon it?	このダンジョンを45分も周回していますがまだ出ません。分解する前に、杖が必要な人はいますか？
+field	long	en	I only have 12 minutes left before maintenance. Can someone invite me again before we start?	メンテナンスまであと12分しかありません。始める前に誰かもう一度招待してもらえますか？
+field	long	en	When the adds spawn, focus the boss. Don't use your ult until I say go.	雑魚が湧いたらボスに攻撃を集中してください。私が合図するまでアルティメットを使わないでください。
+field	long	en	If we can't find another healer in the next few minutes, I'll switch and you can go back to DPS.	あと数分で別のヒーラーが見つからなければ私が代わるので、あなたはDPSに戻ってください。
+field	long	en	Can someone port me to Summerset so I can join my friend? I'll let you know as soon as I log in.	フレンドと合流したいので誰かサマーセットへの移動を手伝ってもらえますか？ログインし次第お知らせします。
+field	long	en	I'm not in a hurry, but I do need to log off before the daily reset.	急いでいませんが、デイリーのリセット前にログアウトする必要があります。
+field	long	en	If you need help, speak up. Don't attack the boss until everyone is here. We can try again once everyone is ready.	手伝いが必要なら声をかけてください。全員が揃うまでボスを攻撃しないでください。全員の準備ができ次第再挑戦できます。
+field	long	en	I didn't realize you were doing the quest, sorry for running ahead.	クエスト中だと気付かずに先に行ってごめんなさい。
+field	long	en	I'm happy to help with the quest but I only have about 25 minutes before I have to log off.	クエストは喜んで手伝いますが、ログアウトまであと25分くらいしかありません。
+field	long	en	If you have a mic, join voice chat and wait for the tank. Don't go in until it's safe.	マイクがあるならボイスチャットに入ってタンクを待ってください。安全になるまで中に入らないでください。
+field	long	en	We cleared it last week with two new players, so don't worry about your DPS.	先週は初心者2人を連れてクリアできたので自分のDPSは心配しないでください。
+field	long	pvp	AD just took the farm. If we lose the mine too, we won't be able to port back.	ドミニオンが今農場を取りました。鉱山まで取られるとテレポートで戻れません。
+field	short	en	lf2m vDSR 1h1dd kwtd pst	vDSRでヒーラー1人とDPS1人募集。ギミック理解者限定、ささやいてください
+field	short	en	lf1m tank 4 vet pledges no mic	ベテランの誓いでタンクをあと1人募集、マイクなし
+field	short	en	lf1t2h5dd vka link clear	vKAにタンク1人、ヒーラー2人、DPS5人募集。クリア実績をリンクしてください
+field	short	en	heals lfg rnd inv pls	ヒーラーでランダムノーマルダンジョンに参加希望、招待お願いします
+field	short	en	sry stuck in combat wait for me	ごめん、戦闘状態が解除されません。待ってください
+field	short	en	oom need synergies	マジカ切れです、シナジーお願いします
+field	short	en	brb bio 4m	トイレ休憩、4分で戻ります
+field	short	en	lf port to deshaan pls	デシャーンへの移動を手伝ってください
+field	short	en	WTB 37 tempering alloy 4.5k ea pst	鍛造用合金を37個、1個4.5kで買います。ささやいてください
+field	short	en	@River-8 can u port to me?	@River-8、私のところにテレポートしてもらえますか？
+field	short	en	lfm nss speedrun 8/12 need off tank	ノーマルのサンスパイアを高速周回、12人中8人、サブタンク募集
+field	short	en	vRG hm prog lf OT and 2 parse dds	vRGハードモード練習でサブタンクと単体火力DPS2人募集
+field	short	pvp	ep inc from ash	アッシュ砦からパクトが接近中
+field	short	pvp	25 dc at roe lm	ローベック砦の製材所にカバナントが25人
+field	short	pvp	chal fd 30% need reps now	チャルマン砦の正門が30%、今すぐ修理が必要
+field	short	en	boss at 5% just burn no rez	ボス残り5%、蘇生せずに一気に削って
+field	social	en	Sorry I missed your whisper, my controller died.	コントローラーの電池が切れて、ささやきを見逃しました。ごめんなさい。
+field	social	en	I'd love to help but it's getting late here. Thanks for the invite, I owe you one.	ぜひ手伝いたいのですがこちらはもう夜遅いです。招待ありがとう、この借りは今度返します。
+field	social	en	Thanks for sticking around while I was doing the quest!	クエストを進めている間残ってくれてありがとう！
+field	social	en	No worries, just do your best. I really appreciate you helping out.	気にしないで、できる範囲で頑張ってね。手伝ってくれて本当にありがとう。
+field	social	en	I can't play tonight because I have to get up early tomorrow.	明日は早起きしないといけないので今夜は遊べません。
+field	social	en	Can we take a rain check? My kid just woke up.	また今度でもいいですか？子供が今起きました。
+field	social	en	Haven't seen you in ages, how's the new job going?	久しぶり、新しい仕事はどう？
+field	social	en	gg all ty for the help cya later	みんなお疲れさま、手伝ってくれてありがとう。また後で
+# Second comparison, run before the third expansion of the teacher corpus.
+review	long	en	After this dungeon, I can help if you still need a hand. Please don't start until the tank gets here.	このダンジョンが終わってまだ人手が必要なら手伝えます。タンクが着くまで始めないでください。
+review	long	en	If you get the marker, run to the edge and avoid the red circles. Don't go in until it's safe.	マーカーが付いたら端まで走り、赤い円を避けてください。安全になるまで中に入らないでください。
+review	long	en	We can skip the first boss if everyone agrees, but I'd rather not leave anyone behind.	全員が賛成なら最初のボスは飛ばせますが、誰も置いていきたくありません。
+review	long	en	Before we start, join voice chat. If you need help, stay with the group and wait for the tank.	始める前にボイスチャットに入ってください。手伝いが必要ならグループから離れずにタンクを待ってください。
+review	long	en	I was going to log off, but I can stay for one more run if you're still short a healer.	ログアウトするつもりでしたが、まだヒーラーが足りないならもう1周だけ残れます。
+review	long	en	Until everyone is here, pls dont pull the boss. I'm still loading. I'll invite you again.	全員が揃うまでボス戦を始めないでください。私はまだロード中です。再招待します。
+review	long	en	If the shield is still up when the adds spawn, ignore the boss and kill them first.	雑魚が湧いたときにまだシールドが残っていたら、ボスは無視して先に雑魚を倒してください。
+review	long	en	My game crashed and now I'm stuck on the loading screen. If you still need me, I can join after this run.	ゲームが落ちて今はロード画面で止まっています。まだ私が必要ならこの周回の後で参加できます。
+review	long	en	If you die, don't release. If we wipe, don't leave. We can try again in 8 minutes if everyone is still here.	戦闘不能になったらその場で蘇生を待ってください。全滅しても抜けないでください。まだ全員いれば8分後に再挑戦できます。
+review	long	en	Has anyone seen a chest near the bridge? I need one more lead before I can finish the collection.	橋の近くで宝箱を見た人はいませんか？コレクション完成まであと一つ手がかりが必要です。
+review	short	en	lf3m nSS 1t2dd no mic pst	ノーマルのサンスパイアであと3人募集、タンク1人とDPS2人。マイクなし、ささやいてください。
+review	short	en	lf1t1h3dd vcr+3 hm kwtd	ハードモードのvCR+3でタンク1人、ヒーラー1人、DPS3人募集。ギミック理解者限定。
+review	short	pvp	17 ep at chal farm	チャルマン砦の農場にパクトが17人。
+review	short	en	@Ash.R can u rez the healer?	@Ash.R、ヒーラーを蘇生してもらえますか？
+review	short	en	lf 1 more for daily rnd got tank	デイリーのランダムノーマルダンジョンであと1人募集。タンクはいます。
+review	short	en	WTS 43 kuta 3.2k ea cod	クタを43個、1個3.2kで代金引換で売ります。
+review	short	en	omw 90s dont pull yet	あと90秒で着くので、まだ戦闘を始めないでください。
+review	short	en	tank dc mid pull need rez asap	戦闘中にタンクが回線落ち。至急蘇生お願いします。
+review	social	en	Can I take a rain check? I have to work tomorrow.	また今度でもいいですか？明日は仕事なんです。
+review	social	en	I wish I could stay but it's getting late here.	残りたいのですが、こちらはもう夜遅いです。
+review	social	en	I'll catch you guys after dinner if you're still on.	夕食後にまだログインしてたらまた合流するね。
+review	social	en	Thanks for waiting for me! I really appreciate you sticking around.	待ってくれてありがとう！残ってくれて本当に助かりました。
+review	social	en	I'm just here to grab my tickets before reset.	リセット前にチケットを取りに来ただけです。
+review	social	en	No rush, take your time. I'll be right back.	急がなくていいよ、ゆっくりで大丈夫。すぐ戻ります。
+# Final comparison after fixing runtime and teacher data. English only.
+final	long	en	Before we pull, save your ults. If the tank is down when the boss jumps, rez the tank first.	戦闘を始める前にアルティメットを温存してください。ボスがジャンプしたときにタンクが倒れていたら、先にタンクを蘇生してください。
+final	long	en	I was going to switch characters, but I can stay a bit longer if you're still short a healer.	キャラを切り替えるつもりでしたが、まだヒーラーが足りないならもう少し残れます。
+final	long	en	Don't use your ult until everyone is here. When the adds spawn, stack on me and avoid the red circles.	全員が揃うまでアルティメットを使わないでください。雑魚が湧いたら私のところに集まって赤い円を避けてください。
+final	long	en	By the time we found a tank, two people had already left and we had to queue again.	タンクが見つかった頃にはすでに2人抜けていて、もう一度順番待ちに入る必要がありました。
+final	long	en	Has anyone seen a heavy sack near the wayshrine? I'm just here to do my writs before maintenance.	旅の祠の近くで重い袋を見た人いませんか？メンテナンス前にクラフトデイリーをしに来ただけです。
+final	long	en	We can try hard mode if everyone agrees, but I'd rather not rush. If we wipe again, let's take a break.	全員が賛成ならハードモードに挑戦できますが、急ぎたくありません。また全滅したら休憩しましょう。
+final	long	en	Could you hold onto that ring for me until I switch to the character that needs it?	その指輪が必要なキャラに切り替えるまで取っておいてもらえますか？
+final	long	en	If you still need a healer, I can help after work. Let me know if you change your mind.	まだヒーラーが必要なら仕事が終わったら手伝えます。気が変わったら教えてください。
+final	short	en	lf4m 1t1h2dd nRG kwtd pst	ノーマルのロックグローブであと4人募集。タンク1人、ヒーラー1人、DPS2人。ギミック理解者限定、ささやいてください。
+final	short	en	lf2m vet pledges got healer	ベテランの誓いであと2人募集。ヒーラーはいます。
+final	short	en	lfm vKA 9/12 need off tank	vKAで12人中9人。サブタンク募集。
+final	short	en	sry lagging hard gimme a sec	ごめん、ラグがひどいので少し待ってください。
+final	short	pvp	roe fd 18% need reps asap	ローベック砦の正門が残り18%、今すぐ修理が必要です。
+final	short	en	wtb 62 dreugh wax 8.7k ea pst	ドレウグのワックスを62個、1個8.7kで買います。ささやいてください。
+final	short	en	need 1 dd last boss only no rush	ラスボスだけDPS1人募集。急ぎません。
+final	short	en	dc brb 45s	回線が落ちました。45秒で戻ります。
+final	social	en	I'll message you after lunch if you're still on.	昼食後にまだログインしていたら連絡するね。
+final	social	en	You made my day. I didn't think anyone would stop to help.	本当にうれしいです。誰かが足を止めて手伝ってくれるとは思いませんでした。
+final	social	en	Sorry I missed your whisper, I was in a trial. Thanks for waiting for me.	試練中でささやきを見逃してごめんなさい。待ってくれてありがとう。
+final	social	en	Gotta head out, catch you all tomorrow if I get home in time.	もう出かけないと。間に合うように帰れたら、また明日ね。

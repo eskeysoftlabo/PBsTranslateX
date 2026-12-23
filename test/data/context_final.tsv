@@ -1,0 +1,31 @@
+# Final transfer check written after the last runtime change.
+lore	A wooden figurine of a dancing bear.	踊る熊の木製の置物。
+lore	A weathered map with a name written on the back.	裏側に名前が記された古びた地図。
+lore	This ring bears the crest of a forgotten kingdom.	この指輪には忘れ去られた王国の紋章が描かれている。
+lore	A small silver cup with a portrait of a knight on its side.	側面に騎士の肖像が描かれた小さな銀の杯。
+lore	The blade is cold to the touch, even in summer.	夏でも刃に触れると冷たい。
+lore	This old book was written by a sailor who lived in a small village.	この古い本は小さな村に住んでいた船乗りが書いたものだ。
+lore	This crystal glows even when submerged in oil.	この水晶は油に沈めても輝き続ける。
+lore	The words on this page are too faded to decipher.	このページの言葉は色あせていて解読できない。
+lore	This amulet belonged to a merchant long before the war.	このアミュレットは戦争が始まるずっと前にある商人が持っていた。
+lore	A carved wooden box with a sealed note inside.	中に封をされた書き置きが入った彫りの入った木製の箱。
+lore	A silver pendant in the shape of a crescent moon.	三日月の形をした銀のペンダント。
+lore	This shield was once part of a much larger collection.	この盾はかつてはるかに大きなコレクションの一部だった。
+lore	An iron key found under an old bridge.	古い橋の下で見つかった鉄の鍵。
+lore	A statue of a priest wearing a golden mask.	金色の仮面を身に着けた司祭の像。
+lore	A portrait of a young woman with a raven on her shoulder.	肩にワタリガラスを乗せた若い女性の肖像。
+lore	This scroll is said to contain a powerful spell.	この巻物には強力な呪文が記されていると言われている。
+lore	The marks can only be seen in sunlight.	印は日光の下でしか見えない。
+lore	A drinking horn carved from the bone of a dragon.	ドラゴンの骨から彫り出された角杯。
+lore	The initials on the cover are too small to read.	表紙の頭文字は小さすぎて読めない。
+lore	The last page is missing, but the ink is still fresh.	最後のページがなくなっているが、インクはまだ新しい。
+effect	When you cast a healing ability, gain 3 stacks for each group member healed.	回復アビリティを使うと、回復したグループメンバー1人につき3スタックを得る。
+effect	When all stacks expire, restore 300 Stamina.	すべてのスタックが切れると、スタミナを300回復する。
+effect	Instantly restores 1,250 Health and grants immunity to silence for 2 seconds.	即座に体力を1,250回復し、2秒間沈黙を無効化する。
+effect	Each stack increases your Armor by 100 for 5 seconds.	1スタックにつき5秒間、防御力が100増加する。
+chat	anybody need a tank	タンクが必要な人いる？
+chat	If I had 52 k hp, could I grab the relic with heals?	体力が5万2000あれば、回復を受けながら遺物を拾えるかな？
+chat	what if the healer grabbed the scroll then the tank went goliath?	ヒーラーが星霜の書を拾って、タンクが骨の巨人に変身したらどうかな？
+chat	Just an idea... if someone had 75k health and used a warden portal would it work?	ふと思ったんだけど、体力が7万5000ある人がウォーデンのポータルで転移したら、うまくいくかな？
+chat	If we grab the scroll before the guards show up can we get back in time?	衛兵が来る前に星霜の書を拾えば、時間内に戻れるかな？
+chat	We can't make it out of the tower.	塔から抜け出せません。

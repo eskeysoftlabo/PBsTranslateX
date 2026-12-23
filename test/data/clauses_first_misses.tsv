@@ -1,0 +1,40 @@
+# panel	category	row within category	input	first result	reference
+clauses_dev	lore	5	The book is intact, but nobody knows who wrote it.	本は無傷だ。しかし、誰もそれを誰を書いたか知りません。	本は無傷だが、誰が書いたのかは誰も知らない。
+clauses_dev	lore	9	The markings are too faint to decipher.	マーキングスはデシファーにかすかなすぎます。	印はかすれていて解読できない。
+clauses_dev	lore	10	No one knows why this bell still rings.	誰もなぜですかか知りません。	なぜこの鈴が今でも鳴っているのか、誰も知らない。
+clauses_dev	lore	12	A portrait of a woman whose name has been forgotten.	女性の肖像画誰の、名前、has been forgotten。	名前を忘れ去られた女性の肖像。
+clauses_dev	lore	13	Once bright red, the cloth is now almost black.	一度明るい赤、今布はほとんど黒いです。	かつては鮮やかな赤だった布も今ではほとんど黒い。
+clauses_dev	lore	14	A flute that makes no sound.	音を作らないフルート。	音がしない笛。
+clauses_dev	lore	15	Even in the rain, this torch burns.	さえ雨に、このたいまつは燃えます。	雨の中でも、この松明は燃えている。
+clauses_dev	lore	16	This blade has never tasted blood.	この刃は血を味わったことがありません。	この刃は一度も血を吸ったことがない。
+clauses_dev	lore	17	The last word is missing, but the rest of the letter is legible.	最後の単語がなくなっているが、残りの手紙は読める。	最後の言葉がなくなっているが、手紙の残りは読める。
+clauses_dev	lore	18	The stone is as cold as ice.	石は氷と同じくらい寒いです。	石は氷のように冷たい。
+clauses_dev	lore	19	The old man is gone, but his dog still sleeps by the fire.	古い男性は行かれています。しかし、犬は今でも炎のそばで眠っている。	年老いた男性はいなくなったが、飼い犬は今でも炎のそばで眠っている。
+clauses_dev	lore	20	The writing has faded beyond recognition.	文章は認識の向こうに消えていきました。	文字は判別できないほど色あせている。
+clauses_dev	lore	21	This ring was once a coin.	この指輪は一度コインでした。	この指輪はかつて硬貨だった。
+clauses_dev	lore	22	Though cracked, the mirror still shines.	割りましたが、鏡はまだ輝きます。	ひびが入っているが、鏡は今でも輝いている。
+clauses_dev	lore	23	This old box is empty except for a single feather.	この古い箱は一つの羽を除いて空です。	この古い箱には羽根が1枚入っているだけだ。
+clauses_dev	lore	24	What was once a shield is now a table.	一度今テーブル盾でしたか、is。	かつて盾だったものは今ではテーブルだ。
+clauses_transfer	lore	1	A portrait of an old man who is missing.	なくなっている年老いた男性の肖像。	行方不明の年老いた男性の肖像。
+clauses_transfer	lore	3	A portrait of a queen whose crown was stolen.	王冠が盗品だったとある女王の肖像。	王冠を盗まれたとある女王の肖像。
+clauses_transfer	lore	6	The bell is silent when struck.	鈴は叩いて音がしない。	鈴は叩いても音がしない。
+clauses_transfer	lore	7	The old bell still rings, though no one knows why.	古い鐘に指輪を、誰もなぜですかか知りませんが。	古い鈴は今でも鳴っているが、その理由は誰も知らない。
+clauses_transfer	lore	8	The letter is unreadable, but nobody knows why it was sent.	手紙は読めない。しかし、誰もそれがなぜ送られたか知りません。	手紙は読めないが、なぜ送られたのかは誰も知らない。
+clauses_transfer	lore	9	What seems to be a ruby is only red glass.	何がルビだけに赤いガラスを見えますか、be is。	ルビーに見えるものはただの赤いガラスだ。
+clauses_transfer	lore	11	The mirror is cracked, yet the frame is not.	鏡はひびが入っている。それでも、フレームはではありません。	鏡にはひびが入っているが、額縁にはひびが入っていない。
+clauses_transfer	lore	12	This axe was never used.	この斧は使われませんでした。	この斧は一度も使われなかった。
+clauses_transfer	lore	13	The first letter is sealed, but the second is not.	最初の手紙が封をされています、2番目のはではありません。	最初の手紙には封がされているが、2通目には封がされていない。
+clauses_transfer	lore	14	A silver cup, still warm to the touch.	銀カップ、触りにまだ暖かい。	まだ触れると温かい銀の杯。
+clauses_final	lore	18	The key fits no lock you have ever seen.	鍵はあなたが今まで見たことがある鍵に合いません。	これまでに見たどの錠にも合わない鍵だ。
+clauses_final	lore	19	A map of a city that no longer exists.	もはや存在する街のマップ。	今はもう存在しない都市の地図。
+clauses_final	lore	21	There is no ink on the page, yet the words are clear.	ページにインクはありません。それでも、言葉ははっきりしている。	ページにインクの跡はないのに、文字ははっきりと読める。
+clauses_final	lore	23	The scent of cinnamon is stronger than the scent of smoke.	シナモンの香りは煙の香りより強いです。	煙の香りよりシナモンの香りのほうが強い。
+clauses_final	lore	25	The blade is as cold as the winter sea.	刃は冬海と同じくらい寒いです。	刃は冬の海のように冷たい。
+clauses_final	lore	27	The cup is empty, though a drop of wine clings to the rim.	カップは空です、ワインのドロップがリムにしがみつきますが。	杯は空だが、縁にはワインが一滴だけ残っている。
+clauses_final	lore	28	The artist left the face unfinished.	芸術家は顔ウンフィニシェドを出ました。	画家は顔を描きかけのままにした。
+clauses_final	lore	29	Too heavy to wear, too beautiful to sell.	着るために重すぎる、売るために美しすぎる。	重すぎて身に着けられず、美しすぎて売る気にもなれない。
+clauses_final	lore	30	Someone has scratched out the name of the ship.	誰かが船の名前を外に引っかきました。	誰かが船の名前を削り取っている。
+clauses_final	lore	31	This ring has never been worn.	この指輪はウォーンに行ったことがありません。	この指輪は一度も身に着けられたことがない。
+clauses_final	lore	32	The ink is barely visible, yet the last line is still legible.	インクはかろうじて見えるが、最後の行はまだ読める。	インクはかろうじて見える程度だが、最後の行はまだ読める。
+clauses_final	effect	4	You may gain only one stack every 6 seconds.	あなたは1つの固まりすべての6秒だけを得るかもしれません。	スタックは6秒につき1つしか得られない。
+clauses_final	chat	4	Think we can sneak back before they spot us?	彼ら枠に私たちを前に、私たちが隠密して援護できると思ってください？	見つかる前にこっそり戻れると思う？

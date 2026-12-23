@@ -1,0 +1,23 @@
+# Development cycle 2. Contrast modifier attachment and unexpressed subjects.
+lore	A goblet bearing the crest of a royal family.	王家の紋章をあしらった杯。
+lore	The initials of an old sailor are etched into the cover.	年老いた船乗りの頭文字が表紙に刻まれている。
+lore	A silver ring with the initials of its owner engraved on the inside.	内側に持ち主の頭文字が刻まれた銀の指輪。
+lore	This golden cup has a dragon carved into its base.	この金色の杯は台座にドラゴンが彫られている。
+lore	A carving of a knight who is holding a broken sword.	壊れた剣を持った騎士の彫刻。
+lore	This statue depicts a warrior carrying a shield.	この像には盾を持った戦士が描かれている。
+lore	A small statue of a sailor holding a bottle of wine.	ワインの瓶を持った船乗りの小さな像。
+lore	This amulet was worn by a merchant who lived in the city.	このアミュレットは都市に住んでいた商人が身に着けていたものだ。
+lore	A soldier's name is scratched into the lid.	兵士の名前が蓋に刻まれている。
+lore	A book with a portrait of a sleeping child on its cover.	表紙に眠る子供の肖像が描かれた本。
+lore	This key is too large to fit in the lock.	この鍵は大きすぎて錠に入らない。
+lore	The blade is too dull to cut leather.	刃は鈍すぎて革を切れない。
+lore	The inscription on the ring is too faint to read.	指輪の碑文は薄すぎて読めない。
+lore	A blue bottle with a ship painted on its side.	側面に船が描かれた青い瓶。
+lore	A painting of a bird flying over the sea.	海の上を飛ぶ鳥の絵画。
+lore	A letter written by the captain of a ship.	船の船長が書いた手紙。
+effect	When you heal an ally, gain a stack for each target affected.	味方を回復すると、効果を受けた対象1体につき1スタックを得る。
+effect	Restores 750 Health and grants immunity to fear and silence for 5 seconds.	体力を750回復し、5秒間恐怖と沈黙を無効化する。
+chat	If we go goliath, pick up the scroll and port to Warden, would that work?	みんなで骨の巨人に変身して、星霜の書を拾って、ウォーデン砦に移動したら、うまくいくかな？
+chat	what if the tank had 48.5k hp and took the scroll?	タンクが体力4万8500で星霜の書を拾ったらどうかな？
+chat	If I had 57 k health, could I grab the scroll?	体力が5万7000あれば、星霜の書を拾えるかな？
+chat	What if we picked up the scroll and then the healer used the portal?	みんなで星霜の書を拾って、ヒーラーがポータルで転移したらどうかな？

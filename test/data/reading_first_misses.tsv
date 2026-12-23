@@ -1,0 +1,30 @@
+# panel	category	row within category	input	first result	reference
+reading_round	lore	1	A gold ring in the shape of a coiled serpent.	コイレド・サーペントの形にゴールド指輪。	とぐろを巻いた蛇の形をした金の指輪。
+reading_round	lore	2	A faded painting of a hunter with a falcon on his arm.	腕にハヤブサを抱えた狩人の色あせた絵画。	腕にハヤブサを乗せた狩人の色あせた絵画。
+reading_round	lore	7	The pages are intact, yet the cover is missing.	ページは無傷だが、表紙はなくなっている。	ページは無傷だが、表紙がなくなっている。
+reading_round	lore	8	The old lock is broken and the key is missing.	古い錠は壊れていて、鍵はなくなっている。	古い錠は壊れていて、鍵がなくなっている。
+reading_round	lore	9	The scratches on this shield are still visible.	この盾でまだ見えるを引っかきます、are。	この盾の傷はまだ見える。
+reading_round	lore	12	The wax seal is broken, but the letter is still legible.	ろうは封をして壊れています、is、手紙はまだレギブレです。	封蝋は壊れているが、手紙はまだ読める。
+reading_round	lore	13	This blade was forged before the invasion.	この刃は侵略の前にフォーゲドでした。	この刃は侵攻が始まる前に鍛えられた。
+reading_round	lore	15	The last of the embers went cold long ago.	エンバーの続きは前寒い長いに行きました。	最後の残り火もとうの昔に消えた。
+reading_round	lore	17	The ink has faded, but you can still make out a name.	インクは消えていきました、あなたはまだ外に名前を作れます。	インクは色あせているが、まだ名前が読み取れる。
+reading_round	lore	18	A bronze mask with a crack across its face.	割りとその顔の向こうでブロンゼ仮面。	顔にひびが走った青銅の仮面。
+reading_round	lore	19	A leather pouch containing a handful of old coins.	ほんの一握りの古いコインを含んでいる革パウチ。	古い硬貨がひとつかみ入った革の小袋。
+reading_round	lore	20	The lid is missing, but the hinges are intact.	ふたは逃しています、ヒンゲスは無傷です。	蓋がなくなっているが、蝶番は無傷だ。
+reading_round	lore	21	Only the first few words are legible.	先にだけに少しの単語をレギブレを、are。	最初の数語しか読めない。
+reading_round	lore	22	An ivory comb carved in the shape of a bird.	鳥の形に象牙くしカーヴェド。	鳥の形に彫られた象牙の櫛。
+reading_round	lore	23	The chain is rusty but still strong.	鎖は錆びているが、まだ強い。	鎖は錆びているが、まだ丈夫だ。
+reading_round	lore	24	The blade is dull, yet the handle is beautifully carved.	刃は退屈です、まだ美しく扱いにカーヴェドを、is。	刃は鈍いが、取っ手には美しい彫刻が施されている。
+reading_round	chat	3	If the guards get here first we have to run.	もし先にNPC衛兵がここに着いたら、逃げなければなりません。	衛兵が先に着いたら逃げないと。
+reading_final	lore	9	The scratches on the lid are barely visible.	ふたでかろうじて見えるを引っかきます、are。	蓋の傷はかろうじて見える。
+reading_final	lore	15	The pages are old, but the writing is still clear.	ページは古いです、文章はまだクリアします。	ページは古いが、文字はまだはっきりしている。
+reading_final	lore	17	This blade is warm to the touch, even in the snow.	雪でもこの刃に触れると温かい。	雪の中でも刃に触れると温かい。
+reading_final	lore	18	The owner is missing, but the dog still waits by the door.	持ち主は逃しています、犬はまだ扉で待ちます。	持ち主は行方不明だが、犬は今でも扉のそばで待っている。
+reading_final	lore	19	A chipped cup that smells faintly of honey.	匂いかすかな、はちみつ、ofチペドカップ。	ほんのり蜂蜜の香りがする、縁の欠けた杯。
+reading_final	lore	22	What looks like gold is only paint.	何がだけゴールドに似ていますか、is paint。	金に見えるものはただの塗料だ。
+reading_final	lore	23	A tiny silver bell, silent even when shaken.	小さい銀鐘、静かな、シャケン、even。	振っても音がしない小さな銀の鈴。
+reading_final	lore	25	The name on the inside is too faint to read.	に読むために名前、かすかなすぎる、is。	内側の名前はかすれていて読めない。
+reading_final	lore	26	Once a soldier's shield, now a serving tray.	一度、兵士の盾、今、トライを仕えること。	かつては兵士の盾、今では給仕用の盆だ。
+reading_final	lore	28	Whoever wrote this letter never sent it.	ウホエヴァーはこの手紙にそれを書きませんでした、sent。	この手紙の書き手は、結局これを出さなかった。
+reading_final	effect	4	The effect cannot trigger more than once every 9 seconds.	効果カノトはもっと一度すべての9秒を引き起こします。	この効果は9秒につき最大1回しか発動しない。
+reading_final	chat	4	Can we make it back before they cut us off?	彼らが私たちを切断する前に、戻ってもいいですか？	退路を断たれる前に戻れるかな？

@@ -1,0 +1,43 @@
+# New examples written after freezing runtime changes. No exact overlap with earlier sets.
+# 1-16. Recombination of free relatives, contrast, omitted heads, sensory and temporal descriptions.
+lore	What looks like silver is merely paint.	銀に見えるものは単なる塗料だ。
+lore	This wooden box was once a drum.	この木製の箱はかつて太鼓だった。
+lore	Whoever forged this sword never sold it.	この剣の鍛冶師は、結局これを売らなかった。
+lore	No one knows why this stone still glows.	なぜこの石が今でも光っているのか、誰も知らない。
+lore	A statue of a traveler whose name was forgotten.	名前を忘れ去られた旅人の像。
+lore	The first page is intact, but the third is not.	最初のページは無傷だが、3ページ目は無傷ではない。
+lore	This silver whistle makes no sound.	この銀の笛は音がしない。
+lore	The chain is broken, yet the lock is not.	鎖は壊れているが、錠は壊れていない。
+lore	A chipped bowl that smells faintly of mint.	ほんのりミントの香りがする、縁の欠けた器。
+lore	What was once a throne is now a chair.	かつて玉座だったものは今では椅子だ。
+lore	The portrait is intact, but nobody knows who painted it.	肖像は無傷だが、誰が描いたのかは誰も知らない。
+lore	A silver bell, silent even when shaken.	振っても音がしない銀の鈴。
+lore	Though broken, the old lamp still works.	壊れているが、古いランプは今でも動いている。
+lore	This pouch is empty except for a single coin.	この小袋には硬貨が1枚入っているだけだ。
+lore	The marks on the box are too faint to read.	箱の印はかすれていて読めない。
+lore	The book isn't old, but the ink is dry.	本は古くないが、インクは乾いている。
+# 17-32. Less constrained flavor prose, including attributions, anomalies, omissions and wordplay.
+lore	Once a hunter's bow, now a child's toy.	かつては狩人の弓、今では子供のおもちゃだ。
+lore	The key fits no lock you have ever seen.	これまでに見たどの錠にも合わない鍵だ。
+lore	A map of a city that no longer exists.	今はもう存在しない都市の地図。
+lore	The first few pages are torn, but the rest of the book is intact.	最初の数ページは破れているが、本の残りは無傷だ。
+lore	There is no ink on the page, yet the words are clear.	ページにインクの跡はないのに、文字ははっきりと読める。
+lore	This letter was never sent.	この手紙は一度も送られなかった。
+lore	The scent of cinnamon is stronger than the scent of smoke.	煙の香りよりシナモンの香りのほうが強い。
+lore	A bronze key that looks like a tiny sword.	小さな剣に見える青銅の鍵。
+lore	The blade is as cold as the winter sea.	刃は冬の海のように冷たい。
+lore	Even in the fog, this lantern shines.	霧の中でも、このランタンは輝いている。
+lore	The cup is empty, though a drop of wine clings to the rim.	杯は空だが、縁にはワインが一滴だけ残っている。
+lore	The artist left the face unfinished.	画家は顔を描きかけのままにした。
+lore	Too heavy to wear, too beautiful to sell.	重すぎて身に着けられず、美しすぎて売る気にもなれない。
+lore	Someone has scratched out the name of the ship.	誰かが船の名前を削り取っている。
+lore	This ring has never been worn.	この指輪は一度も身に着けられたことがない。
+lore	The ink is barely visible, yet the last line is still legible.	インクはかろうじて見える程度だが、最後の行はまだ読める。
+effect	The effect cannot activate more than once every 4 seconds.	この効果は4秒につき最大1回しか発動しない。
+effect	This effect can trigger once every 0.5 seconds.	この効果は0.5秒につき最大1回発動する。
+effect	This effect can't occur more than once every 8 seconds and can stack up to 4 times.	この効果は8秒につき最大1回しか発動しない。最大4回まで累積する。
+effect	You may gain only one stack every 6 seconds.	スタックは6秒につき1つしか得られない。
+chat	Can we make it back safely before the boss wakes up?	ボスが目を覚ます前に無事に戻れるかな？
+chat	Can I get back before the enemies cut me off?	敵に退路を断たれる前に戻れるかな？
+chat	Can we return after the guards leave?	衛兵が去った後に戻れるかな？
+chat	Think we can sneak back before they spot us?	見つかる前にこっそり戻れると思う？

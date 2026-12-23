@@ -1,0 +1,31 @@
+# English and references written for the development passes. No full-sentence lookup.
+lore	A small painting of a flying bird.	飛ぶ鳥の小さな絵画。
+lore	A statue of a sleeping wolf.	眠る狼の像。
+lore	This shield bears the emblem of the Fighters Guild.	この盾には戦士ギルドの紋章が描かれている。
+lore	A wooden box with a dragon carved into its lid.	蓋にドラゴンが彫られた木製の箱。
+lore	A ring with a name engraved on its surface.	表面に名前が刻まれた指輪。
+lore	A page torn from a mage's diary.	魔術師の日記から破り取られた1ページ。
+lore	The ink is too faint to read.	インクは薄すぎて読めない。
+lore	This sword is too heavy to lift.	この剣は重すぎて持ち上げられない。
+lore	This candle still burns even when wet.	このロウソクは濡れても火が消えない。
+lore	A silver cup with a lid made of glass.	ガラスでできた蓋の付いた銀の杯。
+lore	A portrait of a young knight wearing a crown.	王冠をかぶった若い騎士の肖像。
+lore	A torn letter from a merchant.	商人からの破れた手紙。
+lore	A small wooden carving of a sleeping bear.	眠る熊の小さな木製の彫刻。
+lore	A bronze key with a symbol etched into its handle.	取っ手に印が刻まれた青銅の鍵。
+lore	This blade bears the name of its owner.	この刃には持ち主の名前が刻まれている。
+lore	A golden statue of a wolf howling at the moon.	月に向かって吠える狼の金色の像。
+effect	When you use a healing ability, gain 2 stacks for each ally healed.	回復アビリティを使うと、回復した味方1人につき2スタックを得る。
+effect	When you enter combat, gain a stack for 10 seconds.	戦闘が始まると、10秒間、1スタックを得る。
+effect	When you leave combat, you lose all stacks.	戦闘が終了すると、すべてのスタックを失う。
+effect	Instantly restores 700 Stamina and grants immunity to stuns for 7 seconds.	即座にスタミナを700回復し、7秒間気絶を無効化する。
+effect	Grants immunity to snares and immobilizations for 3.5 seconds.	3.5秒間移動速度低下と移動不能を無効化する。
+effect	When you deal damage, gain a stack for each enemy hit.	ダメージを与えると、攻撃が命中した敵1体につき1スタックを得る。
+chat	Anyone need a healer	ヒーラーが必要な人いる？
+chat	Just a thought if Someone had 60 k health went Goliath and picked up scroll in lava with heals and synergize warden port..... Would it work?	ふと思ったんだけど、体力が6万ある人が骨の巨人に変身して、回復を受けながら溶岩の中で星霜の書を拾って、ウォーデンのポータルのシナジーで転移したら、うまくいくかな？
+chat	If I had 55k hp and went goliath, would it work?	体力が5万5000ある状態で骨の巨人に変身したら、うまくいくかな？
+chat	what if we grab the scroll and use the warden portal?	みんなで星霜の書を拾って、ウォーデンのポータルで転移したらどうかな？
+chat	any1 still need a tank	まだタンクが必要な人いる？
+chat	Would that work?	それでうまくいくかな？
+chat	60 k health	体力6万
+chat	Lol	(笑)

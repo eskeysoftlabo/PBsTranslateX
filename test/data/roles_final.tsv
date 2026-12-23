@@ -1,0 +1,47 @@
+# New compositions. No previous example is scored again.
+lore	Neither the book nor the letter has been read.	本も手紙も読まれていない。
+lore	The first page is black, the last white.	最初のページは黒く、最後のページは白い。
+lore	Only the lock is broken, not the door.	壊れているのは錠だけで、扉は壊れていない。
+lore	This blade is hard as steel and cold as ice.	この刃は鋼のように硬く、氷のように冷たい。
+lore	For centuries, the amulet has been hidden behind the wall.	何世紀も、アミュレットは壁の裏に隠されている。
+lore	A dagger buried beneath a tree for five years.	5年間木の下に埋められていた短剣。
+lore	The name of the owner has been crossed out, but the date has not.	持ち主の名前は線で消されているが、日付は線で消されていない。
+lore	The first line has been erased, the last painted over.	最初の行は消され、最後の行は上塗りされている。
+lore	The chest could not have been opened.	宝箱は開けられたはずがない。
+lore	A portrait that may have been painted by a monk.	修道士が描いたかもしれない肖像。
+lore	The edge of this map has been eaten away by the sea.	この地図の縁は潮にむしばまれている。
+lore	The edge of this dagger is still sharp.	この短剣の刃先はまだ鋭い。
+lore	No one knows why the letter has never been sent.	なぜ手紙が一度も送られたことがないのか、誰も知らない。
+lore	The rain has eaten away at the inscription.	碑文は雨にむしばまれている。
+lore	The cover is wrapped in silk.	表紙には絹が巻かれている。
+lore	This key fits no lock in the castle.	この鍵は城のどの錠にも合わない。
+# Free descriptions. Include changes in register and unstudied combinations.
+lore	The first page has faded, but the last page has not.	最初のページは色あせているが、最後のページは色あせていない。
+lore	Only the hilt remains, and no one knows what happened to the blade.	柄だけが残っていて、刃がどうなったのかは誰も知らない。
+lore	The names have been washed away by the rain, but the seal is intact.	名前は雨で流されているが、封印は無傷だ。
+lore	A silver dagger with a scratch on the edge.	刃先に傷の付いた銀の短剣。
+lore	The old walls remember the battle, but the soldiers are gone.	古い壁は戦いを覚えているが、兵士はいなくなった。
+lore	The ring is light as a feather, yet it is too heavy to wear.	指輪は羽根のように軽いのに、重すぎて身に着けられない。
+lore	The fire never goes out, but the room is cold.	炎は決して消えないが、部屋は寒い。
+lore	No one knows why the ink is still wet.	なぜインクがまだ乾いていないのか、誰も知らない。
+lore	The signature has been rubbed off, but the last line is still clear.	署名はこすり落とされているが、最後の行はまだはっきりしている。
+lore	The dagger has been locked in a chest for decades.	短剣は何十年も宝箱にしまわれ、鍵をかけられている。
+lore	The wind has worn away the edges of the tower.	塔の縁は風に削られている。
+lore	The village no longer exists, but its name is still visible on the map.	村はもう存在しないが、地図にはまだその名前が見える。
+lore	The last page has been torn out so carefully that the binding is intact.	最後のページはとても丁寧に破り取られていて、綴じ目は無傷だ。
+lore	A key that opens every door but its owner's.	持ち主の扉以外ならどの扉でも開けられる鍵。
+lore	The years have not been kind to this old map.	この古い地図は年月を経てすっかり傷んでいる。
+lore	The blade is dull, yet its shadow is sharp enough to cut.	刃は鈍いが、その影は物を切れるほど鋭い。
+# Conditions and informal proposals
+effect	This effect persists until you leave combat or stop blocking.	この効果は戦闘を離れるか防御をやめるまで続く。
+effect	You cannot gain additional stacks while the effect is active.	効果が有効な間は追加のスタックを得られない。
+effect	Until 12 seconds have passed, this effect cannot trigger again.	12秒が経過するまでこの効果は再発動しない。
+effect	You can gain stacks until you die.	倒れるまでスタックを得られる。
+effect	You cannot gain another stack until all your stacks expire.	自分のすべてのスタックが切れるまで次のスタックは得られない。
+effect	When this effect ends, you cannot gain stacks for 5 seconds.	この効果が終了すると、5秒間スタックを得られない。
+chat	Think I can get out without the boss seeing me?	ボスに見つからずに出られると思う？
+chat	Can we get back without dropping the relic?	遺物を落とさずに戻れるかな？
+chat	Can we get the flag and escape without anyone noticing?	旗を取って、誰にも気づかれずに逃げられるかな？
+chat	Do you think we can get through before the guards spot us?	衛兵に見つかる前に通り抜けられると思う？
+chat	Think we can sneak in without being detected by the enemy?	敵に見つからずに忍び込めると思う？
+chat	Can we make it back before they notice the scroll is gone?	星霜の書がなくなったと気づかれる前に戻れるかな？

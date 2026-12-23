@@ -1,0 +1,1095 @@
+# English source with aligned fields	Japanese teacher translation
+# Conditions, requests and sequencing. Whole sentences are not shipped.
+[condition:If you need help], [request:let me know]	[condition:手伝いが必要なら]、[request:教えてください]
+[condition:If you're new here], [request:stay with the group]	[condition:ここが初めてなら]、[request:グループから離れないでください]
+[condition:If you need the quest], [request:speak up]	[condition:クエストが必要なら]、[request:声をかけてください]
+[condition:If you die], [request:don't release]	[condition:戦闘不能になったら]、[request:その場で蘇生を待ってください]
+[condition:If we wipe], [request:don't leave]	[condition:全滅したら]、[request:抜けないでください]
+[condition:If you get lost], [request:port to me]	[condition:道に迷ったら]、[request:私のところにテレポートしてください]
+[condition:If you're low on resources], [request:use a synergy]	[condition:リソースが少なくなったら]、[request:シナジーを使ってください]
+[condition:If you get the debuff], [request:move away from the group]	[condition:デバフが付いたら]、[request:グループから離れてください]
+[condition:When the boss jumps], [request:block]	[condition:ボスがジャンプしたら]、[request:ブロックしてください]
+[condition:When the adds spawn], [request:stack on me]	[condition:雑魚が湧いたら]、[request:私のところに集まってください]
+[condition:When the shield drops], [request:focus the boss]	[condition:シールドが消えたら]、[request:ボスに攻撃を集中してください]
+[condition:When the boss goes immune], [request:kill the adds first]	[condition:ボスが無敵になったら]、[request:先に雑魚を倒してください]
+[condition:When you see the red circle], [request:dodge roll]	[condition:赤い円が見えたら]、[request:ロール回避してください]
+[condition:When you get the marker], [request:spread out]	[condition:マーカーが付いたら]、[request:散開してください]
+[condition:When you're ready], [request:whisper me]	[condition:準備ができたら]、[request:私にささやいてください]
+[condition:If you have a mic], [request:join voice chat]	[condition:マイクがあるなら]、[request:ボイスチャットに入ってください]
+[condition:If you need help] [request:whisper me]	[condition:手伝いが必要なら]、[request:私にささやいてください]
+[condition:When the adds spawn] [request:kill the adds first]	[condition:雑魚が湧いたら]、[request:先に雑魚を倒してください]
+[request:Stay with the group] and [followup:wait for the tank]	[request:グループから離れないでください]。[followup:タンクを待ってください]
+[request:Stack on me] and [followup:save your ults]	[request:私のところに集まってください]。[followup:アルティメットを温存してください]
+[request:Spread out] and [followup:avoid the red circles]	[request:散開してください]。[followup:赤い円を避けてください]
+[request:Block] and [followup:interrupt the caster]	[request:ブロックしてください]。[followup:詠唱中の敵を妨害してください]
+[request:Kill the adds first] then [followup:focus the boss]	[request:先に雑魚を倒してください]。その後、[followup:ボスに攻撃を集中してください]
+[request:Port to me] then [followup:pick up the quest]	[request:私のところにテレポートしてください]。その後、[followup:クエストを受けてください]
+# Time, negation, and the event that ends a restriction
+Don't [action:pull] until [until:the healer is back]	[until:ヒーラーが戻る]まで[action:戦闘を始め]ないでください
+Don't [action:start] until [until:everyone is ready]	[until:全員の準備ができる]まで[action:始め]ないでください
+Don't [action:go in] until [until:the tank gets here]	[until:タンクが到着する]まで[action:中に入ら]ないでください
+Don't [action:use your ult] until [until:the shield is down]	[until:シールドが消える]まで[action:アルティメットを使わ]ないでください
+Don't [action:attack the boss] until [until:I say go]	[until:私が合図する]まで[action:ボスを攻撃し]ないでください
+Don't [action:open the door] until [until:everyone is here]	[until:全員が揃う]まで[action:扉を開け]ないでください
+Don't [action:pull the boss] until [until:I'm back]	[until:私が戻る]まで[action:ボス戦を始め]ないでください
+Don't [action:rez me] until [until:it's safe]	[until:安全になる]まで[action:私を蘇生し]ないでください
+Please don't [action:start] until [until:everyone is ready]	[until:全員の準備ができる]まで[action:始め]ないでください
+Please don't [action:pull] until [until:we're all inside]	[until:全員が中に入る]まで[action:戦闘を始め]ないでください
+[request:Save your ults] until [until:the boss is at 20%]	[until:ボスの体力が20%になる]まで[request:アルティメットを温存してください]
+[request:Wait here] until [until:the tank is back]	[until:タンクが戻る]まで[request:ここで待ってください]
+[request:Stay together] until [until:the fight is over]	[until:戦闘が終わる]まで[request:固まって行動してください]
+# Natural coordination, conditional offers, waiting and late arrivals
+I can [offer:help] after [after:this run]	[after:この周回が終わったら][offer:手伝えます]
+I can [offer:join] after [after:work]	[after:仕事が終わったら][offer:参加できます]
+I can [offer:tank] after [after:this dungeon]	[after:このダンジョンが終わったら][offer:タンクを出せます]
+I can [offer:heal] after [after:this trial]	[after:この試練が終わったら][offer:ヒーラーを出せます]
+I can [offer:switch] after [after:the next boss]	[after:次のボスを倒したら][offer:代われます]
+I can [offer:run another dungeon] after [after:the reset]	[after:リセット後なら][offer:もう一度ダンジョンに行けます]
+I can [offer:join] if [provided:you still need me]	[provided:まだ私が必要なら][offer:参加できます]
+I can [offer:heal] if [provided:no one else can]	[provided:他にできる人がいなければ][offer:ヒーラーを出せます]
+I can [offer:help] if [provided:you still need a hand]	[provided:まだ人手が必要なら][offer:手伝えます]
+I can [offer:tank] if [provided:you don't mind waiting]	[provided:待ってもらえるなら][offer:タンクを出せます]
+We can [plan:start] once [ready:everyone is ready]	[ready:全員の準備ができ次第][plan:始められます]
+We can [plan:try again] once [ready:the healer gets back]	[ready:ヒーラーが戻り次第][plan:再挑戦できます]
+We can [plan:queue up] once [ready:we find a tank]	[ready:タンクが見つかり次第][plan:順番待ちに入れます]
+We can [plan:head out] once [ready:everyone is here]	[ready:全員が揃い次第][plan:出発できます]
+I'll [future:invite you] as soon as [ready:I'm online]	[ready:ログインし次第][future:招待します]
+I'll [future:let you know] as soon as [ready:I get home]	[ready:帰宅し次第][future:お知らせします]
+I'll [future:join you] as soon as [ready:I'm done here]	[ready:ここが終わり次第][future:合流します]
+I'll [future:send you a whisper] as soon as [ready:I log in]	[ready:ログインし次第][future:ささやきを送ります]
+Let me know if [provided:you still need a healer]	[provided:まだヒーラーが必要なら]教えてください
+Let me know if [provided:you need a tank]	[provided:タンクが必要なら]教えてください
+Let me know if [provided:you need anything]	[provided:何か必要なら]教えてください
+Let me know if [provided:you change your mind]	[provided:気が変わったら]教えてください
+I can't [unable:join] because [reason:my internet keeps cutting out]	[reason:何度も回線が切れる]ので[unable:参加できません]
+I can't [unable:stay] because [reason:I have work tomorrow]	[reason:明日は仕事な]ので[unable:残れません]
+I can't [unable:hear you] because [reason:my headset isn't working]	[reason:ヘッドセットの調子が悪い]ので[unable:声が聞こえません]
+I can't [unable:play tonight] because [reason:I'm not feeling well]	[reason:体調が悪い]ので[unable:今夜は遊べません]
+I can't [unable:stay up late] because [reason:I have to get up early tomorrow]	[reason:明日は早起きしないといけない]ので[unable:夜更かしできません]
+Sorry, [reason:the kids are asleep] so [cant:I can't use voice chat]	ごめんなさい、[reason:子供たちが寝ている]ので[cant:ボイスチャットを使えません]
+Sorry, [reason:I'm at work] so [cant:I can't join right now]	ごめんなさい、[reason:仕事中な]ので[cant:今は参加できません]
+# Compact party / trial shorthand
+[role:Tank] lf grp [run:vSS]	[role:タンク]で[run:vSS]のグループを探しています
+[role:Heals] lf grp [run:rnd]	[role:ヒーラー]で[run:ランダムノーマルダンジョン]のグループを探しています
+[role:DD] lf grp [run:pledges]	[role:DPS]で[run:アンドーンテッドの誓い]のグループを探しています
+[role:DPS] lf grp [run:vCR+3]	[role:DPS]で[run:vCR+3]のグループを探しています
+[role:Healer] lf grp [run:vDSR]	[role:ヒーラー]で[run:vDSR]のグループを探しています
+[role:Heal] lf grp [run:vKA]	[role:ヒーラー]で[run:vKA]のグループを探しています
+[role:Tank] lfg [run:random vet] inv pls	[role:タンク]で[run:ランダムベテランダンジョン]に参加希望、招待お願いします
+[role:DD] lfg [run:vet pledges] inv pls	[role:DPS]で[run:ベテランの誓い]に参加希望、招待お願いします
+lf[num:2]m [role:DD] [run:vRG] pst	[run:vRG]の[role:DPS]をあと[num:2]人募集、ささやいてください
+lf[num:1]m [role:tank] [run:vMoL] pst	[run:vMoL]の[role:タンク]をあと[num:1]人募集、ささやいてください
+lf[num:1]m [role:healer] [run:vAS+2] kwtd	[run:vAS+2]の[role:ヒーラー]をあと[num:1]人募集、ギミック理解者限定
+lf[num:3]m [role:dps] [run:nCR+0] kwtd	[run:nCR+0]の[role:DPS]をあと[num:3]人募集、ギミック理解者限定
+need [role:tank] for [run:vCR+0] asap	[run:vCR+0]に[role:タンク]急募
+need [role:heals] for [run:vHRC] asap	[run:vHRC]に[role:ヒーラー]急募
+[role:tank] dc [wait:give him a sec]	[role:タンク]が切断されました、[wait:少し待ってください]
+[role:healer] dc [wait:wait for her]	[role:ヒーラー]が切断されました、[wait:彼女が戻るのを待ってください]
+[role:dd] dc [wait:hold on]	[role:DPS]が切断されました、[wait:ちょっと待ってください]
+[role:tank] down [request:rez pls]	[role:タンク]が倒れました、[request:蘇生してください]
+[role:heals] down [request:need a rez]	[role:ヒーラー]が倒れました、[request:蘇生が必要です]
+# Ordinary social exchanges and explanations
+Thanks for [favor:sticking around] while [busy:I was offline]	[busy:私がオフラインの間]、[favor:残ってくれて]ありがとう
+Thanks for [favor:waiting for me] while [busy:I was doing the quest]	[busy:私がクエストを進めている間]、[favor:待ってくれて]ありがとう
+Thanks for [favor:helping out] while [busy:I was away]	[busy:私が離席している間]、[favor:手伝ってくれて]ありがとう
+Thanks for [favor:covering for me] while [busy:I was at work]	[busy:私が仕事中に]、[favor:代わってくれて]ありがとう
+I really appreciate you [favor:explaining the mechanics]	[favor:ギミックを説明してくれて]本当にありがとう
+I really appreciate you [favor:showing me around]	[favor:案内してくれて]本当にありがとう
+I really appreciate you [favor:inviting me]	[favor:誘ってくれて]本当にありがとう
+Sorry I missed [missed:your message], [past:I was in a trial]	[past:試練中でした]。[missed:メッセージ]を見逃してごめんなさい
+Sorry I missed [missed:your invite], [past:I was AFK]	[past:離席していました]。[missed:招待]を見逃してごめんなさい
+Sorry I missed [missed:your whisper], [past:I was on another character]	[past:別のキャラで遊んでいました]。[missed:ささやき]を見逃してごめんなさい
+[who:@Mira] can you [ask:share the quest]	[who:@Mira]、[ask:クエストを共有して]もらえますか
+[who:@Kato] can you [ask:invite me again]	[who:@Kato]、[ask:もう一度招待して]もらえますか
+[who:@Nova] can you [ask:pass me lead]	[who:@Nova]、[ask:私にリーダーを渡して]もらえますか
+[who:@Zen] can you [ask:port to me]	[who:@Zen]、[ask:私のところにテレポートして]もらえますか
+Can someone [ask:explain the mechanics] before [before:we start]	[before:始める]前に誰か[ask:ギミックを説明して]もらえますか
+Can someone [ask:rez the healer] before [before:we pull]	[before:戦闘を始める]前に誰か[ask:ヒーラーを蘇生して]もらえますか
+Can someone [ask:show me the way] before [before:we leave]	[before:出発する]前に誰か[ask:道を教えて]もらえますか
+# Loot, time and relative quantities
+I only have [num:10] minutes left before [deadline:I have to log off]	[deadline:ログアウト]まであと[num:10]分しかありません
+I only have [num:5] minutes left before [deadline:the reset]	[deadline:リセット]まであと[num:5]分しかありません
+I only have [num:20] minutes left before [deadline:maintenance]	[deadline:メンテナンス]まであと[num:20]分しかありません
+We have [num:30] minutes until [deadline:the server goes down]	[deadline:サーバー停止]まであと[num:30]分あります
+We have [num:15] minutes until [deadline:the trial starts]	[deadline:試練開始]まであと[num:15]分あります
+Anyone need [loot:the helm] before I [dispose:decon it]	[dispose:分解する]前に、[loot:兜]が必要な人はいますか
+Anyone need [loot:the ring] before I [dispose:bind it]	[dispose:帰属させる]前に、[loot:指輪]が必要な人はいますか
+Anyone need [loot:this necklace] before I [dispose:sell it]	[dispose:売る]前に、[loot:このネックレス]が必要な人はいますか
+If you get [loot:the staff], please [request:link it in chat]	[loot:杖]が出たら、[request:チャットにリンクしてください]
+If you get [loot:the dagger], please [request:trade it to me]	[loot:短剣]が出たら、[request:私にトレードしてください]
+# Trade, crafting, overland and social language
+wtb [num:20] [mat:dreugh wax] [price:12]k ea pst	[mat:ドレウグのワックス]を[num:20]個、1個[price:12]kで買います。ささやいてください
+wtb [num:10] [mat:tempering alloy] [price:6]k ea pst	[mat:鍛造用合金]を[num:10]個、1個[price:6]kで買います。ささやいてください
+wts [num:15] [mat:kuta] [price:5]k ea cod	[mat:クタ]を[num:15]個、1個[price:5]kで代金引換で売ります
+wts [num:30] [mat:chromium plating] [price:8]k ea cod	[mat:クロムめっき]を[num:30]個、1個[price:8]kで代金引換で売ります
+wtb [num:100] [mat:corn flower] [price:400]g ea	[mat:ヤグルマギク]を[num:100]個、1個[price:400]ゴールドで買います
+wtb [num:75] [mat:columbine] [price:500]g ea	[mat:オダマキ]を[num:75]個、1個[price:500]ゴールドで買います
+wts [num:200] [mat:rubedite ingot] [price:25]g ea	[mat:ルベダイトのインゴット]を[num:200]個、1個[price:25]ゴールドで売ります
+wts [num:80] [mat:ancestor silk] [price:55]g ea	[mat:先人のシルク]を[num:80]個、1個[price:55]ゴールドで売ります
+Can anyone craft [craft:a training set] if [supply:I provide the mats]	[supply:素材をこちらで用意すれば]、誰か[craft:訓練特性のセット装備]を作ってもらえますか
+Can anyone craft [craft:a set of order's wrath] if [supply:I pay for the materials]	[supply:素材代を払えば]、誰か[craft:騎士団の憤怒のセット装備]を作ってもらえますか
+lf crafter for [craft:training gear] [tips:have mats]	[craft:訓練特性の装備]を作れる人を探しています。[tips:素材はあります]
+lf crafter for [craft:heartland conqueror] [tips:will tip]	[craft:ハートランド征服者]を作れる人を探しています。[tips:お礼を払います]
+Can someone port me to [zone:Summerset] so I can [goal:unlock the wayshrine]	[goal:旅の祠を解放したい]ので、誰か[zone:サマーセット]への移動を手伝ってもらえますか
+Can someone port me to [zone:Vvardenfell] so I can [goal:pick up the daily]	[goal:デイリーを受けたい]ので、誰か[zone:ヴァーデンフェル]への移動を手伝ってもらえますか
+Can someone port me to [zone:High Isle] so I can [goal:join my friend]	[goal:フレンドと合流したい]ので、誰か[zone:ハイ・アイル]への移動を手伝ってもらえますか
+[activity:wb] up in [zone:Wrothgar] [call:need help]	[zone:ロスガー]に[activity:ワールドボス]が出現、[call:応援お願いします]
+[activity:dolmen] up in [zone:Alik'r] [call:x for inv]	[zone:アリクル]に[activity:ドルメン]が出現、[call:招待希望の人はxと発言してください]
+[activity:dragon] up in [zone:Northern Elsweyr] [call:port to me]	[zone:北エルスウェア]に[activity:ドラゴン]が出現、[call:私のところにテレポートしてください]
+lf [activity:world boss] group in [zone:the Reach]	[zone:リーチ]で[activity:ワールドボス]のグループを探しています
+lf [activity:harrowstorm] group in [zone:Western Skyrim]	[zone:西スカイリム]で[activity:喪心の嵐]のグループを探しています
+lf [activity:incursion] group in [zone:West Weald]	[zone:ウェストウィールド]で[activity:侵攻イベント]のグループを探しています
+[planlead:I'll be online] in [num:15] mins [invite:if you still need a tank]	[invite:まだタンクが必要なら]、あと[num:15]分で[planlead:ログインします]
+[planlead:I'll be back] in [num:5] mins [invite:if you want to try again]	[invite:もう一度挑戦したいなら]、あと[num:5]分で[planlead:戻ります]
+[planlead:I can join] in [num:20] mins [invite:if there's still room]	[invite:まだ空きがあれば]、あと[num:20]分で[planlead:参加できます]
+[planlead:I'll be ready] in [num:10] mins [invite:if you still need a healer]	[invite:まだヒーラーが必要なら]、あと[num:10]分で[planlead:準備できます]
+[planlead:I can help] in [num:30] minutes	あと[num:30]分で[planlead:手伝えます]
+[planlead:I'll be free] in [num:45] minutes	あと[num:45]分で[planlead:手が空きます]
+I've been [doing:farming this set] for [num:2] hours and [frustration:still no luck]	[num:2]時間も[doing:このセットを集めている]のに、[frustration:まだ出ません]
+I've been [doing:running this dungeon] for [num:3] hours and [frustration:the lead still hasn't dropped]	[num:3]時間も[doing:このダンジョンを周回している]のに、[frustration:まだ手がかりが出ません]
+I've been [doing:waiting in queue] for [num:40] minutes and [frustration:it still hasn't popped]	[num:40]分も[doing:順番待ちをしている]のに、[frustration:まだマッチしません]
+I've been [doing:looking for a group] for [num:15] minutes and [frustration:no one has replied]	[num:15]分も[doing:グループを探している]のに、[frustration:誰からも返事がありません]
+[apology:Sorry I'm late], [past:my game crashed]	[apology:遅れてごめんなさい]。[past:ゲームが落ちました]
+[apology:Sorry about that], [past:my controller died]	[apology:さっきはごめんなさい]。[past:コントローラーの電池が切れました]
+[apology:Sorry I didn't see this earlier], [past:I was helping a friend]	[apology:気付くのが遅くなってごめんなさい]。[past:フレンドを手伝っていました]
+[apology:Sorry I disappeared], [past:I lost connection]	[apology:急にいなくなってごめんなさい]。[past:回線が切れました]
+[decline:I'd love to come] but [reasonfull:I have to get up early tomorrow]	[decline:ぜひ行きたい]のですが、[reasonfull:明日は早起きしないといけません]
+[decline:I'd love to help] but [reasonfull:I'm in a trial right now]	[decline:ぜひ手伝いたい]のですが、[reasonfull:今は試練中です]
+[decline:I wish I could stay] but [reasonfull:I have to go to work]	[decline:このまま残りたい]のですが、[reasonfull:仕事に行かないといけません]
+[decline:I wish I could join] but [reasonfull:it's getting late here]	[decline:参加したい]のですが、[reasonfull:こちらはもう夜遅いです]
+[casual:No worries], [encourage:we've all been there]	[casual:気にしないで]、[encourage:みんな経験してることだよ]
+[casual:It's all good], [encourage:take as much time as you need]	[casual:大丈夫だよ]、[encourage:必要なだけ時間をかけてね]
+[casual:Don't worry about it], [encourage:there's no rush]	[casual:気にしなくていいよ]、[encourage:急いでないからね]
+[casual:No problem], [encourage:just do your best]	[casual:問題ないよ]、[encourage:できる範囲で頑張ってね]
+[casual:No worries] [encourage:take your time]	[casual:気にしないで]、[encourage:ゆっくりでいいよ]
+[casual:All good] [encourage:we got this]	[casual:大丈夫]、[encourage:私たちならいけるよ]
+I haven't [first:done this dungeon] before so [advice:let me know if I'm doing something wrong]	[first:このダンジョン]は初めてなので、[advice:何か間違っていたら教えてください]
+I haven't [first:run this trial] before so [advice:please explain the mechanics]	[first:この試練]は初めてなので、[advice:ギミックの説明をお願いします]
+I haven't [first:tanked this boss] before so [advice:please bear with me]	[first:このボスのタンク役]は初めてなので、[advice:少し大目に見てください]
+I haven't [first:healed this fight] before so [advice:any tips would be appreciated]	[first:この戦闘のヒーラー役]は初めてなので、[advice:アドバイスをもらえると助かります]
+# Coordination without punctuation
+[shorthand:omw] [shortask:dont pull]	[shorthand:今向かっています]、[shortask:戦闘を始めないでください]
+[shorthand:still loading] [shortask:wait pls]	[shorthand:まだロード中です]、[shortask:待ってください]
+[shorthand:doing quest] [shortask:dont skip]	[shorthand:クエスト中です]、[shortask:スキップしないでください]
+[shorthand:stuck in combat] [shortask:gimme a sec]	[shorthand:戦闘状態が解除されません]、[shortask:少し待ってください]
+[shorthand:lagging hard] [shortask:dont start]	[shorthand:ラグがひどいです]、[shortask:始めないでください]
+[shorthand:out of mag] [shortask:need synergies]	[shorthand:マジカ切れです]、[shortask:シナジーをお願いします]
+[shorthand:out of stam] [shortask:need shards]	[shorthand:スタミナ切れです]、[shortask:槍の雨をお願いします]
+[shorthand:got dc] [shortask:reinv pls]	[shorthand:回線が切れました]、[shortask:再招待お願いします]
+[shorthand:quest bugged] [shortask:share pls]	[shorthand:クエストがバグっています]、[shortask:共有してください]
+[shorthand:mic broke] [shortask:type pls]	[shorthand:マイクが壊れました]、[shortask:文字でお願いします]
+[shorthand:got kicked] [shortask:inv pls]	[shorthand:追い出されました]、[shortask:招待お願いします]
+[shorthand:bar swap bugged] [shortask:brb]	[shorthand:バー切り替えがバグっています]、[shortask:すぐ戻ります]
+[shorthand:low hp] [shortask:need heals]	[shorthand:体力が残りわずかです]、[shortask:回復お願いします]
+sry [shorthand:dc'd] [shortask:reinvite pls]	ごめん、[shorthand:回線が落ちました]、[shortask:再招待お願いします]
+sry [shorthand:loading] [shortask:wait for me]	ごめん、[shorthand:ロード中です]、[shortask:待ってください]
+sry [shorthand:game crashed] [shortask:one sec]	ごめん、[shorthand:ゲームが落ちました]、[shortask:ちょっと待って]
+[role:heals] here [availability:if needed]	[role:ヒーラー]です、[availability:必要なら参加できます]
+[role:tank] here [availability:if you still need one]	[role:タンク]です、[availability:まだ必要なら参加できます]
+[role:dd] here [availability:if theres room]	[role:DPS]です、[availability:空きがあれば参加できます]
+# End-of-run shorthand
+[gg:ggs everyone] [thanks:ty for the run] [bye:cya tomorrow]	[gg:みんなお疲れさま]、[thanks:周回ありがとう]。[bye:また明日]
+[gg:gg] [thanks:ty4g] [bye:glhf]	[gg:お疲れさま]、[thanks:グループありがとう]。[bye:楽しんでね]
+[gg:ggs] [thanks:ty for group] [bye:gn]	[gg:お疲れさま]、[thanks:グループありがとう]。[bye:おやすみ]
+[gg:gg all] [thanks:thx for the carry] [bye:cya]	[gg:みんなお疲れさま]、[thanks:クリアを手伝ってくれてありがとう]。[bye:またね]
+[gg:gg guys] [thanks:ty for the help] [bye:gtg]	[gg:みんなお疲れさま]、[thanks:手伝ってくれてありがとう]。[bye:もう行かないと]
+[thanks:thanks for the runs] [bye:cya later]	[thanks:周回ありがとう]。[bye:また後で]
+[thanks:ty for inv] [bye:gotta go]	[thanks:招待ありがとう]。[bye:もう行かないと]
+[thanks:ty for waiting] [bye:gl]	[thanks:待ってくれてありがとう]。[bye:頑張ってね]
+[thanks:ty for waiting], [appreciation:really appreciate it]	[thanks:待ってくれてありがとう]、[appreciation:本当に助かります]
+[thanks:thanks for the invite], [appreciation:that was fun]	[thanks:招待ありがとう]、[appreciation:楽しかったです]
+[thanks:thanks for the help], [appreciation:I owe you one]	[thanks:手伝ってくれてありがとう]、[appreciation:この借りは今度返します]
+# Pledges, gear and voice
+Is it ok if [permission:I do the quest] while [during:we're in here]	[during:ここにいる間に][permission:クエストを進めて]もいいですか
+Is it ok if [permission:I take a quick break] while [during:we wait for a healer]	[during:ヒーラーを待つ間に][permission:少し休憩して]もいいですか
+Is it ok if [permission:I repair my gear] while [during:we wait for the tank]	[during:タンクを待つ間に][permission:装備を修理して]もいいですか
+Is it ok if [permission:I grab the pledge] while [during:we wait for the others]	[during:他の人を待つ間に][permission:誓いを受けて]もいいですか
+I can [voice:listen] but I can't [novoice:talk] because [reason:it's late here]	[voice:聞くことはできます]が、[reason:こちらはもう夜遅い]ので[novoice:話せません]
+I can [voice:type] but I can't [novoice:join voice] because [reason:my mic is broken]	[voice:文字は打てます]が、[reason:マイクが壊れている]ので[novoice:ボイスチャットには入れません]
+[ability:I can hear you] but [inability:I can't talk right now]	[ability:声は聞こえます]が、[inability:今は話せません]
+[ability:I can listen] but [inability:I can't speak English]	[ability:聞くことはできます]が、[inability:英語は話せません]
+# Conditions and repair calls. Quantities, positions and percentages are independent.
+[condition:If you get the marker], [request:spread out]	[condition:マーカーが付いたら]、[request:散開してください]
+[condition:If the tank goes down], [request:rez the tank first]	[condition:タンクが倒れたら]、[request:先にタンクを蘇生してください]
+[condition:If you get targeted], [request:run to the edge]	[condition:狙われたら]、[request:端に移動してください]
+[condition:If you get a red circle], [request:move away from me]	[condition:赤い円が付いたら]、[request:私から離れてください]
+boss at [num:3]% [finish:burn] [rescue:no rez]	ボスの体力は残り[num:3]%。[rescue:蘇生せずに][finish:一気に削ってください]
+boss at [num:8]% [finish:just burn] [rescue:dont rez]	ボスの体力は残り[num:8]%。[rescue:蘇生せずに][finish:一気に削ってください]
+boss [num:10]% [rescue:no res] [finish:burn boss]	ボスの体力は残り[num:10]%。[rescue:蘇生せずに][finish:ボスを一気に削ってください]
+boss [num:1]% [rescue:no rez] [finish:finish it]	ボスの体力は残り[num:1]%。[rescue:蘇生せずに][finish:倒し切ってください]
+lfm [run:nSS] [pace:farm run] [num:6]/12 need [special:off tank]	[run:ノーマルのサンスパイア]を[pace:装備集めで周回]、12人中[num:6]人。[special:サブタンク]募集
+lfm [run:nDSR] [pace:speedrun] [num:9]/12 need [special:main tank]	[run:ノーマルのドレッドセイル・リーフ]を[pace:高速周回]、12人中[num:9]人。[special:メインタンク]募集
+lfm [run:nKA] [pace:chill run] [num:10]/12 need [special:kite healer]	[run:ノーマルのカイネズ・アイギス]を[pace:まったり周回]、12人中[num:10]人。[special:カイト担当ヒーラー]募集
+lfm [run:nRG] [pace:learning run] [num:7]/12 need [special:ot]	[run:ノーマルのロックグローブ]を[pace:練習目的で攻略]、12人中[num:7]人。[special:サブタンク]募集
+[run:vSS] hm prog lf [special:mt] and [num:1] [extra:healer]	[run:vSS]のハードモード練習、[special:メインタンク]と[extra:ヒーラー][num:1]人募集
+[run:vDSR] hm prog lf [special:off tank] and [num:4] [extra:parse dds]	[run:vDSR]のハードモード練習、[special:サブタンク]と[extra:単体火力担当のDPS][num:4]人募集
+[run:vKA] hm prog lf [special:group healer] and [num:3] [extra:dds]	[run:vKA]のハードモード練習、[special:グループ担当ヒーラー]と[extra:DPS][num:3]人募集
+lfm [run:nAS+0] [num:11]/12 need [special:ot]	[run:nAS+0]、12人中[num:11]人。[special:サブタンク]募集
+lfm [run:vLC] [num:9]/12 need [special:kite healer]	[run:vLC]、12人中[num:9]人。[special:カイト担当ヒーラー]募集
+If we can't find another [role:healer] in the next few minutes, I'll switch and you can go back to [swap:tanking]	あと数分で別の[role:ヒーラー]が見つからなければ私が代わるので、[swap:タンク]に戻ってください
+If we can't find another [role:tank] in the next few minutes, I'll switch and you can go back to [swap:DPS]	あと数分で別の[role:タンク]が見つからなければ私が代わるので、[swap:DPS]に戻ってください
+If we can't find another [role:DD] in the next few minutes, I'll switch and you can go back to [swap:healing]	あと数分で別の[role:DPS]が見つからなければ私が代わるので、[swap:ヒーラー]に戻ってください
+[queue:I'm waiting for a friend who just logged in], so [request:please don't start yet]	[queue:今ログインしたフレンドを待っている]ので、[request:まだ始めないでください]
+[queue:I'm still in combat], so [request:please don't queue yet]	[queue:まだ戦闘中な]ので、[request:まだ順番待ちに入らないでください]
+[queue:We're looking for a healer], so [request:please wait for us]	[queue:ヒーラーを探している]ので、[request:私たちを待ってください]
+[queue:One of us is still loading], so [request:please don't pull yet]	[queue:まだロード中の人がいる]ので、[request:まだ戦闘を始めないでください]
+[timelead:I'm not in a hurry], but I do need to [obligation:leave] before [deadline:maintenance]	[timelead:急いでいません]が、[deadline:メンテナンス]前に[obligation:抜ける]必要があります
+[timelead:I can stay for now], but I do need to [obligation:log off] before [deadline:the daily reset]	[timelead:今はまだいられます]が、[deadline:デイリーのリセット]前に[obligation:ログアウトする]必要があります
+I didn't realize [unaware:you were doing the quest], sorry for [mistake:starting without you]	[unaware:クエスト中だ]と気付かずに[mistake:先に始めて]ごめんなさい
+I didn't realize [unaware:you were still loading], sorry for [mistake:running ahead]	[unaware:まだロード中だ]と気付かずに[mistake:先に行って]ごめんなさい
+I didn't realize [unaware:you were afk], sorry for [mistake:pulling early]	[unaware:離席中だ]と気付かずに[mistake:早く戦闘を始めて]ごめんなさい
+We cleared it [pasttime:yesterday] with [people:two new players], so don't worry about [concern:the mechanics]	[pasttime:昨日][people:初心者2人]と一緒にクリアできたので、[concern:ギミック]のことは心配しないでください
+We cleared it [pasttime:last week] with [people:three beginners], so don't worry about [concern:your DPS]	[pasttime:先週][people:初心者3人]と一緒にクリアできたので、[concern:自分のDPS]のことは心配しないでください
+We cleared it [pasttime:last night] with [people:a new tank], so don't worry about [concern:your gear]	[pasttime:昨夜][people:初めてのタンク]と一緒にクリアできたので、[concern:装備]のことは心配しないでください
+# Casual chat beyond game vocabulary
+[opening:Haven't seen you in ages], how's [topic:the family] doing	[opening:久しぶり]、[topic:家族]は元気ですか
+[opening:Long time no see], how's [topic:everyone] doing	[opening:久しぶり]、[topic:みんな]は元気ですか
+[opening:Hey stranger], how's [topic:the new job] going	[opening:やあ、久しぶり]、[topic:新しい仕事]はどうですか
+[opening:Hey there], how's [topic:the move] going	[opening:やあ]、[topic:引っ越し]はどうですか
+[opening:Good to see you], how's [topic:school] going	[opening:会えてうれしいです]、[topic:学校]はどうですか
+Can we [postpone:take a rain check] until [day:tomorrow]	[day:明日]まで[postpone:延期して]もいいですか
+Can we [postpone:put this off] until [day:next week]	[day:来週]まで[postpone:先延ばしにして]もいいですか
+Can we [postpone:wait] until [day:the weekend]	[day:週末]まで[postpone:待って]もいいですか
+[reallife:My kid just woke up], [away:gotta go]	[reallife:子供が今起きました]。[away:もう行かないと]
+[reallife:Dinner's ready], [away:brb in a bit]	[reallife:ご飯ができました]。[away:少ししたら戻ります]
+[reallife:The dog's barking], [away:give me a minute]	[reallife:犬が吠えています]。[away:ちょっと待ってください]
+[reallife:Someone's at the door], [away:I'll be right back]	[reallife:誰か来たようです]。[away:すぐ戻ります]
+# Recruitment: the role after "got" is already filled. Keep it distinct from "need".
+lf [num:2] more for [run:daily rnd] got [role:healer]	[run:デイリーのランダムノーマルダンジョン]であと[num:2]人募集。[role:ヒーラー]はいます
+lf [num:1] more for [run:vet pledges] got [role:tank]	[run:ベテランの誓い]であと[num:1]人募集。[role:タンク]はいます
+lf [num:4] more for [run:nSS] got [role:dps]	[run:ノーマルのサンスパイア]であと[num:4]人募集。[role:DPS]はいます
+lf[num:2]m [run:rnd] got [role:tank]	[run:ランダムノーマルダンジョン]であと[num:2]人募集。[role:タンク]はいます
+lf[num:3]m [run:vSS] got [role:heals]	[run:vSS]であと[num:3]人募集。[role:ヒーラー]はいます
+[role:healer] dc [phase:mid pull] [urgent:need rez asap]	[phase:戦闘中]に[role:ヒーラー]が回線落ち。[urgent:至急蘇生お願いします]
+[role:tank] dc [phase:mid fight] [urgent:need heals asap]	[phase:戦闘中]に[role:タンク]が回線落ち。[urgent:至急回復お願いします]
+[role:dd] dc [phase:at last boss] [urgent:wait pls]	[phase:ラスボス戦]に[role:DPS]が回線落ち。[urgent:待ってください]
+[role:dps] dc [phase:mid dungeon] [urgent:need replacement]	[phase:ダンジョンの途中]に[role:DPS]が回線落ち。[urgent:補充をお願いします]
+# Availability, missing roles and preferences
+I can [commitment:stay for one more run] if you're still short a [role:tank]	まだ[role:タンク]が足りないなら[commitment:もう1周だけ残れます]
+I can [commitment:switch characters] if you're still short a [role:healer]	まだ[role:ヒーラー]が足りないなら[commitment:キャラを切り替えられます]
+I can [commitment:fill in] if you're still short a [role:dd]	まだ[role:DPS]が足りないなら[commitment:代わりに入れます]
+I can [commitment:stay a bit longer] if you're still short a [role:tank]	まだ[role:タンク]が足りないなら[commitment:もう少し残れます]
+I was going to [intent:log off], but [change:I'll wait for you]	[intent:ログアウトする]つもりでしたが、[change:あなたを待ちます]
+I was going to [intent:call it a night], but [change:I can help]	[intent:今夜はもう終わりにする]つもりでしたが、[change:手伝えます]
+I was going to [intent:switch characters], but [change:I'll stay]	[intent:キャラを切り替える]つもりでしたが、[change:残ります]
+We can [choice:skip the first boss] if [consent:no one needs it]	[consent:誰も必要なければ][choice:最初のボスは飛ばせます]
+We can [choice:skip the trash] if [consent:everyone agrees]	[consent:全員が賛成なら][choice:道中の雑魚は飛ばせます]
+We can [choice:try hard mode] if [consent:everyone is okay with it]	[consent:みんながよければ][choice:ハードモードに挑戦できます]
+We can [choice:reset the dungeon] if [consent:everyone is ready]	[consent:全員の準備ができたら][choice:ダンジョンをリセットできます]
+I'd rather not [avoid:leave anyone behind] while [ongoing:we're doing the quest]	[ongoing:クエスト中]は[avoid:誰も置いていきたくありません]
+I'd rather not [avoid:use voice chat] while [ongoing:the kids are asleep]	[ongoing:子供たちが寝ている間]は[avoid:ボイスチャットを使いたくありません]
+I'd rather not [avoid:rush] while [ongoing:people are still reading]	[ongoing:まだ読んでいる人がいる間]は[avoid:急ぎたくありません]
+# Mechanics: time precedes condition in Japanese, then the two actions in order
+If [state:the shield is still up] when [trigger:the boss jumps], [request:stay together]	[trigger:ボスがジャンプした]ときに[state:まだシールドが残っていたら]、[request:固まって行動してください]
+If [state:the tank is down] when [trigger:the adds spawn], [request:rez the tank first]	[trigger:雑魚が湧いた]ときに[state:タンクが倒れていたら]、[request:先にタンクを蘇生してください]
+If [state:you're still marked] when [trigger:the shield drops], [request:move away from the group]	[trigger:シールドが消えた]ときに[state:まだマーカーが付いていたら]、[request:グループから離れてください]
+If [state:you have the curse] when [trigger:the boss teleports], [request:run to the edge]	[trigger:ボスがテレポートした]ときに[state:呪いを受けていたら]、[request:端に移動してください]
+[request:ignore the boss] and [followup:focus the adds first]	[request:ボスは無視してください]。[followup:先に雑魚に攻撃を集中してください]
+[request:group up] and [followup:kill them first]	[request:集まってください]。[followup:先にそちらを倒してください]
+# Exploration, tickets and everyday plans
+Has anyone seen [object:a chest] near [landmark:the entrance]	[landmark:入口]の近くで[object:宝箱]を見た人はいませんか
+Has anyone seen [object:a heavy sack] near [landmark:the bridge]	[landmark:橋]の近くで[object:重い袋]を見た人はいませんか
+Has anyone seen [object:the merchant] near [landmark:the wayshrine]	[landmark:旅の祠]の近くで[object:商人]を見た人はいませんか
+I need one more [missing:lead] before I can [finishgoal:finish this mythic]	[finishgoal:この秘術アイテムの完成]まであと一つ[missing:手がかり]が必要です
+I need one more [missing:piece] before I can [finishgoal:finish the collection]	[finishgoal:コレクションの完成]まであと一つ[missing:部位]が必要です
+I need one more [missing:ticket] before I can [finishgoal:buy the mount]	[finishgoal:騎乗動物の購入]まであと一つ[missing:チケット]が必要です
+I'm just here to [errand:grab my tickets] before [deadline:maintenance]	[deadline:メンテナンス]前に[errand:チケットを取りに来た]だけです
+I'm just here to [errand:do my writs] before [deadline:reset]	[deadline:リセット]前に[errand:クラフトデイリーをしに来た]だけです
+I'm just here to [errand:turn in my dailies] before [deadline:the reset]	[deadline:リセット]前に[errand:デイリーの完了報告に来た]だけです
+I'll [meet:catch you guys] after [meetingtime:work] if [online:you're still online]	[meetingtime:仕事が終わって][online:まだログインしていたら][meet:みんなとまた合流するね]
+I'll [meet:join you] after [meetingtime:dinner] if [online:you're still around]	[meetingtime:夕食のあと][online:まだいたら][meet:合流するね]
+I'll [meet:message you] after [meetingtime:the trial] if [online:you're still on]	[meetingtime:試練のあと][online:まだログインしていたら][meet:連絡するね]
+I'll [meet:invite you] after [meetingtime:lunch] if [online:you're free]	[meetingtime:昼食のあと][online:空いていたら][meet:招待するね]
+# Short forms in a recruitment context. A ready group is different from a farewell.
+[num:2] spots left need [duo:tank n heals] then [depart:gtg]	空きはあと[num:2]枠。[duo:タンクとヒーラー]が揃えば[depart:出発できます]
+[num:2] spots left need [duo:heals n dd] then [depart:good to go]	空きはあと[num:2]枠。[duo:ヒーラーとDPS]が揃えば[depart:出発できます]
+[num:2] spots left need [duo:tank and healer] then [depart:we're ready]	空きはあと[num:2]枠。[duo:タンクとヒーラー]が揃えば[depart:準備完了です]
+[num:2] spots left need [duo:tank n dd] then [depart:g2g]	空きはあと[num:2]枠。[duo:タンクとDPS]が揃えば[depart:出発できます]
+need [duo:heals and dps] then [depart:gtg]	[duo:ヒーラーとDPS]が揃えば[depart:出発できます]
+need [duo:tank and dps] then [depart:g2g]	[duo:タンクとDPS]が揃えば[depart:出発できます]
+need [duo:tank n heal] then [depart:we can start]	[duo:タンクとヒーラー]が揃えば[depart:始められます]
+need [role:healer] then [depart:gtg]	[role:ヒーラー]が来れば[depart:出発できます]
+need [role:dps] then [depart:we can start]	[role:DPS]が来れば[depart:始められます]
+anyone got room 4 a [level:low cp] [role:tank]	[level:CPが低い][role:タンク]でも入れる枠はありますか
+anyone got room 4 a [level:new] [role:dd]	[level:初心者の][role:DPS]でも入れる枠はありますか
+anyone got room for a [level:returning] [role:healer]	[level:復帰したばかりの][role:ヒーラー]でも入れる枠はありますか
+anyone got room for a [level:low level] [role:dps]	[level:レベルが低い][role:DPS]でも入れる枠はありますか
+room for a [level:first time] [role:healer]	[level:初見の][role:ヒーラー]でも入れる枠はありますか
+room for a [level:low cp] [role:dd]	[level:CPが低い][role:DPS]でも入れる枠はありますか
+# Reporting an obstacle, granting permission, or describing an earlier event
+[delay:the update] is taking longer than [estimate:I expected]	[delay:アップデート]が[estimate:予想以上に]長引いています
+[delay:the download] is taking longer than [estimate:I thought]	[delay:ダウンロード]が[estimate:思ったより]長引いています
+[delay:the queue] is taking longer than [estimate:usual]	[delay:順番待ち]が[estimate:いつもより]長引いています
+[delay:maintenance] is taking longer than [estimate:we expected]	[delay:メンテナンス]が[estimate:私たちの予想以上に]長引いています
+Feel free to [proceed:start] without [waitfor:us]	[waitfor:私たち]を待たずに[proceed:始めてください]
+Feel free to [proceed:go ahead] without [waitfor:me]	[waitfor:私]を待たずに[proceed:先に進んでください]
+Feel free to [proceed:queue] without [waitfor:him]	[waitfor:彼]を待たずに[proceed:順番待ちに入ってください]
+Feel free to [proceed:pull] without [waitfor:her]	[waitfor:彼女]を待たずに[proceed:戦闘を始めてください]
+By the time I [arrival:got through the door] you guys had already [previous:started the fight]	私が[arrival:扉を通った]ときにはみんなはすでに[previous:戦闘を始めていました]
+By the time I [arrival:got there] you guys had already [previous:killed the last boss]	私が[arrival:到着した]ときにはみんなはすでに[previous:ラスボスを倒していました]
+By the time I [arrival:finished loading] you guys had already [previous:left the dungeon]	私が[arrival:ロードを終えた]ときにはみんなはすでに[previous:ダンジョンを出ていました]
+By the time I [arrival:got back] you guys had already [previous:cleared it]	私が[arrival:戻った]ときにはみんなはすでに[previous:クリアしていました]
+You can keep the [ordinal:first] one that drops, but if you find another one would you mind [reserve:letting me know]	[ordinal:最初]に出たものは取っておいていいので、もう一つ見つかったら[reserve:教えて]もらえますか
+You can keep the [ordinal:next] one that drops, but if you find another one would you mind [reserve:saving it for me]	[ordinal:次]に出たものは取っておいていいので、もう一つ見つかったら[reserve:私のために取っておいて]もらえますか
+# Everyday conversation
+[fun:Had a blast] [outing:tonight], [again:let's do that again]	[outing:今夜は][fun:最高に楽しかったです]。[again:またやりましょう]
+[fun:I had a great time] [outing:today], [again:let's do it again sometime]	[outing:今日は][fun:とても楽しかったです]。[again:また今度やりましょう]
+[fun:I had a blast] [outing:last night], [again:let's play again soon]	[outing:昨夜は][fun:最高に楽しかったです]。[again:また近いうちに遊びましょう]
+[fun:That was fun] [outing:this morning], [again:thanks for inviting me]	[outing:今朝は][fun:楽しかったです]。[again:誘ってくれてありがとう]
+I'm feeling [recovery:a lot better] than I did [earlier:last week]	[earlier:先週]より[recovery:ずっと体調がいいです]
+I'm feeling [recovery:a little better] than I did [earlier:yesterday]	[earlier:昨日]より[recovery:少し体調がいいです]
+I'm feeling [recovery:worse] than I did [earlier:this morning]	[earlier:今朝]より[recovery:体調が悪いです]
+Thanks for [kindness:checking in], [update:I'm doing better now]	[kindness:気にかけてくれて]ありがとう。[update:今はだいぶ良くなりました]
+Thanks for [kindness:asking], [update:I'll be fine]	[kindness:聞いてくれて]ありがとう。[update:もう大丈夫です]
+# Guild type is separate from the player asking to join.
+looking for a [guildkind:guild]	[guildkind:ギルド]を探しています
+looking for a [guildkind:trial guild]	[guildkind:試練ギルド]を探しています
+looking for a [guildkind:trials guild]	[guildkind:試練ギルド]を探しています
+looking for a [guildkind:pve guild]	[guildkind:PvEギルド]を探しています
+looking for a [guildkind:pvp guild]	[guildkind:PvPギルド]を探しています
+looking for a [guildkind:social guild]	[guildkind:交流ギルド]を探しています
+looking for a [guildkind:trading guild]	[guildkind:交易ギルド]を探しています
+looking for a [guildkind:trade guild]	[guildkind:交易ギルド]を探しています
+looking for a [guildkind:raiding guild]	[guildkind:試練ギルド]を探しています
+looking for a [guildkind:prog guild]	[guildkind:攻略練習ギルド]を探しています
+looking for a [guildkind:housing guild]	[guildkind:ハウジングギルド]を探しています
+looking for a [guildkind:casual guild]	[guildkind:気楽なギルド]を探しています
+looking for a [guildkind:friendly social guild]	[guildkind:交流を大切にする気さくなギルド]を探しています
+looking for a [guildkind:pve trial guild]	[guildkind:PvE試練ギルド]を探しています
+looking for a [guildkind:social pve guild]	[guildkind:交流重視のPvEギルド]を探しています
+# Separate eligibility, cost and invitation instructions. Contact is not a price offer.
+[guildrule:new and returning players welcome], [guildcontact:pst for inv]	[guildrule:新規・復帰プレイヤー歓迎]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:new players welcome], [guildcontact:pst for invite]	[guildrule:新規プレイヤー歓迎]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:newbies welcome], [guildcontact:pm for invite]	[guildrule:初心者歓迎]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:beginners welcome], [guildcontact:dm me for an invite]	[guildrule:初心者歓迎]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:all levels welcome], [guildcontact:whisper me for an invite]	[guildrule:レベル不問です]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:all roles welcome], [guildcontact:whisper for inv]	[guildrule:全ロール歓迎]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:all are welcome], [guildcontact:pst for info]	[guildrule:どなたでも歓迎です]。[guildcontact:詳しくはささやいてください]
+[guildrule:vets welcome], [guildcontact:whisper me for more info]	[guildrule:ベテラン歓迎]。[guildcontact:詳しくはささやいてください]
+[guildrule:no experience required], [guildcontact:dm for details]	[guildrule:経験不問です]。[guildcontact:詳しくはささやいてください]
+[guildrule:no experience needed], [guildcontact:pm for details]	[guildrule:経験不問です]。[guildcontact:詳しくはささやいてください]
+[guildrule:no dues], [guildcontact:apply today]	[guildrule:会費なし]。[guildcontact:ぜひご応募ください]
+[guildrule:no weekly dues], [guildcontact:apply via guild finder]	[guildrule:週会費なし]。[guildcontact:ギルド検索から申請してください]
+[guildrule:no fees], [guildcontact:message me if interested]	[guildrule:会費なし]。[guildcontact:興味があればささやいてください]
+[guildrule:no requirements], [guildcontact:pst for inv]	[guildrule:加入条件なし]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:no minimum sales], [guildcontact:pst for invite]	[guildrule:売上ノルマなし]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:no weekly sales requirement], [guildcontact:pm for invite]	[guildrule:週間売上のノルマなし]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:no cp requirement], [guildcontact:dm me for an invite]	[guildrule:CP不問です]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:no mic required], [guildcontact:whisper me for an invite]	[guildrule:マイク不要です]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:discord required], [guildcontact:whisper for inv]	[guildrule:Discordへの参加が必要です]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:discord optional], [guildcontact:pst for info]	[guildrule:Discordへの参加は任意です]。[guildcontact:詳しくはささやいてください]
+[guildrule:mic required], [guildcontact:whisper me for more info]	[guildrule:マイクが必要です]。[guildcontact:詳しくはささやいてください]
+[guildrule:mic optional], [guildcontact:dm for details]	[guildrule:マイクの使用は任意です]。[guildcontact:詳しくはささやいてください]
+[guildrule:fully stocked guild hall], [guildcontact:pm for details]	[guildrule:設備の整ったギルドホールがあります]。[guildcontact:詳しくはささやいてください]
+[guildrule:guild trader], [guildcontact:apply today]	[guildrule:ギルド商人がいます]。[guildcontact:ぜひご応募ください]
+[guildrule:active discord], [guildcontact:apply via guild finder]	[guildrule:Discordでの交流も盛んです]。[guildcontact:ギルド検索から申請してください]
+[guildrule:no pressure], [guildcontact:message me if interested]	[guildrule:気軽に参加できます]。[guildcontact:興味があればささやいてください]
+# Group events in an advert.
+We offer [guildevent:daily pledges]	[guildevent:毎日の誓い]に参加できます
+We offer [guildevent:pledges]	[guildevent:誓い]に参加できます
+We offer [guildevent:dungeons]	[guildevent:ダンジョン攻略]に参加できます
+We offer [guildevent:dungeon runs]	[guildevent:ダンジョン攻略]に参加できます
+We offer [guildevent:gear runs]	[guildevent:装備集め]に参加できます
+We offer [guildevent:gear farms]	[guildevent:装備集め]に参加できます
+We offer [guildevent:set farming]	[guildevent:セット装備集め]に参加できます
+We offer [guildevent:gear farming]	[guildevent:装備集め]に参加できます
+We offer [guildevent:trials]	[guildevent:試練]に参加できます
+We offer [guildevent:normal trials]	[guildevent:ノーマル試練]に参加できます
+We offer [guildevent:vet trials]	[guildevent:ベテラン試練]に参加できます
+We offer [guildevent:teaching trials]	[guildevent:試練の講習会]に参加できます
+We offer [guildevent:training runs]	[guildevent:練習会]に参加できます
+We offer [guildevent:vet prog groups]	[guildevent:ベテラン試練の攻略練習会]に参加できます
+We offer [guildevent:prog groups]	[guildevent:攻略練習会]に参加できます
+We offer [guildevent:skyshard hunts]	[guildevent:スカイシャード集め]に参加できます
+We offer [guildevent:world boss runs]	[guildevent:ワールドボス討伐]に参加できます
+We offer [guildevent:fishing events]	[guildevent:釣りイベント]に参加できます
+We offer [guildevent:build advice]	[guildevent:ビルド相談会]に参加できます
+We offer [guildevent:weekly raffles]	[guildevent:毎週の抽選会]に参加できます
+# Terms apply to the price or the delivery, not the direction of the sale.
+[tradeterm:firm], [tradecall:whisper if interested]	[tradeterm:値下げ不可]。[tradecall:興味があればささやいてください]
+[tradeterm:price firm], [tradecall:pst if interested]	[tradeterm:値下げ不可]。[tradecall:興味があればささやいてください]
+[tradeterm:fixed price], [tradecall:pm me if interested]	[tradeterm:値下げ不可]。[tradecall:興味があればささやいてください]
+[tradeterm:obo], [tradecall:whisper me]	[tradeterm:価格相談可]。[tradecall:ささやいてください]
+[tradeterm:or best offer], [tradecall:pm me]	[tradeterm:価格相談可]。[tradecall:ささやいてください]
+[tradeterm:negotiable], [tradecall:send offers]	[tradeterm:価格相談可]。[tradecall:希望価格をささやいてください]
+[tradeterm:no trades], [tradecall:pm offers]	[tradeterm:物々交換は受け付けません]。[tradecall:希望価格をささやいてください]
+[tradeterm:no cod], [tradecall:pst with offers]	[tradeterm:代金引換不可]。[tradecall:希望価格をささやいてください]
+[tradeterm:cod only], [tradecall:pmo]	[tradeterm:代金引換のみです]。[tradecall:希望価格をささやいてください]
+[tradeterm:cod pls], [tradecall:dm offers]	[tradeterm:代金引換でお願いします]。[tradecall:希望価格をささやいてください]
+[tradeterm:cod ok], [tradecall:dm me]	[tradeterm:代金引換でも大丈夫です]。[tradecall:ささやいてください]
+[tradeterm:can pick up or cod], [tradecall:whisper offers]	[tradeterm:直接受け取りでも代金引換でも大丈夫です]。[tradecall:希望価格をささやいてください]
+[tradeterm:no lowballs], [tradecall:whisper if interested]	[tradeterm:極端な値下げ交渉はご遠慮ください]。[tradecall:興味があればささやいてください]
+[tradeterm:gold only], [tradecall:pst if interested]	[tradeterm:ゴールドのみ受け付けます]。[tradecall:興味があればささやいてください]
+# Conversation openers combine with more than one reason.
+[opening:thanks for being patient with me], [update:I'm still learning the mechanics]	[opening:気長に付き合ってくれてありがとう]。[update:まだギミックを覚えているところです]
+[opening:thanks for waiting], [update:I'm still loading]	[opening:待ってくれてありがとう]。[update:まだロード中です]
+[opening:thanks for explaining], [update:I'm new to trials]	[opening:説明してくれてありがとう]。[update:試練は初心者です]
+[opening:thanks for understanding], [update:I need a minute]	[opening:分かってくれてありがとう]。[update:少し時間をください]
+[opening:sorry], [update:didn't see your message]	[opening:ごめん]。[update:メッセージに気づきませんでした]
+[opening:sry], [update:I missed your message]	[opening:ごめん]。[update:メッセージに気づきませんでした]
+[opening:sorry about that], [update:I got disconnected]	[opening:さっきはごめん]。[update:回線が落ちました]
+[opening:first time here], [update:I'm on the quest]	[opening:ここは初めてです]。[update:クエストを進めています]
+[opening:thanks for the help], [update:I couldn't have done it without you]	[opening:手伝ってくれてありがとう]。[update:あなたがいなかったら無理でした]
+[opening:thanks for the invite], [update:I have to log off soon]	[opening:招待ありがとう]。[update:もうすぐログアウトしないといけません]
+[opening:ty for the run], [update:had a great time tonight]	[opening:一緒に回ってくれてありがとう]。[update:今夜は楽しかったです]
+[opening:thanks for the heads up], [update:I'll keep that in mind]	[opening:教えてくれてありがとう]。[update:覚えておきます]
+# Read waiting conditions from the player's point of view.
+I'll wait here until [waitfor:you're ready]	[waitfor:準備ができる]までここで待ちます
+I'll wait here until [waitfor:everyone is ready]	[waitfor:みんなの準備ができる]までここで待ちます
+I'll wait here until [waitfor:you get back]	[waitfor:戻ってくる]までここで待ちます
+I'll wait here until [waitfor:everyone gets here]	[waitfor:全員が揃う]までここで待ちます
+I'll wait here until [waitfor:the tank is back]	[waitfor:タンクが戻る]までここで待ちます
+I'll wait here until [waitfor:the healer is back]	[waitfor:ヒーラーが戻る]までここで待ちます
+I'll wait here until [waitfor:you finish the quest]	[waitfor:クエストが終わる]までここで待ちます
+# Offers to share quests and explain mechanics.
+I can [volunteer:share it] if you want	よければ[volunteer:共有します]
+I can [volunteer:share the quest] if you want	よければ[volunteer:クエストを共有します]
+I can [volunteer:share the daily] if you want	よければ[volunteer:デイリーを共有します]
+I can [volunteer:explain the mechanics] if you want	よければ[volunteer:ギミックを説明します]
+I can [volunteer:wait for you] if you want	よければ[volunteer:待ちます]
+I can [volunteer:come help] if you want	よければ[volunteer:手伝いに行きます]
+I can [volunteer:show you the way] if you want	よければ[volunteer:道案内します]
+I can [volunteer:switch to tank] if you want	よければ[volunteer:タンクに代わります]
+# Clarify why progress should pause.
+Please don't [pause:skip the dialogue], my friend is doing the quest	フレンドがクエストを進めているので、[pause:会話を飛ばさ]ないでください
+Please don't [pause:rush ahead], my friend is doing the quest	フレンドがクエストを進めているので、[pause:先に進ま]ないでください
+Please don't [pause:start the fight], my friend is doing the quest	フレンドがクエストを進めているので、[pause:戦闘を始め]ないでください
+Please don't [pause:pull the boss], my friend is doing the quest	フレンドがクエストを進めているので、[pause:ボス戦を始め]ないでください
+Please don't [pause:open the door], my friend is doing the quest	フレンドがクエストを進めているので、[pause:扉を開け]ないでください
+Please don't [pause:skip the cutscene], my friend is doing the quest	フレンドがクエストを進めているので、[pause:ムービーを飛ばさ]ないでください
+# Time-limited play.
+Gotta go soon, but I've got time for [remaining:one more run]	もうすぐ抜けますが、[remaining:あと1周]なら行けます
+Gotta go soon, but I've got time for [remaining:one more dungeon]	もうすぐ抜けますが、[remaining:あと1回ダンジョン]なら行けます
+Gotta go soon, but I've got time for [remaining:one more pull]	もうすぐ抜けますが、[remaining:あと1回挑戦するの]なら行けます
+Gotta go soon, but I've got time for [remaining:one more trial]	もうすぐ抜けますが、[remaining:あと1回試練]なら行けます
+# Ask who still needs something rather than who wants to do it.
+Anyone need [shared:the quest]	[shared:クエスト]が必要な人はいますか
+Anyone need [shared:the daily]	[shared:デイリー]が必要な人はいますか
+Anyone need [shared:the weekly]	[shared:ウィークリー]が必要な人はいますか
+Anyone need [shared:the dungeon quest]	[shared:ダンジョンクエスト]が必要な人はいますか
+Anyone need [shared:a port]	[shared:テレポート先]が必要な人はいますか
+Anyone need [shared:a repair kit]	[shared:修理キット]が必要な人はいますか
+Anyone need [shared:a break]	[shared:休憩]が必要な人はいますか
+Anyone need [shared:a hand]	[shared:手伝い]が必要な人はいますか
+# One player gives a reason and requests an explanation.
+[intro:first time here], [brief:can someone explain the mechs before we pull]	[intro:ここは初めてです]。[brief:戦闘を始める前に誰かギミックを説明してもらえますか]
+[intro:I'm new here], [brief:can someone explain the fight]	[intro:ここは初めてです]。[brief:誰か戦い方を説明してもらえますか]
+[intro:I'm new to tanking], [brief:can someone explain the mechanics]	[intro:タンクはまだ不慣れです]。[brief:誰かギミックを説明してもらえますか]
+[intro:this is my first trial], [brief:can someone explain the last boss]	[intro:試練は初めてです]。[brief:誰かラスボスの攻略法を説明してもらえますか]
+[intro:haven't done this in a while], [brief:can someone remind me what to do]	[intro:ここは久しぶりです]。[brief:誰かやることをもう一度教えてもらえますか]
+# Offers and declines in everyday chat.
+[opening:thanks for the invite] but [update:I'm about to log off]	[opening:招待ありがとう]。でも[update:もうすぐログアウトします]
+[opening:thanks for asking] but [update:I have to leave soon]	[opening:誘ってくれてありがとう]。でも[update:もうすぐ抜けないといけません]
+[opening:thanks for thinking of me] but [update:I have work tomorrow]	[opening:声をかけてくれてありがとう]。でも[update:明日は仕事です]
+[opening:I'd love to join] but [update:I'm already in a group]	[opening:ぜひ参加したいです]。でも[update:もうグループに入っています]
+[opening:I'd love to help] but [update:I don't have time tonight]	[opening:ぜひ手伝いたいです]。でも[update:今夜は時間がありません]
+# Conditions scope over both steps.
+[retry:if we wipe again], [nextstep:let's take a short break and regroup]	[retry:また全滅したら]、[nextstep:少し休憩してから集合しましょう]
+[retry:if this doesn't work], [nextstep:let's take a break and try again]	[retry:これでうまくいかなければ]、[nextstep:休憩してからもう一度挑戦しましょう]
+[retry:if we run out of time], [nextstep:let's call it a night]	[retry:時間がなくなったら]、[nextstep:今夜はここまでにしましょう]
+[retry:after this run], [nextstep:let's take a short break and try a different strategy]	[retry:この周回が終わったら]、[nextstep:少し休憩して別の作戦を試しましょう]
+[retry:once everyone is back], [nextstep:let's try a different strategy]	[retry:みんなが戻ったら]、[nextstep:別の作戦を試しましょう]
+# Check back after an interruption.
+[catchup:sorry I missed your message], [checkin:still need a hand]	[catchup:ごめん、メッセージに気づきませんでした]。[checkin:まだ手伝いが必要ですか]
+[catchup:my bad, didn't see your message], [checkin:still need help]	[catchup:ごめん、メッセージに気づきませんでした]。[checkin:まだ手伝いが必要ですか]
+[catchup:sry just saw this], [checkin:you still there]	[catchup:ごめん、今気づきました]。[checkin:まだいますか]
+[catchup:sorry I was afk], [checkin:still looking]	[catchup:ごめん、離席していました]。[checkin:まだ探していますか]
+[catchup:sorry for the late reply], [checkin:still need one]	[catchup:返事が遅れてごめん]。[checkin:まだあと1人必要ですか]
+# Interruptions and short time estimates.
+[delay:sry dc], [backsoon:loading back in]	[delay:ごめん、回線が落ちて][backsoon:再ログイン中です]
+[delay:sorry I crashed], [backsoon:logging back in]	[delay:ごめん、ゲームが落ちて][backsoon:再ログイン中です]
+[delay:game crashed], [backsoon:trying to get back in]	[delay:ゲームが落ちて][backsoon:戻ろうとしています]
+[delay:sorry got disconnected], [backsoon:stuck on loading screen]	[delay:ごめん、回線が落ちて][backsoon:ロード画面から進めません]
+# Short social acknowledgments.
+[pace:no rush], [encouragement:take your time]	[pace:急がなくていいので]、[encouragement:ゆっくりどうぞ]
+[pace:no hurry], [encouragement:don't worry about it]	[pace:急がなくていいので]、[encouragement:気にしないでください]
+[pace:we've got time], [encouragement:take as long as you need]	[pace:時間はあるので]、[encouragement:必要なだけ時間をかけてください]
+# Greetings and next plans.
+[recap:had a great time tonight], [later:let's do it again]	[recap:今夜は楽しかったです]。[later:またやりましょう]
+[recap:that was a lot of fun], [later:see you next time]	[recap:すごく楽しかったです]。[later:また今度]
+[recap:sorry I can't make it], [later:maybe next time]	[recap:行けなくてごめん]。[later:また今度ぜひ]
+[recap:would love to but I can't tonight], [later:maybe tomorrow]	[recap:行きたいけど今夜は無理です]。[later:明日なら行けるかもしれません]
+# Time and role in an offer of help.
+Let me know if you need [backup:a healer] tomorrow	明日[backup:ヒーラー]が必要なら教えてください
+Let me know if you need [backup:a tank] tomorrow	明日[backup:タンク]が必要なら教えてください
+Let me know if you need [backup:a dps] tomorrow	明日[backup:DPS]が必要なら教えてください
+Let me know if you need [backup:another dd] tomorrow	明日[backup:もう1人DPS]が必要なら教えてください
+Let me know if you need [backup:help] tomorrow	明日[backup:手伝い]が必要なら教えてください
+Let me know if you need [backup:a hand] tomorrow	明日[backup:手伝い]が必要なら教えてください
+Let me know if you need [backup:one more] tomorrow	明日[backup:あと1人]が必要なら教えてください
+# The receiver should mail the item or arrange a meeting.
+[tradeterm:mail cod pls], [tradecall:msg me]	[tradeterm:代金引換で送ってください]。[tradecall:ささやいてください]
+[tradeterm:cod accepted], [tradecall:pst me]	[tradeterm:代金引換でも大丈夫です]。[tradecall:ささやいてください]
+[tradeterm:meet in person], [tradecall:send me an offer]	[tradeterm:直接取引でお願いします]。[tradecall:希望価格をささやいてください]
+[tradeterm:open to offers], [tradecall:dm if interested]	[tradeterm:価格相談可]。[tradecall:興味があればささやいてください]
+[tradeterm:will negotiate], [tradecall:pm with offer]	[tradeterm:価格相談可]。[tradecall:希望価格をささやいてください]
+[tradeterm:not negotiable], [tradecall:whisp me]	[tradeterm:値下げ不可]。[tradecall:ささやいてください]
+# Differentiate fees, minimum sales and optional donations.
+[guildrule:no dues or quotas], [guildcontact:pm me for info]	[guildrule:会費もノルマもありません]。[guildcontact:詳しくはささやいてください]
+[guildrule:no dues or fees], [guildcontact:pst for details]	[guildrule:会費なし]。[guildcontact:詳しくはささやいてください]
+[guildrule:no sales minimum], [guildcontact:msg for invite]	[guildrule:売上ノルマなし]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:no sales requirements], [guildcontact:dm for invite]	[guildrule:売上ノルマなし]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:donations welcome], [guildcontact:apply in guild finder]	[guildrule:寄付歓迎]。[guildcontact:ギルド検索から申請してください]
+[guildrule:donations optional], [guildcontact:pm me for info]	[guildrule:寄付は任意です]。[guildcontact:詳しくはささやいてください]
+[guildrule:no mandatory donations], [guildcontact:pst for details]	[guildrule:寄付の義務はありません]。[guildcontact:詳しくはささやいてください]
+[guildrule:no weekly minimum], [guildcontact:msg for invite]	[guildrule:週間ノルマなし]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:18+ only], [guildcontact:dm for invite]	[guildrule:18歳以上限定です]。[guildcontact:招待希望の方はささやいてください]
+[guildrule:all skill levels welcome], [guildcontact:apply in guild finder]	[guildrule:経験不問です]。[guildcontact:ギルド検索から申請してください]
+# A flexible player is offering both roles, not asking for two people.
+[roleoffer:I can tank or heal] but [experience:I'm new to vet trials]	[roleoffer:タンクもヒーラーもできます]が、[experience:ベテラン試練は初心者です]
+[roleoffer:I can heal or dps] but [experience:I'm still learning]	[roleoffer:ヒーラーもDPSもできます]が、[experience:まだ練習中です]
+[roleoffer:I can tank or dps] but [experience:I'm new to trials]	[roleoffer:タンクもDPSもできます]が、[experience:試練は初心者です]
+[roleoffer:I can fill any role] but [experience:I don't know the mechs]	[roleoffer:どのロールでもできます]が、[experience:ギミックは分かりません]
+[roleoffer:I can swap to heals] but [experience:I need a few minutes]	[roleoffer:ヒーラーに代われます]が、[experience:少し時間をください]
+# Status of a late or disconnected party member.
+[interruption:healer dc'd], [hold:wait for them]	[interruption:ヒーラーが回線落ちしました]。[hold:その人を待ってください]
+[interruption:tank dc'd], [hold:hold up until they're back]	[interruption:タンクが回線落ちしました]。[hold:戻るまで待ってください]
+[interruption:one of us is still loading], [hold:please wait]	[interruption:まだロード中の人がいます]。[hold:待ってください]
+[interruption:our healer crashed], [hold:don't pull yet]	[interruption:ヒーラーのゲームが落ちました]。[hold:まだ戦闘を始めないでください]
+[interruption:our tank crashed], [hold:give them a minute]	[interruption:タンクのゲームが落ちました]。[hold:少し待ってあげてください]
+# Protect shared equipment from accidental deconstruction.
+If you don't need [drop:the necklace], could you trade it to me instead of deconstructing it	[drop:そのネックレス]が不要なら、分解せずに私に譲ってもらえますか
+If you don't need [drop:the ring], could you trade it to me instead of deconstructing it	[drop:その指輪]が不要なら、分解せずに私に譲ってもらえますか
+If you don't need [drop:the dagger], could you trade it to me instead of deconstructing it	[drop:その短剣]が不要なら、分解せずに私に譲ってもらえますか
+If you don't need [drop:the staff], could you trade it to me instead of deconstructing it	[drop:その杖]が不要なら、分解せずに私に譲ってもらえますか
+If you don't need [drop:the bow], could you trade it to me instead of deconstructing it	[drop:その弓]が不要なら、分解せずに私に譲ってもらえますか
+If you don't need [drop:the shield], could you trade it to me instead of deconstructing it	[drop:その盾]が不要なら、分解せずに私に譲ってもらえますか
+If you don't need [drop:the chest piece], could you trade it to me instead of deconstructing it	[drop:その胴装備]が不要なら、分解せずに私に譲ってもらえますか
+If you don't need [drop:that weapon], could you trade it to me instead of deconstructing it	[drop:その武器]が不要なら、分解せずに私に譲ってもらえますか
+# Wait and check on party readiness.
+Can you wait until [waitfor:we're ready]	[waitfor:こちらの準備ができる]まで待ってもらえますか
+Can you wait until [waitfor:the group is ready]	[waitfor:グループの準備ができる]まで待ってもらえますか
+Can you wait until [waitfor:everyone is inside]	[waitfor:全員が中に入る]まで待ってもらえますか
+Can you wait until [waitfor:everyone has the quest]	[waitfor:全員がクエストを受ける]まで待ってもらえますか
+# First visits and slower runs.
+[visit:it's my first time here] and [progress:I'm watching the cutscene]	[visit:ここは初めてで]、[progress:ムービーを見ています]
+[visit:I'm new to this dungeon] and [progress:I'm doing the quest]	[visit:このダンジョンは初めてで]、[progress:クエストを進めています]
+[visit:I'm on a new character] and [progress:I need the quest]	[visit:新しいキャラで]、[progress:クエストが必要です]
+# Reasons for missing chat.
+[catchup:sorry I missed your message earlier], [away:I was in a trial]	[catchup:さっきはメッセージに気づかなくてごめん]。[away:試練中でした]
+[catchup:sorry for the late reply], [away:I was afk]	[catchup:返事が遅れてごめん]。[away:離席していました]
+[catchup:sorry I didn't reply sooner], [away:I was in a dungeon]	[catchup:すぐに返事できなくてごめん]。[away:ダンジョンにいました]
+# A social opener followed by a response.
+[opening:thanks for the offer] but [update:I can't make it tonight]	[opening:申し出てくれてありがとう]。でも[update:今夜は行けません]
+[opening:thanks for checking] but [update:I'm all set]	[opening:確認してくれてありがとう]。でも[update:もう大丈夫です]
+[opening:thanks for letting me know] but [update:I already found a group]	[opening:知らせてくれてありがとう]。でも[update:もうグループが見つかりました]
+[opening:thanks for inviting me] but [update:I'm about to head out]	[opening:誘ってくれてありがとう]。でも[update:もうすぐ出かけます]
+# Flexible plans.
+No worries if [unlikely:you can't make it tonight], [reschedule:we can always try again later]	[unlikely:今夜来られなくても]気にしないで。[reschedule:あとでまた挑戦できます]
+No worries if [unlikely:you can't join], [reschedule:we can do it tomorrow]	[unlikely:参加できなくても]気にしないで。[reschedule:明日でも大丈夫です]
+No worries if [unlikely:we run out of time], [reschedule:we can always try again tomorrow]	[unlikely:時間切れになっても]気にしないで。[reschedule:明日また挑戦できます]
+No worries if [unlikely:you're busy], [reschedule:we can wait]	[unlikely:忙しくても]気にしないで。[reschedule:待てます]
+# One more then leave.
+[limit:I can stay for one more run], then [departure:I have to log off]	[limit:あと1周だけ残れます]。その後は[departure:ログアウトしないといけません]
+[limit:I can do one more], then [departure:I have to go]	[limit:あと1回なら行けます]。その後は[departure:抜けないといけません]
+[limit:I have time for one more dungeon], then [departure:I need to leave]	[limit:あと1回ならダンジョンに行けます]。その後は[departure:抜けないといけません]
+# Moving at a group's pace.
+Can we [paceask:slow down a bit]	[paceask:少しペースを落として]もらえますか
+Can we [paceask:wait for the others]	[paceask:ほかの人を待って]もらえますか
+Can we [paceask:stop for a second]	[paceask:ちょっと止まって]もらえますか
+Can we [paceask:take a quick break]	[paceask:少し休憩を取って]もらえますか
+# Negotiation. The price and the counteroffer are independent exact gold values.
+[bid:Would you take] [gold:64k] [basis:for both]	[basis:両方合わせて][gold:64,000ゴールド][bid:で譲ってもらえますか]
+[bid:Would you accept] [gold:800g] [basis:each]	[basis:1個][gold:800ゴールド][bid:で譲ってもらえますか]
+[bid:Will you take] [gold:2.25m] [basis:for all]	[basis:全部まとめて][gold:2,250,000ゴールド][bid:で譲ってもらえますか]
+[bid:Can you take] [gold:30k] [basis:for the lot]	[basis:全部まとめて][gold:30,000ゴールド][bid:で譲ってもらえますか]
+[bid:Can you do] [gold:11k] [basis:ea]	[basis:1個][gold:11,000ゴールド][bid:にしてもらえますか]
+[bid:Could you do] [gold:24.8k] [basis:per stack]	[basis:1スタック][gold:24,800ゴールド][bid:にしてもらえますか]
+[bid:Would you do] [gold:115k] [basis:for all three]	[basis:3個まとめて][gold:115,000ゴールド][bid:にしてもらえますか]
+[bid:How about] [gold:8,500 gold] [basis:for the pair]	[basis:両方合わせて][gold:8,500ゴールド][bid:でどうですか]
+[bid:I can offer] [gold:900k] [basis:for everything]	[basis:全部まとめて][gold:900,000ゴールド][bid:出せます]
+[bid:I'll give you] [gold:100k] [basis:for the stack]	[basis:1スタック][gold:100,000ゴールド][bid:出します]
+[bid:I can do] [gold:4k] [basis:a piece]	[basis:1個][gold:4,000ゴールド][bid:なら大丈夫です]
+[bid:Would you be willing to take] [gold:123k] [basis:for the whole stack]	[basis:1スタック][gold:123,000ゴールド][bid:で譲ってもらえますか]
+[bid:Will you accept] [gold:99k]	[gold:99,000ゴールド][bid:で譲ってもらえますか]
+[bid:Can you go down to] [gold:1.2m]	[gold:1,200,000ゴールド][bid:まで下げてもらえますか]
+[bid:Would you go down to] [gold:100k]	[gold:100,000ゴールド][bid:まで下げてもらえますか]
+[bid:Could you drop it to] [gold:20k]	[gold:20,000ゴールド][bid:まで下げてもらえますか]
+[bid:Would you settle for] [gold:41k]	[gold:41,000ゴールド][bid:で手を打ってもらえますか]
+[bid:I'll offer] [gold:81k]	[gold:81,000ゴールド][bid:出します]
+[bid:I can pay] [gold:130k]	[gold:130,000ゴールド][bid:払えます]
+[bid:I'll pay] [gold:66k]	[gold:66,000ゴールド][bid:払います]
+[bid:I can sell it for] [gold:44k]	[gold:44,000ゴールド][bid:で売れます]
+[bid:I'll sell it for] [gold:44k]	[gold:44,000ゴールド][bid:で売ります]
+[bid:I'll take it for] [gold:7k]	[gold:7,000ゴールド][bid:で買います]
+[bound:I won't go below] [gold:425k]	[gold:425,000ゴールド][bound:より安くは売れません]
+[bound:I can't go lower than] [gold:590k]	[gold:590,000ゴールド][bound:より安くは売れません]
+[bound:I won't take less than] [gold:1m]	[gold:1,000,000ゴールド][bound:未満では売りません]
+[bound:I can go as low as] [gold:11.5k]	[gold:11,500ゴールド][bound:まで値下げできます]
+[bound:The lowest I can do is] [gold:32k]	[gold:32,000ゴールド][bound:が限度です]
+[bound:I can't go higher than] [gold:750k]	[gold:750,000ゴールド][bound:より多くは払えません]
+[bound:I can't pay more than] [gold:22k]	[gold:22,000ゴールド][bound:より多くは払えません]
+[bound:I won't go over] [gold:185k]	[gold:185,000ゴールド][bound:より多くは出しません]
+[bound:My budget is] [gold:180k]	[gold:180,000ゴールド][bound:が予算です]
+[bound:All I have is] [gold:12k]	[gold:12,000ゴールド][bound:しか持っていません]
+[bound:I only have] [gold:62k]	[gold:62,000ゴールド][bound:しか持っていません]
+[bound:Best I can do is] [gold:800k]	[gold:800,000ゴールド][bound:が限度です]
+[gold:60k] [priceend:is my lowest]	[gold:60,000ゴールド][priceend:が最低価格です]
+[gold:45k] [priceend:is my max]	[gold:45,000ゴールド][priceend:までなら出せます]
+[gold:170k] [priceend:is my final offer]	[gold:170,000ゴールド][priceend:が最終提示額です]
+[gold:144k] [priceend:firm]	[gold:144,000ゴールド][priceend:で値下げ不可です]
+[gold:340k] [priceend:obo]	[gold:340,000ゴールド][priceend:希望、価格交渉可です]
+How about [gold:11k] [basis:each] or [counter:20k] [bundle:for both]	[basis:1個][gold:11,000ゴールド]、[bundle:両方合わせて]なら[counter:20,000ゴールド]でどうですか
+How about [gold:10k] [basis:ea] or [counter:28k] [bundle:for all three]	[basis:1個][gold:10,000ゴールド]、[bundle:3個まとめて]なら[counter:28,000ゴールド]でどうですか
+[gold:8k] [basis:ea] or [counter:21k] [bundle:for the lot]	[basis:1個][gold:8,000ゴールド]、[bundle:全部まとめて]なら[counter:21,000ゴールド]です
+[gold:1m] [basis:per stack] or [counter:1.8m] [bundle:for both]	[basis:1スタック][gold:1,000,000ゴールド]、[bundle:両方合わせて]なら[counter:1,800,000ゴールド]です
+Is [gold:50k] [totalfor:for both] or each	[gold:50,000ゴールド]は[totalfor:両方合わせた]値段ですか、それとも1個あたりですか
+Is [gold:4k] [totalfor:for all] or each	[gold:4,000ゴールド]は[totalfor:全部まとめた]値段ですか、それとも1個あたりですか
+I'll take [purchase:both] for [gold:50k]	[purchase:両方合わせて][gold:50,000ゴールド]で買います
+I'll take [purchase:all three] for [gold:920k]	[purchase:3個まとめて][gold:920,000ゴールド]で買います
+I'll take [purchase:the lot] for [gold:1.5m]	[purchase:全部まとめて][gold:1,500,000ゴールド]で買います
+[cut:Can you knock] [pct:5]% off	[pct:5]%[cut:値引きしてもらえますか]
+[cut:Could you take] [pct:20]% off	[pct:20]%[cut:値引きしてもらえますか]
+[cut:Can you take] [pct:10]% off	[pct:10]%[cut:値引きしてもらえますか]
+[cut:Could you knock] [pct:12]% off	[pct:12]%[cut:値引きしてもらえますか]
+[cut:I can knock] [pct:8]% off	[pct:8]%[cut:値引きできます]
+[cut:I'll take] [pct:7]% off	[pct:7]%[cut:値引きします]
+[cut:I'll knock] [gold:5k] off	[gold:5,000ゴールド][cut:値引きします]
+[cut:I can take] [gold:22k] off	[gold:22,000ゴールド][cut:値引きできます]
+# Conditions and reusable conclusions (including cases without amounts).
+If [term:I pick them up now], [dealreply:can you lower the price]	[term:今すぐ取りに行く]なら、[dealreply:値下げしてもらえますか]
+If [term:I pick it up now], [dealreply:is the price negotiable]	[term:今すぐ取りに行く]なら、[dealreply:価格交渉はできますか]
+If [term:you pick it up now], [dealreply:I can give you a discount]	[term:今すぐ取りに来る]なら、[dealreply:値引きできます]
+If [term:you buy both], [dealreply:I'll cover the COD fee]	[term:両方買う]なら、[dealreply:代金引換の手数料はこちらで負担します]
+If [term:I buy both], [dealreply:can you give me a discount]	[term:両方買う]なら、[dealreply:値引きしてもらえますか]
+If [term:I buy the whole stack], [dealreply:any discount]	[term:1スタック丸ごと買う]なら、[dealreply:値引きはありますか]
+If [term:you buy the whole stack], [dealreply:I'll cover the fee]	[term:1スタック丸ごと買う]なら、[dealreply:手数料はこちらで負担します]
+If [term:you cover the COD fee], [dealreply:we have a deal]	[term:代金引換の手数料をそちらが負担する]なら、[dealreply:それで取引成立です]
+If [term:you pay the COD fee], [dealreply:I'll take it]	[term:代金引換の手数料をそちらが負担する]なら、[dealreply:買います]
+If [term:I cover the COD fee], [dealreply:would you take that]	[term:代金引換の手数料をこちらが負担する]なら、[dealreply:その金額で譲ってもらえますか]
+If [term:I pay the fee], [dealreply:can we meet halfway]	[term:手数料をこちらが負担する]なら、[dealreply:間を取った金額でどうですか]
+If [term:you cover the fee], [dealreply:I can mail it]	[term:手数料をそちらが負担する]なら、[dealreply:メールで送れます]
+If [term:you're still selling], [dealreply:I'm interested]	[term:まだ売っている]なら、[dealreply:興味があります]
+If [term:you're still buying], [dealreply:I still have both]	[term:まだ買い取り希望]なら、[dealreply:まだ両方あります]
+If [term:it's still available], [dealreply:I'll take both]	[term:まだ在庫がある]なら、[dealreply:両方買います]
+If [term:you take the lot], [dealreply:that's my lowest]	[term:全部まとめて引き取る]なら、[dealreply:これが最低価格です]
+If [term:we trade in person], [dealreply:that's my final offer]	[term:直接取引する]なら、[dealreply:これが最終提示額です]
+If [term:we meet in person], [dealreply:I can pay now]	[term:直接会う]なら、[dealreply:今すぐ払えます]
+If [term:you can wait], [dealreply:I'll buy it]	[term:待ってもらえる]なら、[dealreply:買います]
+If [term:you can deliver], [dealreply:deal]	[term:届けてもらえる]なら、[dealreply:それでお願いします]
+[dealreply:Price is firm] unless [term:you buy in bulk]	[term:まとめ買いする]場合を除き、[dealreply:値下げはできません]
+[dealreply:No discounts] unless [term:you buy all of them]	[term:全部買う]場合を除き、[dealreply:値引きはありません]
+[reserve:Can you hold it for me] until [pickup:tomorrow]	[pickup:明日]まで[reserve:取り置きしてもらえますか]
+[reserve:Could you hold it] until [pickup:I get off work]	[pickup:仕事が終わる]まで[reserve:取り置きしてもらえますか]
+[reserve:Can you hold it] until [pickup:tonight]	[pickup:今夜]まで[reserve:取り置きしてもらえますか]
+[reserve:I'll hold it for you] until [pickup:you get back]	[pickup:そちらが戻る]まで[reserve:取り置きします]
+[reserve:I can hold it] until [pickup:reset]	[pickup:リセット]まで[reserve:取り置きできます]
+[reserve:Could you hold it for me] until [pickup:I'm back online]	[pickup:またログインする]まで[reserve:取り置きしてもらえますか]
+# Unless / even if / as long as, consequences and alternatives.
+Unless [exception:everyone agrees], [outcome:let's wait for the healer]	[exception:全員の同意がない限り]、[outcome:ヒーラーを待ちましょう]
+Unless [exception:we're out of time], [outcome:let's not skip the last boss]	[exception:時間切れにならない限り]、[outcome:ラスボスは飛ばさないようにしましょう]
+Unless [exception:someone objects], [outcome:let's keep going]	[exception:反対する人がいない限り]、[outcome:続けましょう]
+Unless [exception:someone else needs it], [outcome:I'll take it]	[exception:ほかに必要な人がいなければ]、[outcome:もらいます]
+Unless [exception:you need me], [outcome:I'll log off]	[exception:私に用がなければ]、[outcome:ログアウトします]
+Unless [exception:you've already done it], [outcome:we can try normal instead]	[exception:もう終わっている場合を除き]、[outcome:代わりにノーマルに挑戦できます]
+Even if [concession:we wipe], [outcome:I'll stay for one more run]	[concession:全滅しても]、[outcome:あと1周残ります]
+Even if [concession:we wipe again], [outcome:let's try one more time]	[concession:また全滅しても]、[outcome:もう一度挑戦しましょう]
+Even if [concession:the tank is ready], [outcome:please wait for me]	[concession:タンクの準備ができていても]、[outcome:私を待ってください]
+Even if [concession:the healer is ready], [outcome:don't start yet]	[concession:ヒーラーの準備ができていても]、[outcome:まだ始めないでください]
+Even if [concession:you're new], [outcome:you can join us]	[concession:初めてでも]、[outcome:参加できます]
+Even if [concession:we don't clear], [outcome:I'm happy to help]	[concession:クリアできなくても]、[outcome:喜んで手伝います]
+[outcome:I can switch] as long as [groupterm:you can wait]	[groupterm:待ってもらえる]なら、[outcome:私が代われます]
+[outcome:I'm happy to swap] as long as [groupterm:we don't skip the quest]	[groupterm:クエストを飛ばさない]なら、[outcome:私が代わります]
+[outcome:I'll stay] as long as [groupterm:we do the quest]	[groupterm:クエストをやる]なら、[outcome:残ります]
+[outcome:I can heal] as long as [groupterm:someone else can tank]	[groupterm:ほかの人がタンクを出せる]なら、[outcome:ヒーラーを出せます]
+[outcome:I can tank] as long as [groupterm:someone else can heal]	[groupterm:ほかの人がヒーラーを出せる]なら、[outcome:タンクを出せます]
+[outcome:I'll swap] as long as [groupterm:we have time]	[groupterm:時間がある]なら、[outcome:私が代わります]
+[outcome:I'll switch] as long as [groupterm:we wait for everyone]	[groupterm:全員を待つ]なら、[outcome:私が代わります]
+Only [positive:pull] if [readiness:everyone is ready]	[readiness:全員の準備ができている]場合だけ、[positive:戦闘を始めてください]
+Only [positive:start] if [readiness:the healer is here]	[readiness:ヒーラーがいる]場合だけ、[positive:始めてください]
+Only [positive:go in] if [readiness:the tank is ready]	[readiness:タンクの準備ができている]場合だけ、[positive:中に入ってください]
+Only [positive:pull the boss] if [readiness:the healer is ready]	[readiness:ヒーラーの準備ができている]場合だけ、[positive:ボス戦を始めてください]
+Only [positive:open the door] if [readiness:everyone is inside]	[readiness:全員が中に入っている]場合だけ、[positive:扉を開けてください]
+Only [positive:skip] if [readiness:everyone agrees]	[readiness:全員が同意している]場合だけ、[positive:飛ばしてください]
+Only [positive:leave] if [readiness:everyone is here]	[readiness:全員が揃っている]場合だけ、[positive:抜けてください]
+Only [positive:pull] if [readiness:the tank is here]	[readiness:タンクがいる]場合だけ、[positive:戦闘を始めてください]
+# A missed opportunity, reassurance and thanks.
+[regret:I would've joined] if I'd known [news:you needed a healer]	[news:ヒーラーが必要だ]と知っていたら[regret:参加したのに]
+[regret:I would have helped] if I'd known [news:you were still looking]	[news:まだ募集している]と知っていたら[regret:手伝ったのに]
+[regret:I would've stayed] if I'd known [news:you needed me]	[news:私が必要だ]と知っていたら[regret:残ったのに]
+[regret:I would have joined] if I'd known [news:there was room]	[news:空きがある]と知っていたら[regret:参加したのに]
+[regret:I would've helped] if I'd known [news:you needed a tank]	[news:タンクが必要だ]と知っていたら[regret:手伝ったのに]
+[reassure:No pressure] if [availability:you can't make it]	[availability:来られなければ][reassure:無理しなくて大丈夫です]
+[reassure:I can always ask someone else] if [availability:you're busy]	[availability:忙しければ][reassure:ほかの人にも頼めます]
+[reassure:No worries] if [availability:you're short on time]	[availability:時間がなければ][reassure:気にしないでください]
+[reassure:We can do it later] if [availability:you don't have time]	[availability:時間がなければ][reassure:あとでも大丈夫です]
+[grateful:Thank you for staying] even though [hardship:we kept wiping]	[hardship:何度も全滅した]のに[grateful:残ってくれてありがとう]
+[grateful:Thanks for helping] even though [hardship:the group kept wiping]	[hardship:何度も全滅した]のに[grateful:手伝ってくれてありがとう]
+[grateful:Thanks for sticking around] even though [hardship:it took so long]	[hardship:とても時間がかかった]のに[grateful:最後まで付き合ってくれてありがとう]
+[grateful:Thanks for waiting] even though [hardship:you were busy]	[hardship:忙しかった]のに[grateful:待ってくれてありがとう]
+[grateful:Thanks for staying], [feeling:it really meant a lot]	[grateful:残ってくれてありがとう]。[feeling:本当にうれしかったです]
+[grateful:Thank you for helping], [feeling:I really appreciate it]	[grateful:手伝ってくれてありがとう]。[feeling:本当に感謝しています]
+I'd rather not [reluctant:pay dues] until [milestone:I make my first sale]	[milestone:初めて商品が売れる]までは[reluctant:会費を払わずに済むと助かります]
+I'd rather not [reluctant:pay a fee] until [milestone:I get my first sale]	[milestone:初めて商品が売れる]までは[reluctant:手数料を払わずに済むと助かります]
+I'd rather not [reluctant:leave] until [milestone:everyone is done]	[milestone:全員が終わる]までは[reluctant:できれば残っていたいです]
+# Comparing two prices; never substitute a discount for a new total.
+[bid:Would you take] [gold:25k] instead of [counter:30k]	[counter:30,000ゴールド]のところを[gold:25,000ゴールド][bid:で譲ってもらえますか]
+[bid:Can you do] [gold:1.1m] instead of [counter:1.2m]	[counter:1,200,000ゴールド]のところを[gold:1,100,000ゴールド][bid:にしてもらえますか]
+I can do [gold:9k] [basis:each] instead of [counter:10k]	[basis:1個][counter:10,000ゴールド]のところを[gold:9,000ゴールド]にできます
+I can do [gold:400k] [basis:for the lot] instead of [counter:450k]	[basis:全部まとめて][counter:450,000ゴールド]のところを[gold:400,000ゴールド]にできます
+[reprice:I can drop it] from [gold:175k] to [counter:150k]	[gold:175,000ゴールド]から[counter:150,000ゴールド][reprice:に値下げできます]
+[reprice:Could you lower it] from [gold:72k] to [counter:60k]	[gold:72,000ゴールド]から[counter:60,000ゴールド][reprice:に値下げしてもらえますか]
+[reprice:I'll lower it] from [gold:25k] to [counter:20k]	[gold:25,000ゴールド]から[counter:20,000ゴールド][reprice:に値下げします]
+[reprice:Can you drop it] from [gold:28k] to [counter:25k]	[gold:28,000ゴールド]から[counter:25,000ゴールド][reprice:に値下げしてもらえますか]
+[midpoint:Can we split the difference and do] [gold:322k]	間を取って[gold:322,000ゴールド][midpoint:でどうですか]
+[midpoint:Let's meet halfway at] [gold:320k]	間を取って[gold:320,000ゴールド][midpoint:にしましょう]
+[midpoint:Let's split the difference at] [gold:14k]	間を取って[gold:14,000ゴールド][midpoint:にしましょう]
+[midpoint:Can we meet halfway at] [gold:430k]	間を取って[gold:430,000ゴールド][midpoint:でどうですか]
+I'll pay [gold:10k] [basis:each], but no more than [counter:50k] total	[basis:1個][gold:10,000ゴールド]払いますが、合計で[counter:50,000ゴールド]までです
+I'll pay [gold:15k] [basis:per stack], but no more than [counter:120k] total	[basis:1スタック][gold:15,000ゴールド]払いますが、合計で[counter:120,000ゴールド]までです
+It's [gold:5k] [basis:each]	[basis:1個][gold:5,000ゴールド]です
+It's [gold:12k] [basis:for the lot]	[basis:全部まとめて][gold:12,000ゴールド]です
+[cut:Would you take] [pct:15]% off	[pct:15]%[cut:値引きしてもらえますか]
+[cut:Would you knock] [pct:4]% off	[pct:4]%[cut:値引きしてもらえますか]
+[cut:Can you shave] [gold:30k] off	[gold:30,000ゴールド][cut:値引きしてもらえますか]
+[bid:Can you come down to] [gold:8k]	[gold:8,000ゴールド][bid:まで下げてもらえますか]
+[bid:Would you be able to do] [gold:25k]	[gold:25,000ゴールド][bid:にしてもらえますか]
+[bound:Can't go below] [gold:110k]	[gold:110,000ゴールド][bound:より安くは売れません]
+[bound:I can't go below] [gold:400k]	[gold:400,000ゴールド][bound:より安くは売れません]
+[bound:I won't pay more than] [gold:23k]	[gold:23,000ゴールド][bound:より多くは出しません]
+[bound:The most I can offer is] [gold:1m]	[gold:1,000,000ゴールド][bound:までなら出せます]
+If [term:you take them all], [dealreply:I can go lower]	[term:全部まとめて引き取る]なら、[dealreply:もう少し値下げできます]
+If [term:I pay the COD fee], [dealreply:will you take that]	[term:代金引換の手数料をこちらが負担する]なら、[dealreply:その金額で譲ってもらえますか]
+If [term:you take both], [dealreply:I can't go any lower]	[term:両方引き取る]なら、[dealreply:これ以上は値下げできません]
+If [term:you only want one], [dealreply:can't go any lower]	[term:1個だけ欲しい]なら、[dealreply:これ以上は値下げできません]
+If [term:you can't go lower], [dealreply:I'll pass]	[term:これ以上値下げできない]なら、[dealreply:今回は見送ります]
+If [term:you can lower the price], [dealreply:I'll buy them now]	[term:値下げできる]なら、[dealreply:今すぐ買います]
+If [term:you can do that], [dealreply:I'll buy it now]	[term:その条件でよい]なら、[dealreply:今すぐ買います]
+If [term:you pay the fee], [dealreply:I can send it COD]	[term:手数料をそちらが負担する]なら、[dealreply:代金引換で送れます]
+If [term:you can pick it up], [dealreply:the price is negotiable]	[term:取りに来られる]なら、[dealreply:価格交渉は可能です]
+Even if [concession:we're running late], [outcome:let's switch to normal]	[concession:予定より遅れていても]、[outcome:ノーマルに切り替えましょう]
+Even if [concession:we're short on time], [outcome:I'll stay on DPS]	[concession:時間が足りなくても]、[outcome:DPSのままでいきます]
+If I'd known [news:you needed help], [regret:I would've stayed]	[news:手伝いが必要だ]と知っていたら[regret:残ったのに]
+If I'd known [news:you were coming], [regret:I would've waited]	[news:来る]と知っていたら[regret:待っていたのに]
+[reassure:We can reschedule] if [availability:you can't make it tonight]	[availability:今夜来られなければ][reassure:日程は変更できます]
+[reassure:We can wait] if [availability:you're running late]	[availability:遅れそうなら][reassure:待てます]
+# Informal counteroffers and replies. Quantity is supplied by the offer, never inferred from "them".
+[bid:Any chance you'd take] [gold:115k]	[gold:115,000ゴールド][bid:で譲ってもらえませんか]
+[bid:Any chance you could do] [gold:13k]	[gold:13,000ゴールド][bid:にしてもらえませんか]
+[bid:Would you consider] [gold:250k]	[gold:250,000ゴールド][bid:ではどうでしょうか]
+[bid:Will you do] [gold:4.2m]	[gold:4,200,000ゴールド][bid:にしてもらえますか]
+[bid:Can we do] [gold:1.8k]	[gold:1,800ゴールド][bid:でどうですか]
+[bid:I'll do] [gold:500g]	[gold:500ゴールド][bid:でいいです]
+[bound:I can go down to] [gold:240k]	[gold:240,000ゴールド][bound:まで値下げできます]
+[bound:I can come down to] [gold:55k]	[gold:55,000ゴールド][bound:まで値下げできます]
+[gold:75k] [basis:for both]	[basis:両方合わせて][gold:75,000ゴールド]
+[gold:39.5k] [basis:each]	[basis:1個][gold:39,500ゴールド]
+[gold:2m] [basis:total]	[basis:合計][gold:2,000,000ゴールド]
+[gold:3k] [basis:per item]	[basis:1個][gold:3,000ゴールド]
+[gold:4k] [basis:apiece]	[basis:1個][gold:4,000ゴールド]
+[gold:40k] [basis:for all of it]	[basis:全部まとめて][gold:40,000ゴールド]
+[cut:Could you knock] [pct:8]% off the price	[pct:8]%[cut:値引きしてもらえますか]
+[cut:Can you take] [pct:5]% off the price	[pct:5]%[cut:値引きしてもらえますか]
+Can you do [pct:5]% off	[pct:5]%値引きしてもらえますか
+Can you do [pct:25]% off	[pct:25]%値引きしてもらえますか
+[reduction:Can you give me] a [pct:15]% discount	[pct:15]%[reduction:値引きしてもらえますか]
+[reduction:I can give you] a [pct:20]% discount	[pct:20]%[reduction:値引きできます]
+[reduction:Could you give me] a [pct:5]% discount	[pct:5]%[reduction:値引きしてもらえますか]
+[reduction:I'll give you] a [pct:10]% discount	[pct:10]%[reduction:値引きします]
+If [term:you cover COD], [dealreply:I'll take them all]	[term:代金引換の手数料をそちらが負担する]なら、[dealreply:全部買います]
+If [term:you can wait until tomorrow], [dealreply:I'll take them]	[term:明日まで待ってもらえる]なら、[dealreply:買います]
+If [term:I pay half now], [dealreply:could you go any lower]	[term:今半額を払う]なら、[dealreply:もう少し値下げできますか]
+If [term:I pay now], [dealreply:can you go any lower]	[term:今すぐ払う]なら、[dealreply:もう少し値下げできますか]
+If [term:you pay now], [dealreply:I'll throw in an extra one]	[term:今すぐ払う]なら、[dealreply:もう1個おまけします]
+If [term:I cover COD], [dealreply:are you interested]	[term:代金引換の手数料をこちらが負担する]なら、[dealreply:興味はありますか]
+If [term:you're willing to wait], [dealreply:I'll send it COD]	[term:待ってもらえる]なら、[dealreply:代金引換で送ります]
+[appreciation:Thanks for the offer], but [decline:I'll have to pass]	[appreciation:提案ありがとう]。でも、[decline:今回は見送ります]
+[appreciation:Thank you for the offer], but [decline:that's more than I can afford]	[appreciation:提案ありがとう]。でも、[decline:その金額は出せません]
+[appreciation:Thanks anyway], but [decline:that's too much for me]	[appreciation:とにかくありがとう]。でも、[decline:私には高すぎます]
+[appreciation:Thanks for asking], but [decline:I'm going to pass]	[appreciation:声をかけてくれてありがとう]。でも、[decline:今回は見送ります]
+# Plans can change: leave uncertainty and later confirmation explicit.
+[unsure:I'm not sure if I can make it tonight], but [confirm:I'll let you know tomorrow]	[unsure:今夜参加できるかまだ分かりません]が、[confirm:明日連絡します]
+[unsure:Not sure I can make it], but [confirm:I'll let you know after work]	[unsure:参加できるかまだ分かりません]が、[confirm:仕事が終わったら連絡します]
+[unsure:I might be late], but [confirm:I'll keep you posted]	[unsure:遅れるかもしれません]が、[confirm:また状況をお知らせします]
+[unsure:I'm not sure I can make it tonight], but [confirm:I'll let you know as soon as I can]	[unsure:今夜参加できるかまだ分かりません]が、[confirm:できるだけ早く連絡します]
+[unsure:I may have to leave early], but [confirm:I'll let you know when I'm back]	[unsure:早めに抜けるかもしれません]が、[confirm:戻ったら連絡します]
+[outcome:I don't mind waiting] as long as [groupterm:you let me know in advance]	[groupterm:事前に知らせてくれる]なら、[outcome:待っても大丈夫です]
+[outcome:That's fine] as long as [groupterm:you let me know]	[groupterm:知らせてくれる]なら、[outcome:それで大丈夫です]
+Unless [exception:everyone wants to keep going], [outcome:let's call it a night]	[exception:全員が続行を希望しない限り]、[outcome:今夜はここまでにしましょう]
+Unless [exception:anyone objects], [outcome:let's take a break]	[exception:反対する人がいない限り]、[outcome:休憩しましょう]
+# Short questions, minimum quantities and payment on collection.
+[bid:Could you take] [gold:19,300 gold] [basis:for the pair]	[basis:両方合わせて][gold:19,300ゴールド][bid:で譲ってもらえますか]
+[bid:Could you accept] [gold:13k] [basis:for both]	[basis:両方合わせて][gold:13,000ゴールド][bid:で譲ってもらえますか]
+[bid:Would you be able to take] [gold:370k] [basis:for the lot]	[basis:全部まとめて][gold:370,000ゴールド][bid:で譲ってもらえますか]
+[bid:Would you mind taking] [gold:250k] [basis:for all of them]	[basis:全部まとめて][gold:250,000ゴールド][bid:で譲ってもらえますか]
+[bid:I'll buy them for] [gold:120k] [basis:total]	[basis:合計][gold:120,000ゴールド][bid:で買います]
+[bid:I'll sell them for] [gold:52k] [basis:each]	[basis:1個][gold:52,000ゴールド][bid:で売ります]
+[bid:Could you go down to] [gold:375k]	[gold:375,000ゴールド][bid:まで下げてもらえますか]
+[bid:Would you drop it to] [gold:7k]	[gold:7,000ゴールド][bid:まで下げてもらえますか]
+[bid:Can you drop it to] [gold:560k]	[gold:560,000ゴールド][bid:まで下げてもらえますか]
+[bid:I can buy it for] [gold:18k]	[gold:18,000ゴールド][bid:で買えます]
+If [term:you accept], [dealreply:I can pick it up now]	[term:その金額でよい]なら、[dealreply:今すぐ取りに行けます]
+If [term:you can hold it], [dealreply:I can pick them up tonight]	[term:取り置きしてもらえる]なら、[dealreply:今夜取りに行けます]
+If [term:I pay in advance], [dealreply:can I get a discount]	[term:先払いする]なら、[dealreply:値引きしてもらえますか]
+If [term:I buy in bulk], [dealreply:would you give me a discount]	[term:まとめ買いする]なら、[dealreply:値引きしてもらえますか]
+If [term:you're still interested], [dealreply:I can wait until reset]	[term:まだ興味がある]なら、[dealreply:リセットまで待てます]
+If [term:you're still looking], [dealreply:I can sell you both]	[term:まだ探している]なら、[dealreply:両方売れます]
+If [term:you can do it today], [dealreply:I'll cover the postage]	[term:今日中にできる]なら、[dealreply:送料はこちらで負担します]
+If [term:I cover the fee], [dealreply:can you send it COD]	[term:手数料をこちらが負担する]なら、[dealreply:代金引換で送ってもらえますか]
+[reserve:I can wait] until [pickup:you get off work]	[pickup:そちらの仕事が終わる]まで[reserve:待てます]
+[reserve:I'll wait] until [pickup:tomorrow morning]	[pickup:明日の朝]まで[reserve:待ちます]
+[cut:Could you take] [pct:12.5]% off	[pct:12.5]%[cut:値引きしてもらえますか]
+[cut:I can knock] [pct:7.25]% off	[pct:7.25]%[cut:値引きできます]
+# Comparisons in either order, including taking a stack as a whole.
+[bid:Can you do] [gold:29k] [basis:each] or [counter:54k] [bundle:for both]	[basis:1個][gold:29,000ゴールド]、[bundle:両方合わせて]なら[counter:54,000ゴールド][bid:にしてもらえますか]
+[bid:Would you accept] [gold:18k] [basis:per stack] or [counter:60k] [bundle:for all]	[basis:1スタック][gold:18,000ゴールド]、[bundle:全部まとめて]なら[counter:60,000ゴールド][bid:で譲ってもらえますか]
+[gold:235k] [bundle:for both] or [counter:130k] [perunit:each]	[bundle:両方合わせて][gold:235,000ゴールド]、[perunit:1個]なら[counter:130,000ゴールド]です
+[gold:135k] [bundle:for the lot] or [counter:30k] [perunit:ea]	[bundle:全部まとめて][gold:135,000ゴールド]、[perunit:1個]なら[counter:30,000ゴールド]です
+[gold:115k] [bundle:for all] or [counter:19k] [perunit:per stack]	[bundle:全部まとめて][gold:115,000ゴールド]、[perunit:1スタック]なら[counter:19,000ゴールド]です
+[bound:I can only do] [gold:47k]	[gold:47,000ゴールド][bound:が限度です]
+[bound:I can only offer] [gold:12k]	[gold:12,000ゴールド][bound:しか出せません]
+[bound:The best I can do is] [gold:25k]	[gold:25,000ゴールド][bound:が限度です]
+[bound:My max is] [gold:265k]	[gold:265,000ゴールド][bound:までなら出せます]
+[outcome:We can try hard mode] only if [readiness:the tank is ready]	[readiness:タンクの準備ができている]場合に限り、[outcome:ハードモードに挑戦できます]
+[outcome:We can skip the boss] only if [readiness:everyone agrees]	[readiness:全員が同意している]場合に限り、[outcome:ボスを飛ばせます]
+[outcome:We can start] only if [readiness:everyone has the quest]	[readiness:全員がクエストを受けている]場合に限り、[outcome:始められます]
+[outcome:We can try vet] only if [readiness:everyone is ready]	[readiness:全員の準備ができている]場合に限り、[outcome:ベテランに挑戦できます]
+If [term:you can hold them], [dealreply:I'll buy both]	[term:取り置きしてもらえる]なら、[dealreply:両方買います]
+If [term:you can deliver today], [dealreply:I'll buy them both]	[term:今日届けてもらえる]なら、[dealreply:両方買います]
+If [term:you can wait until reset], [dealreply:I'll buy them all]	[term:リセットまで待ってもらえる]なら、[dealreply:全部買います]
+If [term:you can meet me halfway], [dealreply:I'll take the lot]	[term:間を取った金額にしてもらえる]なら、[dealreply:全部買います]
+If [term:you still have them], [dealreply:I'll take them both]	[term:まだ在庫がある]なら、[dealreply:両方買います]
+If [term:you still have it], [dealreply:I'll buy it today]	[term:まだ在庫がある]なら、[dealreply:今日買います]
+# Further reductions, pickup, and a counter with no unit. Keep unitless numbers unitless.
+[cut:Would you be willing to knock] another [gold:20k] off	あと[gold:20,000ゴールド][cut:値引きしてもらえますか]
+[cut:Could you knock] another [gold:4k] off	あと[gold:4,000ゴールド][cut:値引きしてもらえますか]
+[cut:Can you take] another [pct:3]% off	あと[pct:3]%[cut:値引きしてもらえますか]
+[cut:I can knock] another [pct:6]% off	あと[pct:6]%[cut:値引きできます]
+[cut:Would you be willing to take] [gold:25k] off	[gold:25,000ゴールド][cut:値引きしてもらえますか]
+[cut:Could you shave] [gold:10k] off	[gold:10,000ゴールド][cut:値引きしてもらえますか]
+If [term:I come to you], [dealreply:will you lower the price]	[term:こちらからそちらに行く]なら、[dealreply:値下げしてもらえますか]
+If [term:I pick it up], [dealreply:is there any wiggle room]	[term:取りに行く]なら、[dealreply:少し値下げできますか]
+If [term:I paid up front], [dealreply:could you give me a discount]	[term:先払い]なら、[dealreply:値引きしてもらえますか]
+If [term:I pay up front], [dealreply:would that work]	[term:先払い]なら、[dealreply:それでどうですか]
+If [term:I pay upfront], [dealreply:can you hold it for me]	[term:先払い]なら、[dealreply:取り置きしてもらえますか]
+If [term:I paid upfront], [dealreply:would you hold it]	[term:先払い]なら、[dealreply:取り置きしてもらえますか]
+[bound:Can't afford] [gold:100k]	[gold:100,000ゴールド][bound:は出せません]
+[bound:I can't afford] [gold:3m]	[gold:3,000,000ゴールド][bound:は出せません]
+Would [gold:240k] work	[gold:240,000ゴールド]でどうですか
+Would [gold:9.55k] work	[gold:9,550ゴールド]でどうですか
+Would [price:1.15] work	[price:1.15]でどうですか
+Would [price:450] work	[price:450]でどうですか
+# The right participant has to be found by the deadline.
+If we can't find [vacancy:a replacement] before [cutoff:tonight], [outcome:let's reschedule]	[cutoff:今夜]までに[vacancy:代わりの人]が見つからなければ、[outcome:日程を変更しましょう]
+If we can't find [vacancy:a healer] before [cutoff:reset], [outcome:we'll have to cancel]	[cutoff:リセット]までに[vacancy:ヒーラー]が見つからなければ、[outcome:中止するしかありません]
+If we can't find [vacancy:a tank] before [cutoff:midnight], [outcome:we'll have to call it]	[cutoff:深夜0時]までに[vacancy:タンク]が見つからなければ、[outcome:今回はここまでにしましょう]
+If we can't find [vacancy:another DPS] before [cutoff:the next pull], [outcome:we'll have to wait]	[cutoff:次の戦闘]までに[vacancy:もう1人のDPS]が見つからなければ、[outcome:待つしかありません]
+If we can't find [vacancy:a sub] before [cutoff:the raid], [outcome:let's try again tomorrow]	[cutoff:レイド]までに[vacancy:代役]が見つからなければ、[outcome:明日また挑戦しましょう]
+I don't mind [duesaction:paying dues] as long as [acceptable:they're reasonable]	[acceptable:無理のない金額]なら[duesaction:会費を払っても大丈夫です]
+I don't mind [duesaction:making donations] as long as [acceptable:they're optional]	[acceptable:任意]なら[duesaction:寄付をしても大丈夫です]
+I don't mind [duesaction:paying a fee] as long as [acceptable:it's optional]	[acceptable:任意]なら[duesaction:手数料を払っても大丈夫です]
+I don't mind [duesaction:paying weekly dues] as long as [acceptable:they're not too high]	[acceptable:高すぎない]なら[duesaction:毎週会費を払っても大丈夫です]
+[belated:Would've loved to join], but by the time I [arrival:logged in] you guys were already [progress:gone]	[belated:ぜひ参加したかった]けど、[arrival:ログインした]ときにはみんなもう[progress:いなくなっていました]
+[belated:I wanted to help], but by the time I [arrival:got home] you guys were already [progress:in the dungeon]	[belated:手伝いたかった]けど、[arrival:帰宅した]ときにはみんなもう[progress:ダンジョンに入っていました]
+[belated:I would've loved to join], but by the time I [arrival:got back] you guys were already [progress:done]	[belated:ぜひ参加したかった]けど、[arrival:戻った]ときにはみんなもう[progress:終わっていました]
+[belated:I wanted to join], but by the time I [arrival:got online] you guys were already [progress:at the last boss]	[belated:参加したかった]けど、[arrival:ログインした]ときにはみんなもう[progress:ラスボスまで進んでいました]
+# Everyday party chat: keep tentative plans, explanations, and follow-up questions together.
+[glitch:Anyone else getting crazy lag] or is it just me	[glitch:ほかにもラグがひどい人いますか]？私だけですか
+[glitch:Is anyone else lagging] or is it just me	[glitch:ほかにもラグい人いますか]？私だけですか
+[glitch:Anyone else getting kicked] or is it just me	[glitch:ほかにも接続が切れる人いますか]？私だけですか
+[glitch:Anyone else having issues] or is it just me	[glitch:ほかにも不具合が出ている人いますか]？私だけですか
+[glitch:Anyone else getting disconnected] or is it just me	[glitch:ほかにも回線が切れる人いますか]？私だけですか
+[glitch:Anyone else lagging] or is it just me	[glitch:ほかにもラグい人いますか]？私だけですか
+[glitch:Anyone else stuck in a loading screen] or is it just me	[glitch:ほかにもロード画面から進めない人いますか]？私だけですか
+[stall:I can stay for another] [num:15] minutes but then [exit:I have to log off]	あと[num:15]分は[stall:いられます]が、そのあとは[exit:ログアウトしないといけません]
+[stall:I can play for another] [num:30] minutes but then [exit:I have to go]	あと[num:30]分は[stall:遊べます]が、そのあとは[exit:抜けないといけません]
+[stall:I can stay another] [num:10] mins but then [exit:I gotta go]	あと[num:10]分は[stall:いられます]が、そのあとは[exit:抜けないといけません]
+[stall:I can wait another] [num:12] mins but then [exit:I need to leave]	あと[num:12]分は[stall:待てます]が、そのあとは[exit:抜けないといけません]
+I didn't mean to [accident:leave the group], [prompt:could you reinvite me]	[accident:グループを抜ける]つもりはありませんでした。[prompt:再招待してもらえますか]
+I didn't mean to [accident:decline the invite], [prompt:can you invite me back]	[accident:招待を断る]つもりはありませんでした。[prompt:再招待してもらえますか]
+I didn't mean to [accident:leave], [prompt:can you send another invite]	[accident:抜ける]つもりはありませんでした。[prompt:もう一度招待してもらえますか]
+I didn't mean to [accident:decline], [prompt:reinv pls]	[accident:断る]つもりはありませんでした。[prompt:再招待お願いします]
+[doubt:Not sure if anyone still needs it], but [voluntary:I can help]	[doubt:まだ必要な人がいるか分かりません]が、[voluntary:手伝えます]
+[doubt:I'm not sure if you need it], but [voluntary:I can share the quest]	[doubt:そちらで必要か分かりません]が、[voluntary:クエストを共有できます]
+[doubt:I'm not sure if anyone still needs it], but [voluntary:I can share it]	[doubt:まだ必要な人がいるか分かりません]が、[voluntary:共有できます]
+[doubt:Not sure if you're still looking], but [voluntary:I can heal]	[doubt:まだ募集しているか分かりません]が、[voluntary:ヒーラーを出せます]
+[doubt:Not sure if it's too late], but [voluntary:I can join]	[doubt:まだ間に合うか分かりません]が、[voluntary:参加できます]
+[reassure:I can wait a bit] if [availability:you're almost there]	[availability:もうすぐ着くなら][reassure:少し待てます]
+[reassure:I can wait a little longer] if [availability:you're almost done]	[availability:もうすぐ終わるなら][reassure:もう少し待てます]
+[reassure:I'm fine with waiting a bit longer] if [availability:you're on your way]	[availability:向かっている途中なら][reassure:もう少し待てます]
+[reassure:I'm happy to wait] if [availability:you're nearly done]	[availability:もうすぐ終わるなら][reassure:待てます]
+[outing:Let's give it one more try] before [wrap:we head back]	[wrap:戻る]前に、[outing:もう一度挑戦しましょう]
+[outing:Let's try again] before [wrap:we call it a night]	[wrap:今日はここまでにする]前に、[outing:もう一度挑戦しましょう]
+[outing:Let's do one more run] before [wrap:we log off]	[wrap:ログアウトする]前に、[outing:もう1周しましょう]
+If [outage:I get kicked back to the login screen again] [reaction:I'll take a break]	[outage:またログイン画面に戻されたら]、[reaction:少し休憩します]
+If [outage:I disconnect again] [reaction:I'm calling it a night]	[outage:また回線が切れたら]、[reaction:今日はもう落ちます]
+If [outage:I crash again] [reaction:I'll just log off]	[outage:またゲームが落ちたら]、[reaction:そのままログアウトします]
+If [outage:I dc again], [reaction:don't wait for me]	[outage:また回線が切れたら]、[reaction:私を待たないでください]
+If [outage:I get disconnected again], [reaction:I'll be right back]	[outage:また回線が切れたら]、[reaction:すぐ戻ります]
+[apologize:Sorry about the lag], I thought [impression:you were still here]	[apologize:ラグでごめん]、[impression:まだここにいる]と思っていました
+[apologize:My bad], I thought [impression:you were right behind me]	[apologize:ごめん]、[impression:すぐ後ろにいる]と思っていました
+[apologize:Sorry], I thought [impression:everyone was ready]	[apologize:ごめん]、[impression:全員準備できている]と思っていました
+[apologize:Sorry about that], I thought [impression:you were done]	[apologize:ごめん]、[impression:もう終わった]と思っていました
+[bid:Can you do] [gold:16k] [basis:each] instead of [counter:20k]	[basis:1個][counter:20,000ゴールド]のところを[gold:16,000ゴールド][bid:にしてもらえますか]
+[bid:Will you take] [gold:65k] [basis:per stack] instead of [counter:80k]	[basis:1スタック][counter:80,000ゴールド]のところを[gold:65,000ゴールド][bid:で譲ってもらえますか]
+[bid:Would you accept] [gold:30k] [basis:ea] instead of [counter:38k]	[basis:1個][counter:38,000ゴールド]のところを[gold:30,000ゴールド][bid:で譲ってもらえますか]
+# Group availability, invitations and scheduling constraints
+[inviteask:Can I get an invite] [vacancy:when there's room]	[vacancy:空きができたら][inviteask:招待してもらえますか]
+[inviteask:Can you invite me] [vacancy:when a spot opens up]	[vacancy:空きができたら][inviteask:招待してもらえますか]
+[inviteask:Can I get an inv] [vacancy:if there's room]	[vacancy:空きがあれば][inviteask:招待してもらえますか]
+[inviteask:Invite me] [vacancy:when a slot opens up]	[vacancy:空きができたら][inviteask:招待してください]
+[inviteask:Inv me] [vacancy:when you have room]	[vacancy:空きができたら][inviteask:招待してください]
+[inviteask:Could you invite me] [vacancy:if a spot opens up]	[vacancy:空きができたら][inviteask:招待してもらえますか]
+[inviteask:Can I get a reinvite] [vacancy:when you have a spot]	[vacancy:空きができたら][inviteask:もう一度招待してもらえますか]
+[inviteask:Can I get inv] [vacancy:when someone leaves]	[vacancy:誰かが抜けたら][inviteask:招待してもらえますか]
+[inviteask:Can I join] [vacancy:if you have space]	[vacancy:空きがあれば][inviteask:参加できますか]
+[inviteask:Can you inv me] [vacancy:when a spot opens]	[vacancy:空きができたら][inviteask:招待してもらえますか]
+[inviteask:Please invite me] [vacancy:when there's space]	[vacancy:空きができたら][inviteask:招待お願いします]
+[inviteask:Inv pls] [vacancy:if you have room]	[vacancy:空きがあれば][inviteask:招待お願いします]
+[inviteask:Reinv me] [vacancy:when you get a chance]	[vacancy:手が空いたら][inviteask:もう一度招待してください]
+[inviteask:Can I get a spot] [vacancy:when someone drops]	[vacancy:誰かが抜けたら][inviteask:枠をもらえますか]
+[inviteask:Can you reinvite me] [vacancy:when you're ready]	[vacancy:準備ができたら][inviteask:もう一度招待してもらえますか]
+[vacancy:if you have room], [inviteask:invite me]	[vacancy:空きがあれば][inviteask:招待してください]
+[vacancy:when a spot opens up], [inviteask:can i join]	[vacancy:空きができたら][inviteask:参加できますか]
+[willing:I'd be happy to stay] if [wanted:you need a healer], but [conflict:my friends are waiting for me]	[wanted:ヒーラーが必要]なら[willing:残りたいのです]が、[conflict:友達が私を待っています]
+[willing:I'd love to help] if [wanted:you still need me], but [conflict:my guild is waiting for me]	[wanted:まだ私が必要]なら[willing:手伝いたいのです]が、[conflict:ギルドのみんなが私を待っています]
+[willing:I'd be happy to help] if [wanted:you still need a tank], but [conflict:my group is waiting for me]	[wanted:まだタンクが必要]なら[willing:手伝いたいのです]が、[conflict:グループのみんなが私を待っています]
+[willing:I'd love to join] if [wanted:you're short a healer], but [conflict:my group is waiting on me]	[wanted:ヒーラーが足りない]なら[willing:参加したいのです]が、[conflict:グループのみんなが私を待っています]
+[willing:I'd love to stay] if [wanted:you need me], but [conflict:I have to get up early tomorrow]	[wanted:私が必要]なら[willing:残りたいのです]が、[conflict:明日は早起きしないといけません]
+[willing:I'd stay longer] if [wanted:you still need a healer], but [conflict:I need to log off soon]	[wanted:まだヒーラーが必要]なら[willing:もう少し残りたいのです]が、[conflict:もうすぐログアウトしないといけません]
+[willing:I'd love to stay longer] if [wanted:you need a tank], but [conflict:I'm still in queue]	[wanted:タンクが必要]なら[willing:もう少し残りたいのです]が、[conflict:まだ入場待ちです]
+[willing:I can stay] if [wanted:you still need one more], but [conflict:I have to go soon]	[wanted:まだあと1人必要]なら[willing:残れます]が、[conflict:もうすぐ抜けないといけません]
+[willing:I can join] if [wanted:you need one more], but [conflict:my friends are waiting on me]	[wanted:あと1人必要]なら[willing:参加できます]が、[conflict:友達が私を待っています]
+[willing:I can help] if [wanted:you still need help], but [conflict:I promised my guild I'd run trials with them]	[wanted:まだ助けが必要]なら[willing:手伝えます]が、[conflict:ギルドのみんなと試練に行く約束をしています]
+[willing:I can fill in] if [wanted:you need help], but [conflict:I can't stay long]	[wanted:助けが必要]なら[willing:穴埋めできます]が、[conflict:長くはいられません]
+[willing:I'm happy to stay] if [wanted:you still need dps], but [conflict:I'm still in q]	[wanted:まだDPSが必要]なら[willing:喜んで残ります]が、[conflict:まだ入場待ちです]
+[willing:I'd be happy to join] if [wanted:you need dps], but [conflict:I have work tomorrow]	[wanted:DPSが必要]なら[willing:参加したいのです]が、[conflict:明日は仕事です]
+[willing:I can heal] if [wanted:you need another healer], but [conflict:I'm on my alt]	[wanted:ヒーラーがもう1人必要]なら[willing:ヒーラーを出せます]が、[conflict:今はサブキャラです]
+[willing:I can tank] if [wanted:you need a replacement], but [conflict:I have to leave soon]	[wanted:代わりの人が必要]なら[willing:タンクを出せます]が、[conflict:もうすぐ抜けないといけません]
+[willing:I'd be happy to stay], but [conflict:my guild is waiting for me]	[willing:残りたいのです]が、[conflict:ギルドのみんなが私を待っています]
+[willing:I'd love to help], but [conflict:my group is waiting for me]	[willing:手伝いたいのです]が、[conflict:グループのみんなが私を待っています]
+[willing:I'd be happy to help], but [conflict:my group is waiting on me]	[willing:手伝いたいのです]が、[conflict:グループのみんなが私を待っています]
+If [wanted:you need a healer], [willing:I'd love to help], but [conflict:my group is waiting for me]	[wanted:ヒーラーが必要]なら[willing:手伝いたいのです]が、[conflict:グループのみんなが私を待っています]
+If [wanted:you still need me], [willing:I'd be happy to help], but [conflict:my group is waiting on me]	[wanted:まだ私が必要]なら[willing:手伝いたいのです]が、[conflict:グループのみんなが私を待っています]
+If [wanted:you still need a tank], [willing:I'd love to join], but [conflict:I have to get up early tomorrow]	[wanted:まだタンクが必要]なら[willing:参加したいのです]が、[conflict:明日は早起きしないといけません]
+If [wanted:you still need me], [stall:I can stay another] [num:10] minutes	[wanted:まだ私が必要]なら、あと[num:10]分[stall:いられます]
+If [wanted:you need help], [stall:I can stay for another] [num:25] minutes	[wanted:助けが必要]なら、あと[num:25]分[stall:いられます]
+[stall:I can stay for another] [num:15] minutes if [wanted:you still need a healer]	[wanted:まだヒーラーが必要]なら、あと[num:15]分[stall:いられます]
+[stall:I can stay another] [num:30] minutes if [wanted:you need a tank]	[wanted:タンクが必要]なら、あと[num:30]分[stall:いられます]
+# @clause availability
+If [wanted:you still need me], [willing:I can stay], but [timedexit:I need to leave in] [num:15] minutes	[wanted:まだ私が必要]なら[willing:残れます]が、あと[num:15]分で[timedexit:抜けないといけません]
+If [wanted:you need help], [willing:I can help], but [timedexit:I have to go in] [num:5] minutes	[wanted:助けが必要]なら[willing:手伝えます]が、あと[num:5]分で[timedexit:抜けないといけません]
+If [wanted:you need one more], [willing:I can join], but [timedexit:I have to log off in] [num:30] minutes	[wanted:あと1人必要]なら[willing:参加できます]が、あと[num:30]分で[timedexit:ログアウトしないといけません]
+[willing:I can help] if [wanted:you need a tank], but [timedexit:I have to leave in] [num:10] minutes	[wanted:タンクが必要]なら[willing:手伝えます]が、あと[num:10]分で[timedexit:抜けないといけません]
+[willing:I can join] if [wanted:you still need me], but [timedexit:I need to log off in] [num:20] minutes	[wanted:まだ私が必要]なら[willing:参加できます]が、あと[num:20]分で[timedexit:ログアウトしないといけません]
+# Fill-in offers
+[standin:I can fill in] until [returning:your tank gets back]	[returning:タンクが戻る]まで、私が[standin:穴埋めできます]
+[standin:I can stay] until [returning:you find a replacement]	[returning:代わりの人が見つかる]まで、私が[standin:残れます]
+[standin:I can heal] until [returning:you find a healer]	[returning:ヒーラーが見つかる]まで、私が[standin:ヒーラーを出せます]
+[standin:I can tank] until [returning:your healer comes back]	[returning:ヒーラーが戻る]まで、私が[standin:タンクを出せます]
+[standin:I can help] until [returning:you find someone else]	[returning:ほかの人が見つかる]まで、私が[standin:手伝えます]
+[standin:I can cover] until [returning:they get back]	[returning:みんなが戻る]まで、私が[standin:代わりに入れます]
+# Short replies, time limits, and trade pickup times
+[willing:I can help] if [wanted:you still need a healer]	[wanted:まだヒーラーが必要]なら[willing:手伝えます]
+[willing:I can fill in] if [wanted:you still need me]	[wanted:まだ私が必要]なら[willing:穴埋めできます]
+If [wanted:you need a tank], [willing:I can tank]	[wanted:タンクが必要]なら[willing:タンクを出せます]
+If [wanted:you still need one more], [willing:I can join]	[wanted:まだあと1人必要]なら[willing:参加できます]
+[standin:I'll stay] until [returning:you find someone else], but [timedexit:I have to leave in] [num:25] minutes	[returning:ほかの人が見つかる]まで[standin:残ります]が、あと[num:25]分で[timedexit:抜けないといけません]
+[standin:I can fill in] until [returning:your tank gets back], but [timedexit:I have to log off in] [num:20] minutes	[returning:タンクが戻る]まで[standin:穴埋めできます]が、あと[num:20]分で[timedexit:ログアウトしないといけません]
+[standin:I'll help] until [returning:you find a replacement], but [timedexit:I have to go in] [num:15] minutes	[returning:代わりの人が見つかる]まで[standin:手伝います]が、あと[num:15]分で[timedexit:抜けないといけません]
+[standin:I can stay] until [returning:you find a tank], but [timedexit:I need to leave in] [num:5] minutes	[returning:タンクが見つかる]まで[standin:残れます]が、あと[num:5]分で[timedexit:抜けないといけません]
+[waiters:my group] [waitingfor:is waiting on me]	[waiters:グループのみんな]が[waitingfor:私を待っています]
+[waiters:my party] [waitingfor:is waiting for me]	[waiters:パーティーのみんな]が[waitingfor:私を待っています]
+[waiters:my guild] [waitingfor:is waiting for me]	[waiters:ギルドのみんな]が[waitingfor:私を待っています]
+[waiters:my friends] [waitingfor:are waiting for me]	[waiters:友達]が[waitingfor:私を待っています]
+[waiters:my guildies] [waitingfor:are waiting on me]	[waiters:ギルドのみんな]が[waitingfor:私を待っています]
+I can't [remain:stay] much longer	もうあまり長くは[remain:いられません]
+I can't [remain:wait] much longer	もうあまり長くは[remain:待てません]
+I can't [remain:play] much longer	もうあまり長くは[remain:遊べません]
+[willing:I'd love to stay], but [timeleft:I've only got] [num:5] minutes before [deadline:I have to log off]	[willing:残りたいのです]が、[deadline:ログアウト]まであと[num:5]分[timeleft:しかありません]
+[willing:I can stay], but [timeleft:I only have] [num:15] minutes before [deadline:I need to leave]	[willing:残れます]が、[deadline:抜ける]まであと[num:15]分[timeleft:しかありません]
+[willing:I'd be happy to join], but [timeleft:I only have] [num:25] minutes before [deadline:I have to go]	[willing:参加したいのです]が、[deadline:抜ける]まであと[num:25]分[timeleft:しかありません]
+[willing:We can wait] if [wanted:you're almost here], but [conflict:please let us know if you can't make it]	[wanted:もうすぐ着く]なら[willing:待てます]が、[conflict:来られない場合は知らせてください]
+[willing:I can wait] if [wanted:you're on your way], but [conflict:let me know if you can't make it]	[wanted:こちらに向かっている]なら[willing:待てます]が、[conflict:来られない場合は知らせてください]
+[willing:We can wait] if [wanted:you're on the way], but [conflict:let us know if you can't make it]	[wanted:こちらに向かっている]なら[willing:待てます]が、[conflict:来られない場合は知らせてください]
+[willing:We can wait] if [wanted:you're running late], but [conflict:let us know when you get here]	[wanted:遅れそう]なら[willing:待てます]が、[conflict:着いたら知らせてください]
+[bid:Can you do] [gold:120k] [basis:for both] if [collect:I pick them up in] [num:5] minutes	[num:5]分後に[collect:取りに行く]なら、[basis:両方合わせて][gold:120,000ゴールド][bid:にしてもらえますか]
+[bid:Would you accept] [gold:1.5m] [basis:for all] if [collect:I can pick them up in] [num:20] minutes	[num:20]分後に[collect:取りに行ける]なら、[basis:全部まとめて][gold:1,500,000ゴールド][bid:で譲ってもらえますか]
+[bid:Will you take] [gold:12k] [basis:each] if [collect:I can pick it up in] [num:30] minutes	[num:30]分後に[collect:取りに行ける]なら、[basis:1個][gold:12,000ゴールド][bid:で譲ってもらえますか]
+[bid:Would you take] [gold:150k] [basis:for both] if [collect:I pick it up in] [num:15] minutes	[num:15]分後に[collect:取りに行く]なら、[basis:両方合わせて][gold:150,000ゴールド][bid:で譲ってもらえますか]
+If [collect:I pick them up in] [num:20] minutes, [bid:will you take] [gold:95k]	[num:20]分後に[collect:取りに行く]なら、[gold:95,000ゴールド][bid:で譲ってもらえますか]
+If [collect:I pick it up in] [num:30] minutes, [bid:can you do] [gold:1.2m]	[num:30]分後に[collect:取りに行く]なら、[gold:1,200,000ゴールド][bid:にしてもらえますか]
+If [collect:I pick it up in] [num:10] minutes, [bid:would you accept] [gold:49k] [basis:per stack]	[num:10]分後に[collect:取りに行く]なら、[basis:1スタック][gold:49,000ゴールド][bid:で譲ってもらえますか]
+If [collect:I can pick them up in] [num:35] minutes, [bid:can you do] [gold:1m] [basis:for all]	[num:35]分後に[collect:取りに行ける]なら、[basis:全部まとめて][gold:1,000,000ゴールド][bid:にしてもらえますか]
+[bid:Will you take] [gold:10k] if [collect:I can pick it up in] [num:10] minutes	[num:10]分後に[collect:取りに行ける]なら、[gold:10,000ゴールド][bid:で譲ってもらえますか]
+[bid:Could you accept] [gold:1.5m] if [collect:I pick it up in] [num:20] minutes	[num:20]分後に[collect:取りに行く]なら、[gold:1,500,000ゴールド][bid:で譲ってもらえますか]
+# Time units may be left out in an offer to fill in followed by a departure.
+# @clause availability
+If [wanted:you need another dps], [willing:I can help], but [timedexit:I gotta leave in] [deadlinein:20]	[wanted:DPSがもう1人必要]なら[willing:手伝えます]が、あと[deadlinein:20分]で[timedexit:抜けないといけません]
+If [wanted:you need a healer], [willing:I can join], but [timedexit:I gotta go in] [deadlinein:15 mins]	[wanted:ヒーラーが必要]なら[willing:参加できます]が、あと[deadlinein:15分]で[timedexit:抜けないといけません]
+If [wanted:you still need heals], [willing:I can fill in], but [timedexit:gotta leave in] [deadlinein:10m]	[wanted:まだヒーラーが必要]なら[willing:穴埋めできます]が、あと[deadlinein:10分]で[timedexit:抜けないといけません]
+If [wanted:you need a replacement], [willing:I can dps], but [timedexit:I gotta log off in] [deadlinein:half an hour]	[wanted:代わりの人が必要]なら[willing:DPSを出せます]が、あと[deadlinein:30分]で[timedexit:ログアウトしないといけません]
+If [wanted:you need one more], [willing:I can tank for you], but [timedexit:gotta go in] [deadlinein:1h]	[wanted:あと1人必要]なら[willing:タンクを出せます]が、あと[deadlinein:1時間]で[timedexit:抜けないといけません]
+If [wanted:you're still looking for a healer], [willing:I can join], but [timedexit:I gotta head out in] [deadlinein:15 min]	[wanted:まだヒーラーを探している]なら[willing:参加できます]が、あと[deadlinein:15分]で[timedexit:抜けないといけません]
+If [wanted:you're still looking for a tank], [willing:I can cover], but [timedexit:have to leave in] [deadlinein:2 hours]	[wanted:まだタンクを探している]なら[willing:代わりに入れます]が、あと[deadlinein:2時間]で[timedexit:抜けないといけません]
+If [wanted:you're short a tank], [willing:I can stay], but [timedexit:I have to head out in] [deadlinein:1h 30m]	[wanted:タンクが足りない]なら[willing:残れます]が、あと[deadlinein:1時間30分]で[timedexit:抜けないといけません]
+[willing:Can fill] if [wanted:you still need one], but [timedexit:gotta log off in] [deadlinein:30]	[wanted:まだあと1人必要]なら[willing:穴埋めできます]が、あと[deadlinein:30分]で[timedexit:ログアウトしないといけません]
+[willing:I can fill] if [wanted:you still need me], but [timedexit:I gotta log out in] [deadlinein:10]	[wanted:まだ私が必要]なら[willing:穴埋めできます]が、あと[deadlinein:10分]で[timedexit:ログアウトしないといけません]
+[willing:Can tank] if [wanted:you're still looking], but [timedexit:I have to log out in] [deadlinein:20]	[wanted:まだ募集している]なら[willing:タンクを出せます]が、あと[deadlinein:20分]で[timedexit:ログアウトしないといけません]
+[willing:Can heal] if [wanted:you still need one], but [timedexit:I have to go in] [deadlinein:90s]	[wanted:まだあと1人必要]なら[willing:ヒーラーを出せます]が、あと[deadlinein:90秒]で[timedexit:抜けないといけません]
+[willing:I can help] if [wanted:you need heals], but [timedexit:I have to go in] [deadlinein:12m]	[wanted:ヒーラーが必要]なら[willing:手伝えます]が、あと[deadlinein:12分]で[timedexit:抜けないといけません]
+[willing:Can dps] if [wanted:you need a sub], but [timedexit:need to go in] [deadlinein:an hour]	[wanted:代わりの人が必要]なら[willing:DPSを出せます]が、あと[deadlinein:1時間]で[timedexit:抜けないといけません]
+[willing:I can sub] if [wanted:you need one more], but [timedexit:I need to go in] [deadlinein:45m]	[wanted:あと1人必要]なら[willing:代わりに入れます]が、あと[deadlinein:45分]で[timedexit:抜けないといけません]
+[standin:I'll stay] until [returning:you get a replacement], but [timedexit:gotta log in] [deadlinein:10 mins]	[returning:代わりの人が見つかる]まで[standin:残ります]が、あと[deadlinein:10分]で[timedexit:ログアウトしないといけません]
+[standin:I can stay] until [returning:your healer gets back], but [timedexit:I gotta leave in] [deadlinein:45]	[returning:ヒーラーが戻る]まで[standin:残れます]が、あと[deadlinein:45分]で[timedexit:抜けないといけません]
+[standin:I'll help] until [returning:you find a healer], but [timedexit:I need to log out in] [deadlinein:30 seconds]	[returning:ヒーラーが見つかる]まで[standin:手伝います]が、あと[deadlinein:30秒]で[timedexit:ログアウトしないといけません]
+[willing:I can stay], but [timedexit:I gotta go in] [deadlinein:an hour]	[willing:残れます]が、あと[deadlinein:1時間]で[timedexit:抜けないといけません]
+[willing:I can help], but [timedexit:I gotta leave in] [deadlinein:1 hour 5 minutes]	[willing:手伝えます]が、あと[deadlinein:1時間5分]で[timedexit:抜けないといけません]
+[willing:I can tank], but [timedexit:I have to go in] [deadlinein:10]	[willing:タンクを出せます]が、あと[deadlinein:10分]で[timedexit:抜けないといけません]
+# A tentative offer and a time commitment are independent.
+# @clause availability
+[willing:I'd tank for you], but [timedexit:I have to walk the dog in] [deadlinein:15]	[willing:タンクをやりたいのです]が、あと[deadlinein:15分]で[timedexit:犬の散歩に行かないといけません]
+[willing:I'd heal for you], but [timedexit:I have to make dinner in] [deadlinein:an hour]	[willing:ヒーラーをやりたいのです]が、あと[deadlinein:1時間]で[timedexit:夕食を作らないといけません]
+[willing:I'd dps for you], but [timedexit:I have to pick up the kids in] [deadlinein:10m]	[willing:DPSをやりたいのです]が、あと[deadlinein:10分]で[timedexit:子どもを迎えに行かないといけません]
+[willing:I'd tank], but [timedexit:I have to pick up my daughter in] [deadlinein:35]	[willing:タンクをやりたいのです]が、あと[deadlinein:35分]で[timedexit:娘を迎えに行かないといけません]
+[willing:I'd heal], but [timedexit:I have to pick up my son in] [deadlinein:40 mins]	[willing:ヒーラーをやりたいのです]が、あと[deadlinein:40分]で[timedexit:息子を迎えに行かないといけません]
+[willing:I'd dps], but [timedexit:I have to pick up my kids in] [deadlinein:20 minutes]	[willing:DPSをやりたいのです]が、あと[deadlinein:20分]で[timedexit:子どもを迎えに行かないといけません]
+[willing:I'd join], but [timedexit:I have to put the kids to bed in] [deadlinein:30]	[willing:参加したいのです]が、あと[deadlinein:30分]で[timedexit:子どもを寝かしつけないといけません]
+[willing:I'd help], but [timedexit:I have to get the kids from school in] [deadlinein:25m]	[willing:手伝いたいのです]が、あと[deadlinein:25分]で[timedexit:学校に子どもを迎えに行かないといけません]
+[willing:I could help], but [timedexit:I have to head to work in] [deadlinein:1h]	[willing:手伝えそうです]が、あと[deadlinein:1時間]で[timedexit:仕事に行かないといけません]
+[willing:I'd love to tank], but [timedexit:I have to pick up my kid in] [deadlinein:18]	[willing:タンクをやりたいのです]が、あと[deadlinein:18分]で[timedexit:子どもを迎えに行かないといけません]
+[willing:I'd love to heal], but [timedexit:I have to leave for work in] [deadlinein:30 minutes]	[willing:ヒーラーをやりたいのです]が、あと[deadlinein:30分]で[timedexit:仕事に行かないといけません]
+[willing:I'd stay], but [timedexit:I have to go to work in] [deadlinein:5]	[willing:残りたいのです]が、あと[deadlinein:5分]で[timedexit:仕事に行かないといけません]
+[willing:I'd come], but [timedexit:I have to pick up my wife in] [deadlinein:45]	[willing:行きたいのです]が、あと[deadlinein:45分]で[timedexit:妻を迎えに行かないといけません]
+[willing:I'd fill in], but [timedexit:I have to pick up my husband in] [deadlinein:50m]	[willing:代わりに入りたいのです]が、あと[deadlinein:50分]で[timedexit:夫を迎えに行かないといけません]
+# @clause obligation
+[timedexit:I have to pick up my daughter from school in] [deadlinein:17]	あと[deadlinein:17分]で[timedexit:学校に娘を迎えに行かないといけません]
+[timedexit:I have to pick up my son from school in] [deadlinein:28m]	あと[deadlinein:28分]で[timedexit:学校に息子を迎えに行かないといけません]
+[timedexit:I have to pick up the kids from school in] [deadlinein:55]	あと[deadlinein:55分]で[timedexit:学校に子どもを迎えに行かないといけません]
+[timedexit:I have to put my kids to bed in] [deadlinein:half an hour]	あと[deadlinein:30分]で[timedexit:子どもを寝かしつけないといけません]
+# @clause obligation
+[timedexit:I have to pick up my kids from school in] [deadlinein:10m]	あと[deadlinein:10分]で[timedexit:学校に子どもを迎えに行かないといけません]
+[timedexit:I have to pick up my kid from school in] [deadlinein:15]	あと[deadlinein:15分]で[timedexit:学校に子どもを迎えに行かないといけません]
+# Short real-life deadlines. Keep the reason and the remaining time separate.
+# @clause obligation
+[limited:Can't stay long], [timedexit:work starts in] [deadlinein:twelve]	[limited:長くはいられません]。あと[deadlinein:12分]で[timedexit:仕事が始まります]
+[limited:I can't stay long], [timedexit:school run in] [deadlinein:twenty-one]	[limited:長くはいられません]。あと[deadlinein:21分]で[timedexit:学校に送り迎えに行きます]
+[limited:Can't stay much longer], [timedexit:school pickup in] [deadlinein:twenty five mins]	[limited:もうあまり長くはいられません]。あと[deadlinein:25分]で[timedexit:学校に迎えに行きます]
+[limited:I can't stay much longer], [timedexit:dinner in] [deadlinein:forty]	[limited:もうあまり長くはいられません]。あと[deadlinein:40分]で[timedexit:夕食です]
+[limited:Gotta go soon], [timedexit:my shift starts in] [deadlinein:1h]	[limited:もうすぐ抜けないといけません]。あと[deadlinein:1時間]で[timedexit:仕事が始まります]
+[limited:I gotta go soon], [timedexit:work in] [deadlinein:20m]	[limited:もうすぐ抜けないといけません]。あと[deadlinein:20分]で[timedexit:仕事です]
+[limited:I have to leave soon], [timedexit:class in] [deadlinein:15]	[limited:もうすぐ抜けないといけません]。あと[deadlinein:15分]で[timedexit:授業です]
+[limited:Have to go soon], [timedexit:school pick up in] [deadlinein:ten minutes]	[limited:もうすぐ抜けないといけません]。あと[deadlinein:10分]で[timedexit:学校に迎えに行きます]
+[limited:I need to go soon], [timedexit:class starts in] [deadlinein:thirty]	[limited:もうすぐ抜けないといけません]。あと[deadlinein:30分]で[timedexit:授業が始まります]
+[timedexit:My class starts in] [deadlinein:fifty minutes]	あと[deadlinein:50分]で[timedexit:授業が始まります]
+[timedexit:I start work in] [deadlinein:twenty two]	あと[deadlinein:22分]で[timedexit:仕事が始まります]
+[timedexit:My shift begins in] [deadlinein:45 mins]	あと[deadlinein:45分]で[timedexit:仕事が始まります]
+[timedexit:School run in] [deadlinein:16]	あと[deadlinein:16分]で[timedexit:学校に送り迎えに行きます]
+# @clause availability
+[standin:I can cover] until [returning:you get back]	[returning:あなたが戻る]まで、私が[standin:代わりに入れます]
+[standin:Can cover] until [returning:the healer is back]	[returning:ヒーラーが戻る]まで、私が[standin:代わりに入れます]
+[standin:I can fill in] until [returning:your tank is back]	[returning:タンクが戻る]まで、私が[standin:穴埋めできます]
+[standin:I can stay] until [returning:your healer is back]	[returning:ヒーラーが戻る]まで、私が[standin:残れます]
+[standin:I can help] until [returning:they come back]	[returning:みんなが戻る]まで、私が[standin:手伝えます]
+[standin:Can fill in] until [returning:the tank gets back]	[returning:タンクが戻る]まで、私が[standin:穴埋めできます]
+[standin:I can tank] until [returning:the healer gets back]	[returning:ヒーラーが戻る]まで、私が[standin:タンクを出せます]
+[standin:I can heal] until [returning:you find a replacement healer]	[returning:代わりのヒーラーが見つかる]まで、私が[standin:ヒーラーを出せます]
+[standin:I'll cover] until [returning:you're back]	[returning:あなたが戻る]まで、私が[standin:代わりに入ります]
+[standin:I can dps] until [returning:you find another dps]	[returning:ほかのDPSが見つかる]まで、私が[standin:DPSを出せます]
+# Waiting for a final group member
+[gather:Waiting on] [missingrole:a healer] then [startgroup:we can start]	[missingrole:ヒーラーを][gather:待っています]。そろったら[startgroup:始められます]
+[gather:Just waiting for] [missingrole:one more] then [startgroup:we can head out]	[missingrole:あと1人][gather:待っています]。そろったら[startgroup:出発できます]
+[gather:We're waiting for] [missingrole:a tank] then [startgroup:we can go]	[missingrole:タンクを][gather:待っています]。そろったら[startgroup:出発できます]
+[gather:Waiting for] [missingrole:one more dps] then [startgroup:we can queue]	[missingrole:あと1人DPSを][gather:待っています]。そろったら[startgroup:順番待ちに登録できます]
+[gather:We're waiting on] [missingrole:one more person] then [startgroup:we're good to go]	[missingrole:あと1人][gather:待っています]。そろったら[startgroup:出発できます]
+[gather:Just waiting on] [missingrole:one more healer] then [startgroup:we can get started]	[missingrole:あと1人ヒーラーを][gather:待っています]。そろったら[startgroup:始められます]

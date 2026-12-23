@@ -1,0 +1,21 @@
+# Second development pass. Include nested attachment, voice and omitted predicates.
+lore	A portrait of an old man who is missing.	行方不明の年老いた男性の肖像。
+lore	A painting of a soldier who lost his sword.	剣をなくした兵士の絵画。
+lore	A portrait of a queen whose crown was stolen.	王冠を盗まれたとある女王の肖像。
+lore	A book whose pages are missing.	ページがなくなっている本。
+lore	A ring that shines in the dark.	暗闇で輝く指輪。
+lore	The bell is silent when struck.	鈴は叩いても音がしない。
+lore	The old bell still rings, though no one knows why.	古い鈴は今でも鳴っているが、その理由は誰も知らない。
+lore	The letter is unreadable, but nobody knows why it was sent.	手紙は読めないが、なぜ送られたのかは誰も知らない。
+lore	What seems to be a ruby is only red glass.	ルビーに見えるものはただの赤いガラスだ。
+lore	Whoever made this key never used it.	この鍵の作り手は、結局これを使わなかった。
+lore	The mirror is cracked, yet the frame is not.	鏡にはひびが入っているが、額縁にはひびが入っていない。
+lore	This axe was never used.	この斧は一度も使われなかった。
+lore	The first letter is sealed, but the second is not.	最初の手紙には封がされているが、2通目には封がされていない。
+lore	A silver cup, still warm to the touch.	まだ触れると温かい銀の杯。
+lore	The scent of smoke is still strong.	煙の香りはまだ強い。
+lore	The glass is as clear as water.	ガラスは水のように澄んでいる。
+effect	This effect can activate once every 6 seconds and can stack up to 5 times.	この効果は6秒につき最大1回発動する。最大5回まで累積する。
+effect	This effect can't trigger more than once every 2.5 seconds.	この効果は2.5秒につき最大1回しか発動しない。
+chat	Could we get back before the guards show up?	衛兵が来る前に戻れるかな？
+chat	Can I return after they leave?	相手が去った後に戻れるかな？

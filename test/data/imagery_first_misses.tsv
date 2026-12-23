@@ -1,0 +1,98 @@
+# set	row	English	output before revision or first held-out result	Japanese reference
+imagery_roles	1	The ring was found in the box the thief hid in the garden.	指輪は箱で盗賊が庭で隠れたことを知られました。	指輪は盗賊が庭に隠した箱の中で見つかった。
+imagery_roles	2	A coin the guard left behind.	コイン衛兵左。	衛兵が残した硬貨。
+imagery_roles	3	The key that the captain left behind is cold.	船長左が寒い、is鍵。	船長が残した鍵は冷たい。
+imagery_roles	4	No key in the tower opens the door the mage sealed.	どの塔の鍵も魔術師が封をした扉を開けない。	塔には魔術師が封をした扉を開ける鍵が一つもない。
+imagery_roles	5	A lock no one has ever opened.	誰もこれまでに開けたことのない錠。	誰も開けたことのない錠。
+imagery_roles	6	The bell that the queen never gave to the priest is silent.	女王が司祭に一度も与えたことのない鈴は音がしない。	女王が司祭にとうとう与えなかった鈴は音がしない。
+imagery_roles	7	The words the rain washed away are still visible on the stone.	単語雨は離れて石でまだ見えるを洗いました、are。	雨に洗い流された言葉が今も石に見える。
+imagery_roles	8	A copy of the letter the captain tore up.	手紙船長トールのコピー上に。	船長が破り捨てた手紙の写し。
+imagery_roles	9	A portrait of the sailor the waves swept away.	船乗り波スウェプトの肖像画離れて。	波にさらわれた船乗りの肖像。
+imagery_roles	10	The storm washed away every trace but one.	嵐は離れてすべてのたどりを洗いましたが、1つの。	嵐に洗い流され、痕跡は一つしか残っていない。
+imagery_roles	11	The sea has swallowed every ship but one.	海はすべての船を飲み込みましたが、1つの。	海に飲み込まれ、船は1隻しか残っていない。
+imagery_roles	12	The names the waves washed away have been forgotten.	名前波は離れて洗って持っていて忘れました、been。	波に洗い流された名前は忘れ去られている。
+imagery_roles	14	The ink the rain failed to wash away is still red.	インク雨は離れてまだ赤いを洗うことに失敗しました。	雨でも洗い流せなかったインクはまだ赤い。
+imagery_roles	15	The snow has covered every footprint except the last.	雪は続き以外すべてのフートプリントを覆いました。	最後の足跡を除いてすべて雪に覆われた。
+imagery_roles	16	The footprints have not been washed away.	足跡は流されていない。	足跡は洗い流されていない。
+imagery_metaphor	1	The sword remembers the hand that once held it.	剣は一度それを守った手を覚えています。	剣はかつて自分を握っていた手を覚えている。
+imagery_metaphor	2	This mask has forgotten the face that wore it.	この仮面はそれを着た顔を忘れました。	この仮面は自分を着けていた顔を忘れてしまった。
+imagery_metaphor	3	The ring remembers the woman who once owned it.	指輪は一度それを持っていた女性を覚えています。	指輪はかつての持ち主だった女性を覚えている。
+imagery_metaphor	4	The door has forgotten the key that opened it.	扉はそれを開けた鍵を忘れました。	扉は自分を開けた鍵を忘れてしまった。
+imagery_metaphor	5	The blade remembers the name of the man who forged it.	刃は鍛えた男性の名前を覚えている。	刃は自分を鍛えた男性の名前を覚えている。
+imagery_metaphor	6	The quill remembers the hand that guided it.	クウィルはそれを案内した手を覚えています。	羽根ペンは自分を操っていた手を覚えている。
+imagery_metaphor	7	The mirror remembers every face it has seen.	鏡はすべての顔にそれを覚えています、has seen。	鏡はこれまでに映した顔をすべて覚えている。
+imagery_metaphor	8	The sea has forgotten the sailor it took.	海は船乗りにそれを忘れました、took。	海は自らが命を奪った船乗りを忘れてしまった。
+imagery_metaphor	9	The eyes of the portrait seem to follow you.	肖像画の目はあなたについていくために見えます。	肖像の目はこちらを追ってくるようだ。
+imagery_metaphor	10	The statue appears to be watching you.	像はあなたを見ているために現れます。	像はこちらを見つめているようだ。
+imagery_metaphor	11	The painted eyes still seem to watch you.	塗料目はまだあなたを見るために見えます。	描かれた目は今もこちらを見つめているようだ。
+imagery_metaphor	12	The eyes seem to follow the guard.	目は衛兵についていくために見えます。	目は衛兵を追っているようだ。
+imagery_metaphor	13	Even the wind could not erase the words on the stone.	風でさえ石で単語を消せませんでした。	風でさえ、石の言葉を消すことはできなかった。
+imagery_metaphor	14	Even time could not destroy the ring the king gave to the queen.	さえ女王に時間に指輪王を、could destroy gave。	時でさえ、王が女王に与えた指輪を破壊することはできなかった。
+imagery_metaphor	15	The bell rings only when the moon is full and the room is dark.	月がいっぱいで、部屋が暗いときだけ鈴は鳴る。	満月で部屋が暗いときだけ鈴は鳴る。
+imagery_metaphor	16	The statue moves only when the sky is clear and the moon is full.	空が澄んでいて、月がいっぱいなときだけ像は動く。	空が澄んでいて満月のときだけ像は動く。
+imagery_metaphor	17	The letter still bears the name of the queen who signed it.	手紙にそれを署名した女王の熊名前を。	手紙には今も署名した女王の名前が記されている。
+imagery_time	1	The old ship returned without its crew.	古い船はその乗組員なしで戻りました。	古い船は乗組員を乗せずに戻った。
+imagery_time	2	The ship returned without its owner.	船はその持ち主なしで戻りました。	船は持ち主を乗せずに戻った。
+imagery_time	3	The captain returned without his sword.	船長は彼の剣なしで戻りました。	船長は剣を持たずに戻った。
+imagery_time	4	The lantern went out years ago.	年ランターンは外に前行きました。	ランタンは何年も前に消えた。
+imagery_time	5	The flame went out centuries ago.	世紀炎は外に前行きました。	炎は何世紀も前に消えた。
+imagery_time	6	The ink dried days ago.	インクドリード日前。	インクは何日も前に乾いた。
+imagery_time	7	The candle never burned again.	ロウソクは再び一度も燃えなかった。	ろうそくは二度と燃えなかった。
+imagery_time	9	The old clock never moved again.	古い時計は再び一度も動かなかった。	古い時計は二度と動かなかった。
+imagery_time	10	The hand is still warm, though the flame went out days ago.	手はまだ暖かいです、日炎が外に前行きましたが。	炎は何日も前に消えたのに、手はまだ温かい。
+imagery_time	11	Though the candle went out years ago, the wax is still warm.	年ろうそくが外に前行きましたが、ろうはまだ暖かいです。	ろうそくの火は何年も前に消えたのに、蝋はまだ温かい。
+imagery_time	12	The guard who hid this key is long dead.	この鍵を隠れた衛兵は死んでいます。	この鍵を隠した衛兵はとうの昔に亡くなっている。
+imagery_time	13	The king is long dead, but his crown remains.	王は死んでいます。しかし、王冠は残っている。	王はとうの昔に亡くなっているが、その王冠は残っている。
+imagery_time	14	The shadow falls across the door.	影は扉の向こうで落ちます。	影は扉に落ちている。
+imagery_time	15	Moonlight still falls on the stone.	ムーンライトはまだ石で落ちます。	月明かりは今も石を照らしている。
+imagery_time	16	The city is gone, but its shadow still falls on the sea.	都市はなくなった。しかし、その影はまだ海で落ちます。	街はなくなったが、その影は今も海に落ちている。
+imagery_ellipsis	1	The sea took the captain. It left his boots behind.	船長は海に命を奪われた。 ブーツを残した。	船長は海に奪われた。後に残ったのは船長のブーツだった。
+imagery_ellipsis	2	The sea took the sailor but left his ring behind.	船乗りは海に命を奪われた。しかし、彼の指輪を出ました。	船乗りは海に奪われたが、指輪は残された。
+imagery_ellipsis	3	The storm took the ship but not its name.	嵐は船を取った。しかし、その名前。	船は嵐に奪われたが、その名前は残った。
+imagery_ellipsis	4	Time took her face, but not her voice.	時は顔を取った。しかし、彼女のボイス。	顔は時に奪われたが、声は残った。
+imagery_ellipsis	5	The tide took the boat but not the oars.	潮は小舟を取った。しかし、not the oars。	小舟は潮にさらわれたが、オールは残った。
+imagery_ellipsis	6	The sea gave back the shield, but not its owner.	海は盾を返しました、その持ち主。	海は盾を返したが、その持ち主は返さなかった。
+imagery_ellipsis	7	The river gave the sword back but kept the hand.	川は剣をあげました、backが、手を取っておきました。	川は剣を返したが、手は返さなかった。
+imagery_ellipsis	8	The ink faded. The promise did not.	インクは消えていきました。 約束。	インクは色あせた。約束は色あせなかった。
+imagery_ellipsis	9	The ink has faded, but the words have not.	インクは色あせているが、言葉は色あせていない。	インクは色あせているが、文字は色あせていない。
+imagery_ellipsis	10	The king returned. The queen did not.	王は戻りました。 女王。	王は戻った。女王は戻らなかった。
+imagery_ellipsis	11	The flame went out. The lantern did not.	炎は消えた。 ランターン。	炎は消えた。ランタンは消えなかった。
+imagery_ellipsis	12	The first bell rang, but the second did not.	最初の鈴は鳴っていた。しかし、2番目の。	最初の鈴は鳴ったが、二つ目の鈴は鳴らなかった。
+imagery_ellipsis	13	The door opened. The chest did not.	扉は開きました。 宝箱。	扉は開いた。宝箱は開かなかった。
+imagery_ellipsis	14	One flame has gone out. The other has not.	炎×1が行きました、外に。 他の。	一つの炎は消えている。もう一つの炎は消えていない。
+imagery_ellipsis	15	The portrait is gone, but not the smile.	肖像はなくなった。しかし、笑い。	肖像画はなくなったが、笑みは残っている。
+imagery_ellipsis	16	The blade is gone. Its shadow remains.	刃はなくなった。 影は残っている。	刃はなくなった。その影は残っている。
+imagery_ellipsis	17	The tower is gone. Its shadow still falls across the road.	塔はなくなった。 影は今も道に落ちている。	塔はなくなった。その影は今も道に落ちている。
+imagery_ellipsis	18	The names are gone, but the memories are not.	名前はなくなった。しかし、記憶はではありません。	名前はなくなったが、記憶は残っている。
+imagery_focus	1	The sea remembers the ship but not its captain.	海は船を覚えている。しかし、その船長。	海は船を覚えているが、その船長は覚えていない。
+imagery_focus	2	The ring remembers the hand that held it, but not the name of its owner.	指輪は自分を握っていた手を覚えている。しかし、その持ち主の名前。	指輪は自分を握っていた手を覚えているが、持ち主の名前は覚えていない。
+imagery_focus	3	The portrait remembers her eyes, but not her voice.	肖像画は彼女の目を覚えています、彼女のボイス。	肖像は彼女の目を覚えているが、声は覚えていない。
+imagery_focus	4	The blade has forgotten the battle, but not the blood.	刃は戦いを忘れている。しかし、血。	刃は戦いを忘れてしまったが、血は忘れていない。
+imagery_focus	5	The stone has forgotten the rain but remembers the river.	石は雨を忘れている。しかし、川を覚えています。	石は雨を忘れてしまったが、川を覚えている。
+imagery_focus	6	The mirror remembers the face and has forgotten the name.	鏡は顔を覚えていて、名前を忘れました。	鏡は顔を覚えていて、名前を忘れてしまった。
+imagery_focus	7	The sword remembers the hand that forged it. It has forgotten the hand that broke it.	剣は自分を鍛えた手を覚えている。 それはそれを壊した手を忘れました。	剣は自分を鍛えた手を覚えている。自分を壊した手を忘れてしまった。
+imagery_focus	9	The door no longer remembers the key that opened it.	扉は自分を開けた鍵を覚えていない。	扉はもう自分を開けた鍵を覚えていない。
+imagery_focus	10	The stone will never forget the name of the queen.	石は女王の名前を一度も忘れない。	石は女王の名前を決して忘れない。
+imagery_focus	11	The wind remembers every name but one.	風はすべての名前を覚えていますが、1つの。	風は一つを除いてすべての名前を覚えている。
+imagery_focus	13	The blade remembers its owner. Its owner does not remember it.	刃は持ち主を覚えている。 その持ち主はそれを覚えていません。	刃は持ち主を覚えている。持ち主は刃を覚えていない。
+imagery_focus	15	The wind remembers the tower, but the tower does not.	風は塔を覚えている。しかし、塔。	風は塔を覚えているが、塔は風を覚えていない。
+imagery_focus	16	The sea has forgotten every sailor but the first.	海はすべての船乗りを忘れましたが、先に。	海は最初の船乗りを除いて全員を忘れてしまった。
+imagery_final	1	The letter was found in the bag the guard hid under the bridge.	手紙はバッグで衛兵が橋の下で隠れたことを知られました。	手紙は衛兵が橋の下に隠した袋の中で見つかった。
+imagery_final	3	The last line of the book the queen never gave to her son is still legible.	本女王の続き列はまだ彼女の息子にレギブレをあげませんでした、is。	女王が息子にとうとう与えなかった本の最後の行はまだ読める。
+imagery_final	11	The guard returned without his dagger. The thief did not.	衛兵は短剣を持たずに戻った。 盗賊。	衛兵は短剣を持たずに戻った。盗賊は戻らなかった。
+imagery_final	17	The candle has gone out, but the stars have not.	ロウソクの火は消えているが、星々は消えていない。	ロウソクの火は消えているが、星は消えていない。
+imagery_final	21	The storm gave back the mast but kept the ship.	嵐はマストを返しましたが、船を取っておきました。	嵐は帆柱を返したが、船は返してくれなかった。
+imagery_final	23	The old sword remembers the hand that guided it, but not the face of the man who forged it.	古い剣は自分を操っていた手を覚えている。しかし、not the face of the man who forged it。	古い剣は自分を操っていた手を覚えているが、自分を鍛えた男性の顔は覚えていない。
+imagery_final	24	The sea has forgotten the ship the storm took, but remembers its name.	海は嵐に奪われた船を忘れてしまったが、名前を覚えている。	海は嵐に奪われた船を忘れてしまったが、その名前を覚えている。
+imagery_final	25	The hand that signed the letter is dust now. The debt is not.	今手紙を署名した手はほこりです。 借金はではありません。	手紙に署名した手は今や塵と化した。借りはまだ残っている。
+imagery_final	27	The fire took the house, but the cold took its owner.	炎は家を取ったが、寒さは持ち主を取った。	家は炎に奪われたが、持ち主の命を奪ったのは寒さだった。
+imagery_final	29	No one remembers who lit the lantern, or why it still burns.	誰もランターンを誰を攻撃されているか覚えていません、なぜまだ、それ、or burns。	誰がランタンに火をつけたのか、なぜ今も燃えているのか、誰も覚えていない。
+imagery_final	30	The bridge remembers every traveler it has carried.	橋はすべての旅人にそれを覚えています、has carried。	橋は自らが渡らせた旅人全員を覚えている。
+imagery_final	31	The flame went out hours ago, yet its shadow dances on the wall.	炎は何時間も前に消えた。それでも、その影は壁で踊ります。	炎は何時間も前に消えたのに、その影は今も壁の上で踊っている。
+imagery_final	32	The letter still bears the name of the guard who never sent it.	手紙にそれを送らないでください衛兵の熊名前を。	手紙には今も、とうとうそれを出さなかった衛兵の名前が記されている。
+imagery_final	33	The mirror has forgotten how to lie. Its owner has not.	鏡は嘘をつき方を忘れました。 その持ち主。	鏡は嘘のつき方を忘れてしまった。持ち主は忘れていない。
+imagery_final	34	What the tide failed to wash away, time erased.	どんな潮が離れて洗うのに失敗しましたか、時間は消えました。	潮でも洗い流せなかったものを、時が消し去った。
+imagery_final	35	The king returned without his crown. The crown returned without its king.	王は彼のクラウンなしで戻りました。 クラウンはその王なしで戻りました。	王は王冠を持たずに戻った。王冠は王を伴わずに戻った。
+imagery_final	36	A portrait of a woman whose smile outlived the city in which she was born.	女性の肖像画誰のどれアウトリヴェド街に彼女を、smile was born。	生まれ故郷の都市が滅びても笑みを残した女性の肖像。
+imagery_final	38	The bell is silent, though the hand that silenced it is long dead.	鐘は静かです、それを沈黙させた手が長いですが、死んでいます。	鈴を黙らせた手はとうの昔に朽ちたのに、鈴は沈黙したままだ。
+imagery_final	40	The pages are blank except for a question no one has dared to answer.	ページは質問を除いて答えるために誰も持っていません、dared。	誰もあえて答えようとしなかった問いが一つあるだけで、あとは白紙だ。

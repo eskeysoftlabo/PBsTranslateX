@@ -1,0 +1,29 @@
+# Compositional development checks. Not used as runtime entries.
+lore	A bronze brooch in the shape of an eagle.	鷲の形をした青銅のブローチ。
+lore	A pendant shaped like a crescent moon.	三日月の形をしたペンダント。
+lore	The symbols can only be seen in moonlight.	紋様は月明かりの下でしか見えない。
+lore	A drinking horn made of ivory.	象牙でできた角杯。
+lore	A portrait of an old man with an owl on his shoulder.	肩にフクロウを乗せた年老いた男性の肖像。
+lore	A statue of a woman with a sword in her hand.	手に剣を持った女性の像。
+lore	A painting of a soldier with a shield on his back.	背中に盾を背負った兵士の絵画。
+lore	The first page is missing.	最初のページがなくなっている。
+lore	The book is old, but the ink is fresh.	本は古いが、インクは新しい。
+lore	This dagger belonged to a guard shortly after the battle.	この短剣は戦いが終わった直後にある衛兵が持っていた。
+lore	Long before the war, this ring belonged to a priest.	この指輪は戦争が始まるずっと前にある司祭が持っていた。
+lore	The dagger is missing, but the scabbard remains.	短剣はなくなっているが、鞘は残っている。
+lore	The leather is old but still soft.	革は古いが、まだ柔らかい。
+lore	The ink is dry and the page is torn.	インクは乾いていて、ページは破れている。
+lore	The sword is old, yet its blade is still sharp.	剣は古いが、刃はまだ鋭い。
+lore	The letters are faded, but still legible.	文字は色あせているが、まだ読める。
+lore	The pages are yellow, but the ink is still wet.	ページは黄色いが、インクはまだ乾いていない。
+lore	This bottle is empty, but it still smells of cinnamon.	この瓶は空だが、まだシナモンの香りがする。
+lore	A silver brooch in the shape of a sleeping wolf.	眠る狼の形をした銀のブローチ。
+lore	The marks on the blade are faint.	刃の印はかすかだ。
+effect	Each stack reduces your Spell Resistance by 200 for 4 seconds.	1スタックにつき4秒間、呪文耐性が200減少する。
+effect	Increase your Armor by 125 per stack.	1スタックにつき防御力が125増加する。
+effect	For each stack, increase your Max Health by 300.	1スタックにつき最大体力が300増加する。
+effect	Each stack grants 50 Stamina Recovery.	1スタックにつきスタミナ再生が50増加する。
+chat	If I pick up the relic before the guard arrives, can I return in time?	衛兵が着く前に遺物を拾えば、時間内に戻れるかな？
+chat	If we take the flag before the enemies show up, can we escape?	敵が来る前に旗を拾えば、逃げ切れるかな？
+chat	If we grab the scroll after the guards leave can we get back safely?	衛兵が去った後に星霜の書を拾えば、無事に戻れるかな？
+chat	If we grab the scroll can we get back before the guards arrive?	星霜の書を拾えば、衛兵が着く前に戻れるかな？

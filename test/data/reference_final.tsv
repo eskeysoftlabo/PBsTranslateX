@@ -1,0 +1,44 @@
+lore	A portrait of the guard who found the crown the thief stole.	盗賊が盗んだ王冠を見つけた衛兵の肖像。
+lore	The sword the queen bought from the smith is broken.	女王が鍛冶師から買った剣は壊れている。
+lore	A chest in which the captain hid the map the king drew.	王が描いた地図を船長が隠した宝箱。
+lore	The door that the man who sold the ring opened is red.	指輪を売った男性が開けた扉は赤い。
+lore	The letter that the captain wrote and the queen signed is missing.	船長が書き、女王が署名した手紙がなくなっている。
+lore	A statue of the king whose sword was stolen.	剣を盗まれた王の像。
+lore	The first coin is warm, the one under it cold.	最初の硬貨は温かく、その下の硬貨は冷たい。
+lore	The river has swallowed the tower that the king built.	王が建てた塔は川に飲み込まれた。
+lore	The storm robbed the city of its light.	都市は嵐に光を奪われた。
+lore	The years have stolen the color from the portrait.	肖像は長い年月のうちに色を失った。
+lore	Even the strongest chain cannot hold the light.	どれほど丈夫な鎖でも光は捕らえられない。
+lore	The flute has forgotten how to sing.	笛は歌い方を忘れてしまった。
+lore	The old key opens every door except the queen's and the one the thief locked.	古い鍵は女王の扉と盗賊が鍵をかけた扉以外ならどの扉でも開けられる。
+lore	Every letter but the first and the one the king sent has been burned.	最初の手紙と王が出した手紙以外はどの手紙も燃やされている。
+lore	The lock won't turn unless the room is warm or the key is cold.	部屋が暖かいか、鍵が冷たい場合にしか錠は回らない。
+lore	No key opens the chest except hers or the one beneath the book.	宝箱を開ける鍵は彼女の鍵か本の下の鍵だけだ。
+lore	The ink remembers what the hand that wrote this letter has forgotten.	インクはこの手紙を書いた手が忘れたことを覚えている。
+lore	A map of the city the river forgot to swallow.	川が飲み込み忘れた都市の地図。
+lore	The guard who found the key has never seen the door it opens.	鍵を見つけた衛兵は、その鍵で開く扉を一度も見たことがない。
+lore	The tower through which the queen fled is older than the bridge.	女王が逃げた塔は橋よりも古い。
+lore	The name that no one remembers is still visible on the blade.	刃にはまだ誰も覚えていない名前が見える。
+lore	The last page of the book that the fire spared is blank.	炎を免れた本の最後のページは白紙だ。
+lore	The rain has washed away the name, but not the promise.	雨に名前は洗い流されたが、約束は残っている。
+lore	A bell that refuses to ring unless the room is empty.	部屋が空にならないと鳴ろうとしない鈴。
+lore	The wind remembers the name of every sailor the sea has taken.	風は海に命を奪われた船乗り全員の名前を覚えている。
+lore	The old door refuses to open, even in the rain.	雨の中でも古い扉はどうしても開かない。
+lore	This sword has tasted neither battle nor blood.	この剣は戦いも血の味も知らない。
+lore	No one but its maker and the queen can lift this blade.	作り手と女王しかこの刃を持ち上げられない。
+lore	The chest will not open unless both locks are turned together.	2つの錠を同時に回さないと宝箱は開かない。
+lore	Every name except mine and the one on the last page has faded.	私の名前と最後のページの名前以外はどの名前も色あせている。
+lore	The candle burns only when no one is watching.	誰も見ていないときだけロウソクは燃える。
+lore	All the pages but one have been torn out. Nobody remembers why.	1ページを除いてページはすべて破り取られている。その理由は誰も覚えていない。
+effect	You cannot earn another stack until the effect ends unless you resurrect an ally.	味方を蘇生しない限り、効果が終了するまで次のスタックは得られない。
+effect	Unless you interrupt or block an attack, this effect cannot activate until you enter combat.	攻撃を妨害するか防御しない限り、戦闘に入るまでこの効果は発動しない。
+effect	After you leave combat, you cannot gain additional stacks for 7 seconds unless you heal an ally.	戦闘を離れた後、味方を回復しない限り、7秒間追加のスタックを得られない。
+effect	While this effect is active, you cannot earn stacks unless you heal an ally and dodge an attack.	味方を回復し、かつ攻撃を回避する場合を除き、この効果が有効な間はスタックを得られない。
+effect	You cannot gain another stack for 12 seconds unless you kill an enemy or an ally dies.	敵を倒すか味方が倒れない限り、12秒間次のスタックを得られない。
+effect	When the last stack expires, you cannot gain more stacks for 8 seconds unless you block or interrupt an attack.	最後のスタックが切れると、攻撃を防御するか妨害しない限り、8秒間追加のスタックを得られない。
+chat	Can we get our flag back before the guards find out we dropped it?	自軍の旗を落としたのが衛兵にばれる前に取り戻せるかな？
+chat	Think we can take back our scroll before the boss realizes we lost it?	自軍の星霜の書を失ったとボスに気づかれる前に取り戻せると思う？
+chat	Can I get back before they notice I stole the relic?	遺物を盗んだと気づかれる前に戻れるかな？
+chat	Can we grab the scroll and get back before the guards notice we took it?	星霜の書を取って、取ったと衛兵に気づかれる前に戻れるかな？
+chat	Think we can get it back before anyone finds out we lost the scroll?	星霜の書を失ったのが誰かにばれる前に取り戻せると思う？
+chat	Can we get the flag back without them knowing we ever lost it?	旗を失ったことに気づかれずに取り戻せるかな？

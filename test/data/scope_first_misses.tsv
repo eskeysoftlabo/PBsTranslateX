@@ -1,0 +1,58 @@
+# panel	category	row within category	input	first result	reference
+scope_dev	lore	1	The letter has never been opened.	手紙は行って開いていたことがありません。	手紙は一度も開けられたことがない。
+scope_dev	lore	2	The letter has not been opened yet.	手紙はまだ開いていません。	手紙はまだ開けられていない。
+scope_dev	lore	3	The letter has already been opened.	手紙はもう開いていました。	手紙はすでに開けられている。
+scope_dev	lore	4	The letter had never been opened.	手紙は行って開いていたことがありません。	手紙は一度も開けられたことがなかった。
+scope_dev	lore	5	The letter has been opened twice.	手紙は二度開いていました。	手紙は2回開けられている。
+scope_dev	lore	6	The crown was never worn.	王冠は一度も身に着けられなかった。	王冠は一度もかぶられなかった。
+scope_dev	lore	7	The crown has never been worn by a king.	クラウンは王でウォーンに行ったことがありません。	王冠はとある王に一度もかぶられたことがない。
+scope_dev	lore	8	An old sword that has never been used.	古い剣は使われています。	一度も使われたことがない古い剣。
+scope_dev	lore	9	A portrait of a queen who never wore this crown.	結局この王冠を身に着けなかったとある女王の肖像。	この王冠を一度もかぶらなかった女王の肖像。
+scope_dev	lore	10	This door no longer opens.	この扉はもはや開きます。	この扉は今はもう開かない。
+scope_dev	lore	12	The owner has never opened this box.	持ち主はこの箱を開けたことがありません。	持ち主はこの箱を一度も開けたことがない。
+scope_dev	lore	13	No key fits this lock.	鍵はこの鍵に合いません。	どの鍵もこの錠に合わない。
+scope_dev	lore	14	This key doesn't fit the lock.	この鍵は鍵に合いません。	この鍵は錠に合わない。
+scope_dev	lore	15	A painting of a village that no longer exists.	もはや存在する村の絵画。	今はもう存在しない村の絵画。
+scope_dev	lore	16	There are no words on this page.	このページに単語はありません。	このページには文字がない。
+scope_dev	lore	17	There is still a drop of blood on the blade.	まだ刃に血のドロップがあります。	刃にはまだ血が一滴残っている。
+scope_dev	lore	19	The ring is not as heavy as it looks.	指輪は見ません。	指輪は見た目ほど重くない。
+scope_dev	lore	20	The blade is sharper than the sword.	刃は剣より鋭いです。	剣より刃のほうが鋭い。
+scope_dev	lore	21	The cup is as cold as winter rain.	カップは雨が降ります。	杯は冬の雨のように冷たい。
+scope_dev	lore	22	A drop of blood clings to the edge.	血のドロップが端にしがみつきます。	刃先には血が一滴だけ残っている。
+scope_dev	lore	23	The guard left the door open.	衛兵は扉を出ました、open。	衛兵は扉を開けたままにした。
+scope_dev	lore	24	Someone has crossed out the last word.	誰かが最後の単語を外に渡りました。	誰かが最後の言葉を線で消している。
+scope_dev	effect	1	You can gain only two stacks every 5 seconds.	あなたはスタックすべての5秒×2だけを得られます。	スタックは5秒につき2つしか得られない。
+scope_dev	effect	2	You may only gain one stack every 10 seconds.	あなたはだけ1つの固まりすべての10秒を得るかもしれません。	スタックは10秒につき1つしか得られない。
+scope_dev	chat	1	Think we can get back before they see us?	彼らが私たちを見る前に戻ってこられると思います？	見つかる前に戻れると思う？
+scope_dev	chat	2	Can we sneak back before the guards spot us?	私たちは以前にNPC衛兵枠に私たちを隠密して援護できますか？	衛兵に見つかる前にこっそり戻れるかな？
+scope_transfer	lore	1	No one has ever worn this amulet.	誰も今までウォーンにこのアミュレットを持っていません。	このアミュレットは誰も身に着けたことがない。
+scope_transfer	lore	2	This box has never been locked.	この箱は鍵をかけられたことがありません。	この箱は一度も施錠されたことがない。
+scope_transfer	lore	3	Not all of the pages have been torn out.	外にページのすべてのにトーンを、have been。	すべてのページが破り取られたわけではない。
+scope_transfer	lore	4	None of the letters have been read.	手紙のなしは読まれている。	どの手紙も読まれていない。
+scope_transfer	lore	5	This seal has not yet been broken.	この印章はまだ壊されていない。	この封印はまだ破られていない。
+scope_transfer	lore	6	The book has been read, but the letter has not.	本は読まれている。しかし、手紙。	本は読まれているが、手紙は読まれていない。
+scope_transfer	lore	7	The lock has been broken and repaired many times.	鍵は壊れていて、何度も修理しました。	錠は何度も壊されては修理されている。
+scope_transfer	lore	8	The key no longer fits this door.	鍵はこの扉に今はもう合わない。	鍵は今はもうこの扉に合わない。
+scope_transfer	lore	9	The blade has never been sharpened or polished.	刃は鋭利に行ったことがありません、or polished。	刃は一度も研がれたり磨かれたりしたことがない。
+scope_transfer	lore	10	A name has been scratched out.	名前は削り取られている。	名前が削り取られている。
+scope_transfer	lore	12	The armor is not as light as it seems.	防具はそれを火をつけません、as as seems。	鎧は見た目ほど軽くない。
+scope_transfer	lore	13	This mirror is as dark as a moonless night.	この鏡はムーンレス夜と同じくらい暗いです。	この鏡は月のない夜のように暗い。
+scope_transfer	lore	15	The blade drinks the blood of its victims.	刃はその被害者の血を飲みます。	刃は犠牲者の血を吸う。
+scope_transfer	lore	16	The old house seems to be asleep.	古い家は眠っているために見えます。	古い家は眠っているようだ。
+scope_transfer	lore	17	A sword that has never drawn blood.	血を一度も描いたことがない剣。	一度も血を流させたことがない剣。
+scope_transfer	lore	18	This blade has seen better days.	もっといい日この刃は見ました。	この刃も今ではすっかり傷んでいる。
+scope_transfer	lore	19	Only the last page has been removed.	続きページだけ、has been removed。	最後のページだけが取り除かれている。
+scope_transfer	lore	21	The door has been left open.	扉は開きます。	扉は開けたままになっている。
+scope_transfer	lore	22	The words have been written in blood.	単語は血で書かれました。	文字は血で書かれている。
+scope_transfer	lore	23	No trace of ink remains.	どのインクの痕跡も残らない。	インクの痕跡は少しも残っていない。
+scope_transfer	lore	24	The silver ring looks like gold, but it is not.	銀の指輪は金に見える。しかし、それはではありません。	銀の指輪は金に見えるが、金ではない。
+scope_final	lore	11	Only the cover is wet, not the pages.	覆いだけに濡れたを、is、ページ。	濡れているのは表紙だけで、ページは濡れていない。
+scope_final	lore	12	No one knows why the candle never burns down.	誰もろうそくがなぜ一気に倒さないか知りません。	なぜろうそくが決して燃え尽きないのか、誰も知らない。
+scope_final	lore	22	A dagger that has been hidden under the floor for years.	持っているダガーは床の下に年間隠れています。	長年床下に隠されていた短剣。
+scope_final	lore	23	The portrait has been painted over, but the eyes are still visible.	肖像画は塗られています。しかし、目はまだ見える。	肖像は上塗りされているが、両目はまだ見える。
+scope_final	lore	24	The letter must have been written before the war.	手紙は戦争の前に書かれたに違いありません。	手紙は戦争の前に書かれたに違いない。
+scope_final	lore	34	The old walls remember every battle.	古い壁はすべての戦いを覚えています。	古い壁はすべての戦いを覚えている。
+scope_final	lore	35	The ink is black as night and the paper thin as a leaf.	インクは夜と紙に薄いを葉を黒いです、as as。	インクは夜のように黒く、紙は葉のように薄い。
+scope_final	lore	36	The sea has eaten away at the edges of this map.	海はこのマップの端で離れて食べました。	この地図の縁は潮にむしばまれている。
+scope_final	effect	4	You cannot gain another stack until this effect ends.	あなたカノトに別の固まりをこの効果を、gain until ends。	この効果が終了するまで次のスタックは得られない。
+scope_final	chat	4	Think we can get in without anyone seeing us?	私たちが誰かなしで私たちを見ることをもらえると思ってください？	誰にも見つからずに入れると思う？

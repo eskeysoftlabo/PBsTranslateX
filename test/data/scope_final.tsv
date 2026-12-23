@@ -1,0 +1,48 @@
+# Negation and quantifiers
+lore	Not every key has been used.	すべての鍵が使われたわけではない。
+lore	None of the locks have been repaired.	どの錠も修理されていない。
+lore	Not all of the letters are legible.	すべての手紙が読めるわけではない。
+lore	No one has ever opened this door.	この扉は誰も開けたことがない。
+lore	This key doesn't fit any lock.	この鍵はどの錠にも合わない。
+lore	A sketch of a castle that no longer exists.	今はもう存在しない城のスケッチ。
+lore	The first page is not missing, but the last page is.	最初のページはなくなっていないが、最後のページはなくなっている。
+lore	The bell no longer rings.	鈴は今はもう鳴らない。
+lore	This ring is not as cold as it seems.	この指輪は見た目ほど冷たくない。
+lore	No trace of the old city remains.	古い都市の痕跡は少しも残っていない。
+lore	Only the cover is wet, not the pages.	濡れているのは表紙だけで、ページは濡れていない。
+lore	No one knows why the candle never burns down.	なぜろうそくが決して燃え尽きないのか、誰も知らない。
+# Perfect constructions and passive voice
+lore	This silver amulet has never been worn.	この銀のアミュレットは一度も身に着けられたことがない。
+lore	The last line has been crossed out.	最後の行は線で消されている。
+lore	The name of the king has already been erased.	王の名前はすでに消されている。
+lore	The sword had never been drawn.	剣は一度も抜かれたことがなかった。
+lore	The door has been opened and closed many times.	扉は何度も開けられては閉められている。
+lore	The first letter has been sent, but the second letter hasn't.	最初の手紙は送られているが、2番目の手紙は送られていない。
+lore	The blade has been polished but never sharpened.	刃は磨かれているが、一度も研がれたことがない。
+lore	The chest hasn't been unlocked yet.	宝箱はまだ解錠されていない。
+lore	The last page of the book has been torn out.	本の最後のページは破り取られている。
+lore	A dagger that has been hidden under the floor for years.	長年床下に隠されていた短剣。
+lore	The portrait has been painted over, but the eyes are still visible.	肖像は上塗りされているが、両目はまだ見える。
+lore	The letter must have been written before the war.	手紙は戦争の前に書かれたに違いない。
+# Figurative language and descriptions
+lore	The water is as dark as a starless night.	水は星のない夜のように暗い。
+lore	The dagger drinks blood.	短剣は血を吸う。
+lore	The gem swallows the sunlight.	宝石は日光を吸い込む。
+lore	This silver mirror catches the moonlight.	この銀の鏡は月明かりを受けて輝く。
+lore	A knife that has never tasted blood.	一度も血を吸ったことがないナイフ。
+lore	This old shield has seen better days.	この古い盾も今ではすっかり傷んでいる。
+lore	This stone looks like silver, but it isn't.	この石は銀に見えるが、銀ではない。
+lore	The village seems to be asleep.	村は眠っているようだ。
+lore	The wind sounds like a whisper.	風はささやきのように聞こえる。
+lore	The old walls remember every battle.	古い壁はすべての戦いを覚えている。
+lore	The ink is black as night and the paper thin as a leaf.	インクは夜のように黒く、紙は葉のように薄い。
+lore	The sea has eaten away at the edges of this map.	この地図の縁は潮にむしばまれている。
+# Effects and chat
+effect	You may gain only two stacks every 7 seconds.	スタックは7秒につき2つしか得られない。
+effect	You can only gain one stack every 0.5 seconds.	スタックは0.5秒につき1つしか得られない。
+effect	This effect cannot trigger more than once every 15 seconds.	この効果は15秒につき最大1回しか発動しない。
+effect	You cannot gain another stack until this effect ends.	この効果が終了するまで次のスタックは得られない。
+chat	Think we can sneak out before the guard sees us?	衛兵に見つかる前にこっそり抜け出せると思う？
+chat	Do you think I can sneak back before the enemies spot me?	敵に見つかる前にこっそり戻れると思う？
+chat	Can we get back before the guards notice us?	衛兵に見つかる前に戻れるかな？
+chat	Think we can get in without anyone seeing us?	誰にも見つからずに入れると思う？

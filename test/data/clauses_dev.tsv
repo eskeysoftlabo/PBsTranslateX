@@ -1,0 +1,29 @@
+# Development pass, evaluated before the second revision.
+lore	An old bronze bell, silent even when struck.	叩いても音がしない古い青銅の鈴。
+lore	What looks like blood is actually rust.	血に見えるものは実は錆だ。
+lore	Whoever carved this mask never wore it.	この仮面の彫り手は、結局これを身に着けなかった。
+lore	Once a queen's crown, now a child's toy.	かつては女王の王冠、今では子供のおもちゃだ。
+lore	The book is intact, but nobody knows who wrote it.	本は無傷だが、誰が書いたのかは誰も知らない。
+lore	The ink is old, yet the signature is barely visible.	インクは古いが、署名はかろうじて見える。
+lore	What smells like honey tastes like poison.	蜂蜜の香りがするものは毒の味がする。
+lore	A dagger that looks like a key.	鍵に見える短剣。
+lore	The markings are too faint to decipher.	印はかすれていて解読できない。
+lore	No one knows why this bell still rings.	なぜこの鈴が今でも鳴っているのか、誰も知らない。
+lore	The key is missing, yet the lock is still open.	鍵がなくなっているが、錠はまだ開いている。
+lore	A portrait of a woman whose name has been forgotten.	名前を忘れ去られた女性の肖像。
+lore	Once bright red, the cloth is now almost black.	かつては鮮やかな赤だった布も今ではほとんど黒い。
+lore	A flute that makes no sound.	音がしない笛。
+lore	Even in the rain, this torch burns.	雨の中でも、この松明は燃えている。
+lore	This blade has never tasted blood.	この刃は一度も血を吸ったことがない。
+lore	The last word is missing, but the rest of the letter is legible.	最後の言葉がなくなっているが、手紙の残りは読める。
+lore	The stone is as cold as ice.	石は氷のように冷たい。
+lore	The old man is gone, but his dog still sleeps by the fire.	年老いた男性はいなくなったが、飼い犬は今でも炎のそばで眠っている。
+lore	The writing has faded beyond recognition.	文字は判別できないほど色あせている。
+lore	This ring was once a coin.	この指輪はかつて硬貨だった。
+lore	Though cracked, the mirror still shines.	ひびが入っているが、鏡は今でも輝いている。
+lore	This old box is empty except for a single feather.	この古い箱には羽根が1枚入っているだけだ。
+lore	What was once a shield is now a table.	かつて盾だったものは今ではテーブルだ。
+effect	This effect cannot occur more than once every 3 seconds.	この効果は3秒につき最大1回しか発動しない。
+effect	The effect can trigger once every 12 seconds.	この効果は12秒につき最大1回発動する。
+chat	Can I get back before they cut me off?	退路を断たれる前に戻れるかな？
+chat	If we grab the flag can we make it back before the enemy cuts us off?	旗を拾えば、敵に退路を断たれる前に戻れるかな？

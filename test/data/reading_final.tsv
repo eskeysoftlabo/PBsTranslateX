@@ -1,0 +1,39 @@
+# Final comparison. References written after the runtime was frozen and before either release was scored.
+# 1-16. Recombine the semantic roles and vocabulary used during development.
+lore	A small painting of a bard with a crow on his shoulder.	肩にカラスを乗せた吟遊詩人の小さな絵画。
+lore	A glass bottle in the shape of a sleeping cat.	眠る猫の形をしたガラスの瓶。
+lore	The sword is rusty, yet its edge is still sharp.	剣は錆びているが、刃先はまだ鋭い。
+lore	A wooden mask carved in the shape of a lion.	獅子の形に彫られた木製の仮面。
+lore	The ink is still wet, but the words are already faint.	インクはまだ乾いていないが、言葉はすでにかすかだ。
+lore	This silver ring was made shortly before the war.	この銀の指輪は戦争が始まる直前に作られた。
+lore	A statue of a young warrior with an axe over his shoulder.	肩に斧を担いだ若い戦士の像。
+lore	The first page is torn, and the last few lines are no longer legible.	最初のページは破れていて、最後の数行はもう読めない。
+lore	The scratches on the lid are barely visible.	蓋の傷はかろうじて見える。
+lore	This wooden bowl is empty, but it still smells of garlic.	この木製の器は空だが、まだニンニクの香りがする。
+lore	A small box containing a handful of silver rings.	銀の指輪がひとつかみ入った小さな箱。
+lore	Only the initials on the back are readable.	裏側の頭文字しか読めない。
+lore	The inscription has faded, yet you can still read the first line.	碑文は色あせているが、まだ最初の行が読める。
+lore	This spear belonged to a knight just after the siege.	この槍は包囲戦が終わった直後にある騎士が持っていた。
+lore	The pages are old, but the writing is still clear.	ページは古いが、文字はまだはっきりしている。
+lore	The fire went cold years ago.	炎は何年も前に消えた。
+# 17-28. Freer descriptions, including ellipsis, comparisons and relative clauses.
+lore	This blade is warm to the touch, even in the snow.	雪の中でも刃に触れると温かい。
+lore	The owner is missing, but the dog still waits by the door.	持ち主は行方不明だが、犬は今でも扉のそばで待っている。
+lore	A chipped cup that smells faintly of honey.	ほんのり蜂蜜の香りがする、縁の欠けた杯。
+lore	The scent of mint lingers in this wooden box.	この木製の箱にはミントの香りが残っている。
+lore	No one remembers who carved this wooden owl.	この木製のフクロウを彫ったのが誰か、覚えている者はいない。
+lore	What looks like gold is only paint.	金に見えるものはただの塗料だ。
+lore	A tiny silver bell, silent even when shaken.	振っても音がしない小さな銀の鈴。
+lore	This ancient ring is said to bring good luck to its owner.	この古代の指輪は持ち主に幸運をもたらすと言われている。
+lore	The name on the inside is too faint to read.	内側の名前はかすれていて読めない。
+lore	Once a soldier's shield, now a serving tray.	かつては兵士の盾、今では給仕用の盆だ。
+lore	An old map with a tiny ship drawn on the back.	裏側に小さな船が描かれた古い地図。
+lore	Whoever wrote this letter never sent it.	この手紙の書き手は、結局これを出さなかった。
+effect	For each stack, increase your Weapon Damage by 64 for 7 seconds.	1スタックにつき7秒間、武器ダメージが64増加する。
+effect	Each stack increases your Health Recovery by 85.	1スタックにつき体力再生が85増加する。
+effect	When you take damage, gain 2 stacks of Fury for 3 seconds.	ダメージを受けると、3秒間、「憤怒」を2スタック得る。
+effect	The effect cannot trigger more than once every 9 seconds.	この効果は9秒につき最大1回しか発動しない。
+chat	If we pick up the scroll before the boss wakes up can we return safely?	ボスが目を覚ます前に星霜の書を拾えば、無事に戻れるかな？
+chat	What if the tank takes the relic after the healer arrives?	ヒーラーが着いた後にタンクが遺物を拾ったらどうかな？
+chat	If I use the portal can I get back before the enemies show up?	ポータルを使えば、敵が来る前に戻れるかな？
+chat	Can we make it back before they cut us off?	退路を断たれる前に戻れるかな？

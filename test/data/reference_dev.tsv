@@ -1,0 +1,31 @@
+lore	The door that the king sealed is open.	王が封をした扉は開いている。
+lore	The letter the guard sent has been torn.	衛兵が出した手紙は破られている。
+lore	A sword that the smith who made this ring forged.	この指輪を作った鍛冶師が鍛えた剣。
+lore	The map that the captain drew is still legible.	船長が描いた地図はまだ読める。
+lore	A portrait of the woman whose ring was stolen.	指輪を盗まれた女性の肖像。
+lore	A chest in which a thief hid the crown.	盗賊が王冠を隠した宝箱。
+lore	The key opens every door except the one the guard locked.	鍵は衛兵が鍵をかけた扉以外ならどの扉でも開けられる。
+lore	Every name but the one on the cover has been erased.	表紙の名前以外はどの名前も消されている。
+lore	The last page has been torn out, but not the one before it.	最後のページは破り取られているが、その前のページは破り取られていない。
+lore	A key that fits every lock except the one it was forged for.	どの錠にでも合うのに、本来の錠だけには合わない鍵。
+lore	The first coin has never been cleaned, nor has the one under it.	最初の硬貨は一度も掃除されたことがなく、その下の硬貨も一度も掃除されたことがない。
+lore	The first painting is beautiful, the second unfinished.	最初の絵画は美しく、2つ目の絵画は未完成だ。
+lore	Time has stolen the color from the tapestry.	タペストリーは時の流れに色を奪われた。
+lore	The sun has stolen the color from this once red banner.	かつては赤かったこの旗も、太陽に色を奪われた。
+lore	The years have robbed the blade of its edge.	刃は長い年月のうちに切れ味を失った。
+lore	The wind whispers through the cracks.	ひびの間を風がささやくように吹き抜ける。
+lore	The fire has devoured the last page.	最後のページは炎に焼き尽くされた。
+lore	Even the strongest chain cannot hold a shadow.	どれほど丈夫な鎖でも影は捕らえられない。
+lore	Even the sharpest sword cannot cut this rope.	どれほど鋭い剣でもこのロープは切れない。
+lore	The last line is blank except for a single name.	最後の行は名前が1つあるだけで、あとは白紙だ。
+lore	All the coins but one have been stolen. Nobody knows when.	1枚を除いて硬貨はすべて盗まれている。いつのことかは誰も知らない。
+lore	The door will not open unless the key is warm and the room is dark.	鍵が温かく、部屋が暗くないと扉は開かない。
+lore	The door won't open unless the key is warm or the lock is broken.	鍵が温かいか、錠が壊れていない限り、扉は開かない。
+lore	The first key opens every door except the king's and the one behind the throne.	最初の鍵は王の扉と玉座の裏の扉以外ならどの扉でも開けられる。
+effect	Unless you block an attack, you cannot gain stacks until the last stack expires.	攻撃を防御しない限り、最後のスタックが切れるまでスタックを得られない。
+effect	You cannot gain stacks until this effect expires unless you dodge an attack.	攻撃を回避しない限り、この効果が切れるまでスタックを得られない。
+effect	You cannot earn another stack for 10 seconds unless you kill an enemy or block an attack.	敵を倒すか攻撃を防御しない限り、10秒間次のスタックを得られない。
+effect	This effect cannot trigger again until you leave combat, unless you defeat an enemy.	敵を倒さない限り、戦闘を離れるまでこの効果は再発動しない。
+chat	Can we get the scroll back before they realize we lost it?	星霜の書を失ったと気づかれる前に取り戻せるかな？
+chat	Think I can get the relic back before anyone finds out I dropped it?	遺物を落としたのが誰かにばれる前に取り戻せると思う？
+chat	Can we get back before the guards know we took the flag?	旗を取ったと衛兵に知られる前に戻れるかな？

@@ -1,0 +1,33 @@
+# New combinations presented after the first development pass.
+lore	A gold ring in the shape of a coiled serpent.	とぐろを巻いた蛇の形をした金の指輪。
+lore	A faded painting of a hunter with a falcon on his arm.	腕にハヤブサを乗せた狩人の色あせた絵画。
+lore	A tiny statue of a child with a flower in her hand.	手に花を持った子供の小さな像。
+lore	A silver pendant shaped like a leaf.	葉の形をした銀のペンダント。
+lore	A portrait of a queen with a necklace around her neck.	首に首飾りを掛けたとある女王の肖像。
+lore	This wooden box is empty, but it still smells of mint.	この木製の箱は空だが、まだミントの香りがする。
+lore	The pages are intact, yet the cover is missing.	ページは無傷だが、表紙がなくなっている。
+lore	The old lock is broken and the key is missing.	古い錠は壊れていて、鍵がなくなっている。
+lore	The scratches on this shield are still visible.	この盾の傷はまだ見える。
+lore	These carvings can only be seen in starlight.	これらの彫刻は星明かりの下でしか見えない。
+lore	This axe belonged to a soldier long after the war.	この斧は戦争が終わったずっと後にある兵士が持っていた。
+lore	The wax seal is broken, but the letter is still legible.	封蝋は壊れているが、手紙はまだ読める。
+lore	This blade was forged before the invasion.	この刃は侵攻が始まる前に鍛えられた。
+lore	A clay cup with a wolf painted on the rim.	縁に狼が描かれた粘土の杯。
+lore	The last of the embers went cold long ago.	最後の残り火もとうの昔に消えた。
+lore	This hunting horn once belonged to a Nord king.	この狩猟笛はかつてノルドの王のものだった。
+lore	The ink has faded, but you can still make out a name.	インクは色あせているが、まだ名前が読み取れる。
+lore	A bronze mask with a crack across its face.	顔にひびが走った青銅の仮面。
+lore	A leather pouch containing a handful of old coins.	古い硬貨がひとつかみ入った革の小袋。
+lore	The lid is missing, but the hinges are intact.	蓋がなくなっているが、蝶番は無傷だ。
+lore	Only the first few words are legible.	最初の数語しか読めない。
+lore	An ivory comb carved in the shape of a bird.	鳥の形に彫られた象牙の櫛。
+lore	The chain is rusty but still strong.	鎖は錆びているが、まだ丈夫だ。
+lore	The blade is dull, yet the handle is beautifully carved.	刃は鈍いが、取っ手には美しい彫刻が施されている。
+effect	Each stack increases your Maximum Magicka by 155 for 8 seconds.	1スタックにつき8秒間、最大マジカが155増加する。
+effect	Increase your Weapon Damage by 90 per stack for 6 seconds.	1スタックにつき6秒間、武器ダメージが90増加する。
+effect	When you take damage, gain a stack of Focus for 4 seconds.	ダメージを受けると、4秒間、「集中」を1スタック得る。
+effect	This effect can occur once every 1.5 seconds and can stack up to 7 times.	この効果は1.5秒につき最大1回発動する。最大7回まで累積する。
+chat	If I picked up the scroll after the enemy left, could I get back safely?	敵が去った後に星霜の書を拾えば、無事に戻れるかな？
+chat	If we take the relic before the boss wakes up can we get back in time?	ボスが目を覚ます前に遺物を拾えば、時間内に戻れるかな？
+chat	If the guards get here first we have to run.	衛兵が先に着いたら逃げないと。
+chat	what if the healer uses the portal before the tank dies?	ヒーラーがタンクが倒れる前にポータルを使ったらどうかな？

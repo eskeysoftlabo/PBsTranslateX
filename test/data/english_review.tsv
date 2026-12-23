@@ -1,0 +1,85 @@
+# cycle	category	English	Japanese reference
+a	long	If you're still short a healer, I can switch after this run. Don't pull until I'm back.	まだヒーラーが足りなければこの周回が終わったら代われます。戻るまで戦闘を始めないでください。
+a	long	If the healer is still loading, please don't start the fight. Wait for the tank.	ヒーラーがまだロード中なら戦闘を始めないでください。タンクを待ってください。
+a	long	Once everyone is ready, we can run vSS. If we wipe again, let's take a break.	みんなの準備ができたらvSSに行けます。また全滅したら休憩しましょう。
+a	long	Can you hold onto that ring for me until I switch to the character that needs it?	その指輪が必要なキャラに切り替えるまで取っておいてもらえますか？
+a	long	I can't stay for another run because I have to get up early tomorrow.	明日は早起きしないといけないので、もう1周はできません。
+a	long	Please don't open the chest until everyone is here. If you need the quest, let me know.	全員が揃うまで宝箱を開けないでください。クエストが必要なら教えてください。
+a	short	need 1 dd last boss only no rush	ラスボスのみDPS1人募集。急ぎません。
+a	short	lf2m 1t 1h vdsr hm link clear pst	vDSRハードモードでタンクとヒーラーをあと1人ずつ募集。クリア実績を添えてささやいてください。
+a	short	lfm vKA 10/12 need 2dd	vKAで12人中10人。DPS2人募集。
+a	short	heal lf grp for vet pledges inv pls	ヒーラーでベテランの誓いに参加希望、招待してください。
+a	short	wtb 11 kuta 2.3k ea cod	クタ11個を1個2.3kで買います。代金引換で。
+a	short	healer dc brb 2m dont pull	ヒーラーが回線落ち。2分で戻るので戦闘を始めないでください。
+a	social	You made my day. Thanks for sticking around!	本当にうれしかったです。残ってくれてありがとう！
+a	social	Gotta head out, catch you all tomorrow if I get home in time.	そろそろ出かけます。間に合うように帰れたらまた明日。
+a	social	Could you give me a hand with this quest when you're free?	手が空いたらこのクエストを手伝ってもらえますか？
+a	social	I owe you one. Let me know if you ever need help.	この借りは今度返します。手伝いが必要になったらいつでも教えてください。
+b	long	We already have a tank, so we only need two more DPS for vSS.	タンクはもういるので、vSSにはあとDPSが2人必要です。
+b	long	If we wipe again don't leave, we'll explain the mechanics before we pull.	また全滅しても抜けないでください。戦闘を始める前にギミックを説明します。
+b	long	Don't start until the healer is back and everyone has the quest.	ヒーラーが戻って全員がクエストを受けるまで始めないでください。
+b	long	I was going to call it a night, but I can help you finish the dungeon if you want.	今夜はもう終わりにするつもりでしたが、よければダンジョンを終えるのを手伝えます。
+b	long	When you're free could you port to me and share the daily?	手が空いたら、私のところに飛んできてデイリーを共有してもらえますか？
+b	long	I don't think I can make it tonight. If you find another healer, go ahead without me.	今夜は参加できそうにありません。別のヒーラーが見つかったら私抜きで進んでください。
+b	long	Please don't sell the necklace before I get back. I still need it for my collection.	私が戻る前にネックレスを売らないでください。コレクション用にまだ必要です。
+b	long	You don't have to wait for me if you're in a hurry. I'll catch up.	急いでいるなら私を待たなくて大丈夫です。あとで追いつきます。
+b	short	lf2m vss need 1tank 1heal pst	vSSであと2人、タンク1人とヒーラー1人募集。ささやいてください。
+b	short	lfm 1h 2dd vka 9/12 kwtd	vKAで12人中9人、ヒーラー1人とDPS2人募集。ギミック理解者限定。
+b	short	lf1m vcr+2 dd last boss only pst	vCR+2のラスボスだけ、DPSあと1人募集。ささやいてください。
+b	short	need 1t 1h for vet pledges got 2dd	ベテランの誓いでタンク1人とヒーラー1人募集。DPSは2人います。
+b	short	lf2dd rnd got tank and heal	ランダムノーマルダンジョンでDPS2人募集。タンクとヒーラーはいます。
+b	short	brb bio 2 min dont start yet	トイレ休憩。2分で戻るので、まだ始めないでください。
+b	short	lf port to summerset pls stuck in combat	サマーセットへの移動を手伝ってください。戦闘状態が解除されません。
+b	short	dc mid fight reinv pls	戦闘中に回線が落ちました。再招待お願いします。
+b	social	no worries take your time ill wait	気にしないで、ゆっくりでいいよ。待ってるよ。
+b	social	Thanks for the heads up. I'll keep that in mind.	先に教えてくれてありがとう。覚えておきます。
+b	social	Sorry, something came up. Can we do this another time?	ごめんなさい、急用ができました。また今度でもいいですか？
+b	social	My bad, I thought everyone was ready.	ごめん、みんな準備ができていると思っていました。
+# Comparison with the intermediate build, before the third adjustment.
+c	long	If the tank is still loading, please don't go in. I'll catch up.	タンクがまだロード中なら中に入らないでください。あとで追いつきます。
+c	long	When you get a chance could you check the price of rosin and send me some heartwood?	時間があるときにロジンの相場を確認して、私に心材を少し送ってもらえますか？
+c	long	If you're still short a tank, I can join vKA after dinner. I'll let you know as soon as I get home.	まだタンクが足りなければ夕食後にvKAに参加できます。帰宅し次第連絡します。
+c	long	Please don't trade the inferno staff before I get back. I still need it for my collection.	私が戻るまで業火の杖をトレードしないでください。コレクションにまだ必要です。
+c	long	We already have a healer, so we only need one more tank for vDSR. Let's start once everyone is ready.	ヒーラーはもういるので、vDSRにはタンクがあと1人必要です。全員の準備ができたら始めましょう。
+c	long	You can keep the first one that drops, but if you find another one would you mind saving it for me?	最初に出たものは取っておいていいよ。もう一つ見つかったら私のために取っておいてくれる？
+c	long	Don't open the chest until the tank is back and everyone is ready. We can finish the dungeon after the next boss.	タンクが戻って全員の準備ができるまで宝箱を開けないでください。次のボスを倒したらダンジョンを終えられます。
+c	long	I'd love to tag along, but the update is taking longer than I thought. Feel free to start without me.	ぜひ一緒に行きたいのですが、更新が思ったより長引いています。私を待たずに始めてください。
+c	long	If the healer is down, rez the healer first. If we wipe again, we can try again after this fight.	ヒーラーが倒れていたら先にヒーラーを蘇生してください。また全滅したらこの戦闘のあとで再挑戦できます。
+c	long	By the time I got through the door you guys had already killed the last boss, so I didn't get any loot.	扉を通ったときにはもうみんながラスボスを倒していたので、戦利品はもらえませんでした。
+c	short	lfm 1t1h vMoL 10/12 link clear pst	vMoLで12人中10人。タンク1人とヒーラー1人募集。クリア実績を添えてささやいてください。
+c	short	need 1t 2dd for rnd got healer	ランダムノーマルダンジョンでタンク1人とDPS2人募集。ヒーラーはいます。
+c	short	lf3m 1h2dd nss fresh run no mic pst	ノーマルのサンスパイアでヒーラー1人とDPS2人募集。最初から、マイクなし、ささやいてください。
+c	short	wts 39 zircon plating 5.25k ea pst	ジルコンめっき39個を1個5.25kで売ります。ささやいてください。
+c	short	mt lf grp vCR+1 inv pls	メインタンクでvCR+1に参加希望、招待お願いします。
+c	short	tank dc brb 75s dont go in	タンクが回線落ち。75秒で戻るので中に入らないでください。
+c	short	2 spots left need heals n dd then gtg	空きはあと2枠。ヒーラーとDPSが揃えば出発できます。
+c	short	dc mid pull reinvite pls	戦闘中に回線が落ちました。再招待お願いします。
+c	short	lf port to rivenspire pls lagging hard	リベンスパイアへの移動を手伝ってください。ラグがひどいです。
+c	short	any1 got room 4 a low cp dd	CPが低いDPSの空きはありますか？
+c	social	You're a lifesaver! I owe you one.	本当に助かりました！この借りは今度返します。
+c	social	Could you give me a hand with the side quest when you get back?	戻ってきたらサイドクエストを手伝ってもらえますか？
+c	social	My bad, I lost track of time. I'll sit this one out.	ごめん、時間を忘れていました。今回は見送ります。
+c	social	Thanks for checking in. I'm feeling a lot better than I did yesterday.	気にかけてくれてありがとう。昨日よりずっと体調がいいです。
+c	social	Had a blast tonight, let's do it again sometime!	今夜は最高に楽しかったよ、また今度やろう！
+c	social	I'll message you after the trial if you're still around. Thanks for the heads up!	試練のあとまだいたら連絡するね。先に教えてくれてありがとう！
+# New 20-message audit. Do not use for adjustment.
+final	long	If you're still short a healer, I can join vHRC after work. Please don't start until the tank is back and everyone has the quest.	まだヒーラーが足りなければ仕事のあとでvHRCに参加できます。タンクが戻って全員がクエストを受けるまで始めないでください。
+final	long	When you get back can you pick up the daily and invite the new healer? I'll wait for the tank.	戻ったらデイリーを受けて新しいヒーラーを招待してもらえますか？私はタンクを待ちます。
+final	long	By the time I finished loading you guys had already started the fight. My bad, I thought everyone was ready.	ロードが終わったときにはもうみんな戦闘を始めていました。ごめん、全員準備できていると思っていました。
+final	long	We already have a tank, so we only need three more DDs for vRG. Let's try hard mode if everyone agrees.	タンクはもういるので、vRGにはあとDPSが3人だけ必要です。全員賛成ならハードモードに挑戦しましょう。
+final	long	Before we start, could you invite my friend and explain the dungeon quest? It's her first time here.	始める前にフレンドを招待してダンジョンクエストを説明してもらえますか？彼女はここが初めてです。
+final	long	I can stay for one more run if you're still short a healer. If the tank is still loading, please don't open the door.	まだヒーラーが足りないならもう1周だけ残れます。タンクがまだロード中なら扉を開けないでください。
+final	long	If nobody wants that necklace, could you hang on to it for my alt instead of breaking it down?	そのネックレスを誰も欲しがらなければ、分解せずにサブキャラ用に取っておいてもらえますか？
+final	long	I got disconnected right as the boss died and now it won't let me back in, so you might as well replace me.	ボスが倒れた瞬間に回線が落ちて入り直せないので、代わりの人を入れてください。
+final	short	lfm 1h2dd vSS 9/12 no mic pst	vSSで12人中9人。ヒーラー1人とDPS2人募集。マイクなし、ささやいてください。
+final	short	lf2dd vet pledges got 1t1h	ベテランの誓いでDPS2人募集。タンクとヒーラーは1人ずついます。
+final	short	need heals and dps then g2g	ヒーラーとDPSが揃えば出発できます。
+final	short	any1 got room 4 a returning tank	復帰したばかりのタンクでも入れる枠はありますか。
+final	short	wtb 17 perfect roe 12.8k ea cod	完璧な魚卵17個を1個12.8kで代金引換で買います。
+final	short	brb bio 90s dont pull yet	トイレ休憩で90秒後に戻るのでまだ戦闘を始めないでください。
+final	short	lf port to grahtwood pls stuck in combat	グラーウッドへの移動をお願いします。戦闘状態が解除されません。
+final	short	2dds lfg daily random both got q	デイリーのランダムダンジョンにDPS2人で参加希望。両方ともクエストあり。
+final	social	I had a blast tonight, let's play again soon!	今夜は最高に楽しかったよ、また近いうちに遊ぼう！
+final	social	I'd love to tag along, but the download is taking longer than usual. Feel free to queue without me.	ぜひ参加したいのですが、ダウンロードがいつもより長引いています。私を待たずに順番待ちに入ってください。
+final	social	Thanks for asking, I'll be fine. I'm feeling a little better than I did last week.	聞いてくれてありがとう、もう大丈夫です。先週より少し体調がいいです。
+final	social	That really took me by surprise, but I wouldn't have missed it for the world.	本当に驚いたけど、絶対に見逃したくなかったよ。

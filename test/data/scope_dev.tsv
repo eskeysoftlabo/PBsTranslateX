@@ -1,0 +1,29 @@
+# Contrast aspect, voice and polarity while changing verbs and noun roles.
+lore	The letter has never been opened.	手紙は一度も開けられたことがない。
+lore	The letter has not been opened yet.	手紙はまだ開けられていない。
+lore	The letter has already been opened.	手紙はすでに開けられている。
+lore	The letter had never been opened.	手紙は一度も開けられたことがなかった。
+lore	The letter has been opened twice.	手紙は2回開けられている。
+lore	The crown was never worn.	王冠は一度もかぶられなかった。
+lore	The crown has never been worn by a king.	王冠はとある王に一度もかぶられたことがない。
+lore	An old sword that has never been used.	一度も使われたことがない古い剣。
+lore	A portrait of a queen who never wore this crown.	この王冠を一度もかぶらなかった女王の肖像。
+lore	This door no longer opens.	この扉は今はもう開かない。
+lore	The ink has not faded.	インクは色あせていない。
+lore	The owner has never opened this box.	持ち主はこの箱を一度も開けたことがない。
+lore	No key fits this lock.	どの鍵もこの錠に合わない。
+lore	This key doesn't fit the lock.	この鍵は錠に合わない。
+lore	A painting of a village that no longer exists.	今はもう存在しない村の絵画。
+lore	There are no words on this page.	このページには文字がない。
+lore	There is still a drop of blood on the blade.	刃にはまだ血が一滴残っている。
+lore	This blade is as light as a feather.	この刃は羽根のように軽い。
+lore	The ring is not as heavy as it looks.	指輪は見た目ほど重くない。
+lore	The blade is sharper than the sword.	剣より刃のほうが鋭い。
+lore	The cup is as cold as winter rain.	杯は冬の雨のように冷たい。
+lore	A drop of blood clings to the edge.	刃先には血が一滴だけ残っている。
+lore	The guard left the door open.	衛兵は扉を開けたままにした。
+lore	Someone has crossed out the last word.	誰かが最後の言葉を線で消している。
+effect	You can gain only two stacks every 5 seconds.	スタックは5秒につき2つしか得られない。
+effect	You may only gain one stack every 10 seconds.	スタックは10秒につき1つしか得られない。
+chat	Think we can get back before they see us?	見つかる前に戻れると思う？
+chat	Can we sneak back before the guards spot us?	衛兵に見つかる前にこっそり戻れるかな？

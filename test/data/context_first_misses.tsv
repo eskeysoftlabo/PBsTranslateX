@@ -1,0 +1,27 @@
+# panel	category	row within category	input	first result	reference
+context_unseen	lore	6	A silver locket with a faded portrait inside.	と銀ロケト、肖像画、faded。	中に色あせた肖像が入った銀のロケット。
+context_unseen	lore	7	This faded map is too fragile to unfold.	この色あせた地図は壊れやすすぎて広げられない。	この色あせた地図はもろすぎて広げられない。
+context_unseen	lore	13	A portrait of a queen wearing an ancient crown.	古代の王冠をかぶったとある女王の肖像。	古代の王冠をかぶった女王の肖像。
+context_unseen	lore	17	The writing is too faded to decipher.	文章もデシファーに消えていかれています。	文字は色あせていて解読できない。
+context_unseen	lore	20	This ancient book is said to contain a forgotten spell.	この古代な本はを呪文を含むことを言われています。	この古代の本には忘れ去られた呪文が記されていると言われている。
+context_unseen	lore	21	A small bottle filled with a sweet, dark liquid.	小さいボトルは甘いで満たされています、暗い液体の。	甘く黒っぽい液体で満たされた小さな瓶。
+context_unseen	lore	25	The inscription can only be seen in moonlight.	インスクリプティオンはムーンライトで見られられます。	碑文は月明かりの下でしか見えない。
+context_unseen	lore	26	A rusted key found beneath a ruined tower.	ルステド鍵がルイネドの下に塔を見つけました。	崩れた塔の下で見つかった錆びた鍵。
+context_unseen	chat	8	If I use the portal before the healer dies, will I survive?	もし私がポータルを使ったら、ヒーラーが死ぬ前に、生き残りますか？	ヒーラーが倒れる前にポータルを使えば生き残れるかな？
+context_transfer	lore	8	A necklace made of bones and precious stones.	骨と宝石でできた首飾り。	骨と宝石でできたネックレス。
+context_transfer	lore	9	A weathered journal with a folded letter inside.	中に折り畳まれた手紙が入った風雨にさらされた日記。	中に折り畳まれた手紙が入った古びた日記。
+context_transfer	lore	13	Even in total darkness, the stone gives off a faint green glow.	さえ合計で、ダークネス、石は離れてかすかな緑をあげます、glow。	真っ暗な中でも、その石は淡い緑の光を放つ。
+context_transfer	lore	16	A dark, bitter drink that smells faintly of smoke.	暗い、匂いかすかな、煙、of苦い飲み物。	かすかに煙の香りがする黒っぽく苦い飲み物。
+context_transfer	lore	19	This stone was once part of a much larger statue.	この石は一度たくさんのもっと大きい像の部分でした。	この石はかつてはるかに大きな像の一部だった。
+context_transfer	lore	23	The blade is warm to the touch, even in winter.	刃は触りに暖かいです、さえ冬に。	冬でも刃に触れると温かい。
+context_transfer	effect	4	When the last stack expires, restore 500 Magicka.	続きが固まって切れるとき、500マジカを修復してください。	最後のスタックが切れると、マジカを500回復する。
+context_transfer	chat	5	Just an idea, if we go werewolf and grab the relic, could that work?	ちょうど、考え、もし私たちがウェアウルフに行ったら、レリックを掴んでください、その仕事か？	ふと思ったんだけど、みんなでウェアウルフに変身して、遺物を拾ったら、うまくいくかな？
+context_transfer	chat	8	If nobody heals me I won't make it out of the lava.	もし誰も私を回復しなかったら、溶岩からそれを作りません。	誰も回復してくれなかったら溶岩から出られないよ。
+context_final	lore	9	This amulet belonged to a merchant long before the war.	このアミュレットは以前に商人に長いに戦争に属しました。	このアミュレットは戦争が始まるずっと前にある商人が持っていた。
+context_final	lore	11	A silver pendant in the shape of a crescent moon.	クレセント月の形に銀ペンダント。	三日月の形をした銀のペンダント。
+context_final	lore	15	A portrait of a young woman with a raven on her shoulder.	レイヴンと彼女の肩に若い女性の肖像画。	肩にワタリガラスを乗せた若い女性の肖像。
+context_final	lore	17	The marks can only be seen in sunlight.	印は日光で見られられます。	印は日光の下でしか見えない。
+context_final	lore	18	A drinking horn carved from the bone of a dragon.	ドラゴンの骨から彫り出された飲む角笛。	ドラゴンの骨から彫り出された角杯。
+context_final	lore	20	The last page is missing, but the ink is still fresh.	最後のページが逃しています、インクはまだ新鮮です。	最後のページがなくなっているが、インクはまだ新しい。
+context_final	effect	4	Each stack increases your Armor by 100 for 5 seconds.	100で5秒用のそれぞれの固まり増加あなたの防具。	1スタックにつき5秒間、防御力が100増加する。
+context_final	chat	5	If we grab the scroll before the guards show up can we get back in time?	もし私たちが星霜の書を掴んだら、NPC衛兵が間に合って私たちを来る、can get back前に？	衛兵が来る前に星霜の書を拾えば、時間内に戻れるかな？

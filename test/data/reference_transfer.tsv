@@ -1,0 +1,33 @@
+lore	The ring the queen wore is lost.	女王が身に着けた指輪は失われた。
+lore	The letter that the guard who found the key wrote is blank.	鍵を見つけた衛兵が書いた手紙は白紙だ。
+lore	The sword forged by the smith who made this key is broken.	この鍵を作った鍛冶師が鍛えた剣は壊れている。
+lore	The key that opens the door the captain sealed has been lost.	船長が封をした扉を開ける鍵はなくされている。
+lore	The name of the man who made this mask has been erased.	この仮面を作った男性の名前は消されている。
+lore	A map of a village that the sea has swallowed.	海に飲み込まれた村の地図。
+lore	The book whose last page was torn out is missing.	最後のページが破り取られた本がなくなっている。
+lore	A crown that the queen who wore it never wanted.	かぶっていた女王が一度も望んだことのない王冠。
+lore	The last key opens every chest except the one beneath the bed.	最後の鍵は寝台の下の宝箱以外ならどの宝箱でも開けられる。
+lore	This key fits no lock but the one in the tower.	この鍵は塔の中の錠にしか合わない。
+lore	The first page was burned, the one behind it torn out.	最初のページは燃やされ、その裏のページは破り取られた。
+lore	The last coin is older than the one next to it.	最後の硬貨は隣の硬貨よりも古い。
+lore	Every letter except the one the captain sent and the one the guard hid has been read.	船長が出した手紙と衛兵が隠した手紙以外はどの手紙も読まれている。
+lore	The fire swallowed the letter, but spared the seal.	手紙は炎に焼き尽くされたが、封印は無事だった。
+lore	The winter robbed the village of its warmth.	村は冬にぬくもりを奪われた。
+lore	The sea has swallowed the old village.	古い村は海に飲み込まれた。
+lore	The ink remembers what the author forgot.	インクは著者が忘れたことを覚えている。
+lore	The bell has forgotten how to sing.	鈴は歌い方を忘れてしまった。
+lore	Time stole the color from the cloak but not from the banner.	マントは時の流れに色を奪われたが、旗は色を失っていない。
+lore	The name the wind erased is still visible on the stone.	石にはまだ風が消した名前が見える。
+lore	Even the brightest flame cannot warm this room.	どれほど明るい炎でもこの部屋は暖められない。
+lore	The last page is empty except for a single line of ink.	最後のページにはインクで1行だけ書かれている。
+lore	The door will not open unless both the key and the lock are cold.	鍵と錠の両方が冷たい場合にしか扉は開かない。
+lore	The chest won't open unless the lock is broken or the key is warm.	錠が壊れているか、鍵が温かい場合にしか宝箱は開かない。
+lore	This book is blank except for the first page and the last.	この本は最初のページと最後のページ以外は白紙だ。
+lore	No one except the guard who stole the key can open this door.	鍵を盗んだ衛兵しかこの扉を開けられない。
+effect	Until this effect ends, you cannot gain stacks unless you defeat an enemy.	敵を倒さない限り、この効果が終了するまでスタックを得られない。
+effect	You cannot gain stacks while the effect is active, unless you block or dodge an attack.	攻撃を防御するか回避しない限り、効果が有効な間はスタックを得られない。
+effect	You cannot gain another stack unless you heal an ally and block an attack.	味方を回復し、かつ攻撃を防御する場合を除き、次のスタックを得られない。
+effect	When this effect ends, you cannot earn stacks for 4 seconds unless you kill an enemy.	この効果が終了すると、敵を倒さない限り、4秒間スタックを得られない。
+chat	Think we can take the flag back before they notice we dropped it?	旗を落としたと気づかれる前に取り戻せると思う？
+chat	Can we get our scroll back before the enemy knows we lost it?	自軍の星霜の書を失ったと敵に知られる前に取り戻せるかな？
+chat	Can we grab the flag and get back before they know we stole it?	旗を取って、盗んだと知られる前に戻れるかな？

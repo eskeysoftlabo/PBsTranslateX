@@ -1,0 +1,44 @@
+lore	The door the thief opened is still locked.	盗賊が開けた扉にはまだ鍵がかかっている。
+lore	The chest that the queen who wore the crown hid is empty.	王冠をかぶった女王が隠した宝箱は空だ。
+lore	The key the smith made opens every door except the last.	鍛冶師が作った鍵は最後の扉以外ならどの扉でも開けられる。
+lore	The letter whose seal was broken is blank.	封印が破られた手紙は白紙だ。
+lore	A portrait of a man the king never met.	王が一度も会ったことのない男性の肖像。
+lore	A book in which the queen hid a letter.	女王が手紙を隠した本。
+lore	The first page is blank, the one next to it red.	最初のページは白紙で、隣のページは赤い。
+lore	The first key has been lost, but not the one the guard found.	最初の鍵はなくされているが、衛兵が見つけた鍵はなくされていない。
+lore	Every page except the first and the one beneath it has been torn.	最初のページとその下のページ以外はどのページも破られている。
+lore	The door won't open unless the key is cold and the lock is warm.	鍵が冷たく、錠が温かい場合にしか扉は開かない。
+lore	The blade has forgotten how to cut.	刃は切り方を忘れてしまった。
+lore	The stone remembers what the king forgot.	石は王が忘れたことを覚えている。
+lore	The rain has stolen the color from this once blue cloak.	かつては青かったこのマントも、雨に色を奪われた。
+lore	The river swallowed the bridge.	橋は川に飲み込まれた。
+lore	The fire devoured the book, but spared the cover.	本は炎に焼き尽くされたが、表紙は無事だった。
+lore	Even the strongest rope cannot hold the wind.	どれほど丈夫なロープでも風は捕らえられない。
+lore	A portrait of the artist who painted the portrait.	この肖像を描いた画家の肖像。
+lore	The ring that the woman who found it sold is older than the city.	拾った女性が売った指輪は都市よりも古い。
+lore	The door through which the thief escaped has been sealed.	盗賊が逃げた扉には封がされている。
+lore	A key to a room that no one remembers.	誰も覚えていない部屋の鍵。
+lore	The sword that was forged for the king was never drawn.	王のために鍛えられた剣は一度も抜かれなかった。
+lore	A village the sea forgot to swallow.	海が飲み込み忘れた村。
+lore	Time has erased every name but hers.	時の流れが彼女の名前以外をすべて消した。
+lore	The sea gave back the ring but kept the hand.	海は指輪を返したが、手は返さなかった。
+lore	The book remembers its readers better than they remember it.	読み手が本を覚えている以上に、本は読み手のことをよく覚えている。
+lore	This blade has tasted neither blood nor battle.	この刃は血の味も戦いも知らない。
+lore	The ink refuses to dry, even in the sun.	日なたでも、インクはどうしても乾こうとしない。
+lore	No key fits this lock except mine or the one the smith lost.	この錠に合う鍵は私の鍵か鍛冶師がなくした鍵だけだ。
+lore	The last door will not open unless both keys are turned at once.	2本の鍵を同時に回さないと最後の扉は開かない。
+lore	Every word but the first and last has faded.	最初と最後の言葉以外はすべて薄れている。
+lore	This chest is empty except for a coin and the shadow of another.	この宝箱には硬貨が1枚と、もう1枚の影だけが入っている。
+lore	The guard who hid the key forgot where he hid it.	鍵を隠した衛兵は隠し場所を忘れてしまった。
+effect	While this effect is active, you cannot gain additional stacks unless you interrupt an attack.	攻撃を妨害しない限り、この効果が有効な間は追加のスタックは得られない。
+effect	This effect cannot trigger again until 10 seconds have passed unless you heal an ally.	味方を回復しない限り、10秒が経過するまでこの効果は再発動しない。
+effect	You cannot earn stacks unless you block an attack or resurrect an ally.	攻撃を防御するか味方を蘇生しない限り、スタックを得られない。
+effect	Unless you dodge or block an attack, you cannot gain another stack for 5 seconds.	攻撃を回避するか防御しない限り、5秒間次のスタックを得られない。
+effect	You cannot gain stacks until you leave combat unless you kill an enemy and heal an ally.	敵を倒し、かつ味方を回復する場合を除き、戦闘を離れるまでスタックを得られない。
+effect	After you stop blocking, you cannot gain stacks for 3 seconds unless you dodge an attack.	防御をやめた後、攻撃を回避しない限り、3秒間スタックを得られない。
+chat	Can I take our relic back before the guards realize I lost it?	自軍の遺物を失ったと衛兵に気づかれる前に取り戻せるかな？
+chat	Think we can get back before anyone notices we stole the scroll?	星霜の書を盗んだと誰かに気づかれる前に戻れると思う？
+chat	Can we take back the scroll before they find out we dropped it?	星霜の書を落としたのがばれる前に取り戻せるかな？
+chat	Can we grab our flag and escape before they notice it's gone?	自軍の旗を取って、なくなったと気づかれる前に逃げられるかな？
+chat	Can we get it back before they know we lost the flag?	旗を失ったと知られる前に取り戻せるかな？
+chat	Think I can get the flag back without the guards noticing?	衛兵に気づかれずに旗を取り戻せると思う？

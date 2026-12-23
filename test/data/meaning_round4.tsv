@@ -1,0 +1,46 @@
+# Frozen build. New combinations of previously studied structures
+lore	The years have not been kind to the cover of this book.	この本の表紙は年月を経てすっかり傷んでいる。
+lore	The sea has taken its toll on the old bridge.	古い橋は潮で傷んでいる。
+lore	The sword has stood the test of time.	剣は長い年月に耐えてきた。
+lore	The blade bears the scars of war.	刃には戦争の傷痕が残っている。
+lore	Every line except the last has been erased.	最後の行以外はどの行も消されている。
+lore	A key that opens no lock but its maker's.	作り手の錠しか開けられない鍵。
+lore	A mask no one but the priest can wear.	司祭しか身に着けられない仮面。
+lore	Unless the chest is empty, the lock won't turn.	宝箱が空でないと錠は回らない。
+lore	The first name has been erased, the second not.	最初の名前は消されているが、2つ目の名前は消されていない。
+lore	The first letter has been burned, the last neatly folded.	最初の手紙は燃やされ、最後の手紙はきれいに折り畳まれている。
+lore	The king's crown is gold, the queen's silver.	王の王冠は金製で、女王の王冠は銀製だ。
+lore	The first key opens the box, the second the chest.	最初の鍵は箱を開け、2つ目の鍵は宝箱を開ける。
+lore	The dagger is sharp enough to cut steel.	短剣は鋼を切れるほど鋭い。
+lore	The seal has been cut so carefully that the letter is intact.	封印はとても丁寧に切られていて、手紙は無傷だ。
+lore	The first page is white, the second red, the third black.	最初のページは白く、2ページ目は赤く、3ページ目は黒い。
+lore	The amulet has been locked in a chest for centuries.	アミュレットは何世紀も宝箱にしまわれ、鍵をかけられている。
+# Freer lore with unstudied combinations, contrasts and figurative language
+lore	The old bell has lost its voice, but not its charm.	古い鈴は音を失ったが、魅力は失っていない。
+lore	The years have been kind to the ink, but not to the paper.	インクは今もよく保存されているが、紙は傷んでいる。
+lore	The name of the city is still visible on the map, but the city itself is gone.	地図にはまだ都市の名前が見えるが、都市そのものはもうない。
+lore	Every page but the last is dry. The last is stained with blood.	最後のページ以外はどのページも乾いている。最後のページには血の染みが付いている。
+lore	The mirror is cracked, yet its reflection is flawless.	鏡にはひびが入っているが、映る姿は完璧だ。
+lore	A ring that fits every finger except its owner's.	持ち主の指以外ならどの指にでも合う指輪。
+lore	The last line is blank except for the name of a dead king.	最後の行は死んだ王の名前以外は白紙だ。
+lore	This book has never been read, nor has the letter hidden inside it.	この本は一度も読まれたことがなく、中に隠された手紙も一度も読まれたことがない。
+lore	The dagger thirsts for blood, but the sword has never tasted it.	短剣は血に飢えているが、剣は一度も血を吸ったことがない。
+lore	This old shield has seen better days, yet it still bears the scars of battle.	この古い盾も今ではすっかり傷んでいるが、今も戦いの傷痕が残っている。
+lore	The rain has spared the signature, but not the date.	署名は雨の影響を免れたが、日付はそうはいかなかった。
+lore	No one but the captain has ever worn this crown.	船長しかこの王冠をかぶったことがない。
+lore	The sword is too heavy to lift, the dagger too dull to cut.	剣は重すぎて持ち上げられず、短剣は鈍すぎて切れない。
+lore	The sea has left its mark on this old map.	この古い地図には潮の跡が残っている。
+lore	The first letter has never been sent, nor has the last.	最初の手紙は一度も送られたことがなく、最後の手紙も一度も送られたことがない。
+lore	The door will not open unless the room is dark.	部屋が暗くないと扉は開かない。
+effect	When this effect expires, you cannot gain additional stacks for 12 seconds.	この効果が切れると、12秒間追加のスタックを得られない。
+effect	You cannot earn more stacks for 4 seconds after you stop sneaking.	隠密をやめた後、4秒間追加のスタックを得られない。
+effect	Unless the effect is active, you cannot gain stacks.	効果が有効でないとスタックを得られない。
+effect	After you enter combat, you cannot gain another stack for 1 second.	戦闘に入った後、1秒間次のスタックを得られない。
+effect	You cannot gain stacks for 5 seconds unless you block an attack.	攻撃を防御しない限り、5秒間スタックを得られない。
+effect	When your last stack expires, this effect cannot trigger again for 6 seconds.	自分の最後のスタックが切れると、6秒間この効果は再発動しない。
+chat	Can we get through before the guards realize the flag is gone?	旗がなくなったと衛兵に気づかれる前に通り抜けられるかな？
+chat	Do you think we can sneak in before they notice the relic is missing?	遺物がなくなっていると気づかれる前に忍び込めると思う？
+chat	Can we make it back without anyone noticing the scroll is missing?	星霜の書がなくなっていると誰にも気づかれずに戻れるかな？
+chat	Think I can escape before the boss notices that the flag is missing?	旗がなくなっているとボスに気づかれる前に逃げられると思う？
+chat	Can we get out before they find out we took the scroll?	星霜の書を取ったのがばれる前に出られるかな？
+chat	Can we grab the relic and get back before the guards notice it's gone?	遺物を取って、なくなったと衛兵に気づかれる前に戻れるかな？

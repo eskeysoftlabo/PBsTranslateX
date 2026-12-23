@@ -1,0 +1,37 @@
+# Last set, written after the runtime changes. No entries in the add-on dictionary.
+lore	A portrait of a guard holding a torch.	松明を持った衛兵の肖像。
+lore	This old ring bears the initials of its original owner.	この古い指輪には元の持ち主の頭文字が刻まれている。
+lore	A bronze figurine of a kneeling knight.	ひざまずく騎士の青銅の置物。
+lore	The ink on this map is too faint to read.	この地図のインクは薄すぎて読めない。
+lore	The song can only be heard at dawn.	歌は夜明けにしか聞こえない。
+lore	A broken staff recovered from an ancient temple.	古代の神殿から回収された壊れた杖。
+lore	A tiny silver box with a flower painted on its lid.	蓋に花が描かれた小さな銀の箱。
+lore	A necklace made of bones and precious stones.	骨と宝石でできたネックレス。
+lore	A weathered journal with a folded letter inside.	中に折り畳まれた手紙が入った古びた日記。
+lore	This statue depicts a scholar who is holding a scroll.	この像には巻物を持った学者が描かれている。
+lore	This seal was once used by the king of a forgotten city.	この印章は忘れ去られた都市の王がかつて使っていたものだ。
+lore	The scent of fresh herbs lingers in this pouch.	この小袋には新鮮な薬草の香りが残っている。
+lore	Even in total darkness, the stone gives off a faint green glow.	真っ暗な中でも、その石は淡い緑の光を放つ。
+lore	A torn page from an old priest's journal.	年老いた司祭の日記から破り取られた1ページ。
+lore	This mask is said to hold the power of a dragon.	この仮面にはドラゴンの力が宿っていると言われている。
+lore	A dark, bitter drink that smells faintly of smoke.	かすかに煙の香りがする黒っぽく苦い飲み物。
+lore	This lantern still glows even when buried in sand.	このランタンは砂に埋めても輝き続ける。
+lore	A small painting of a wolf standing beside a tree.	木のそばで立つ狼の小さな絵画。
+lore	This stone was once part of a much larger statue.	この石はかつてはるかに大きな像の一部だった。
+lore	A wooden bowl with a name scratched into its bottom.	底に名前が刻まれた木製の器。
+lore	The writing on the cover is too faded to read.	表紙の文字は色あせていて読めない。
+lore	No one remembers who carved this strange mask.	この奇妙な仮面を彫ったのが誰か、覚えている者はいない。
+lore	The blade is warm to the touch, even in winter.	冬でも刃に触れると温かい。
+lore	A key found behind the throne.	玉座の裏で見つかった鍵。
+effect	When you activate a synergy, gain 2 stacks for 12 seconds.	シナジーを発動すると、12秒間、2スタックを得る。
+effect	When you cast a damaging ability, gain a stack for each target damaged.	ダメージアビリティを使うと、ダメージを与えた対象1体につき1スタックを得る。
+effect	Instantly restores 840 Health and grants immunity to stuns and snares for 4.5 seconds.	即座に体力を840回復し、4.5秒間気絶と移動速度低下を無効化する。
+effect	When the last stack expires, restore 500 Magicka.	最後のスタックが切れると、マジカを500回復する。
+chat	any1 need a rez	蘇生が必要な人いる？
+chat	if i had 46.5 k hp could i pick up the scroll in lava?	体力が4万6500あれば、溶岩の中で星霜の書を拾えるかな？
+chat	what if someone went goliath then grabbed the scroll with shields	誰かが骨の巨人に変身して、シールドを張って星霜の書を拾ったらどうかな？
+chat	If the runner picked up the scroll and the warden used the portal would this work?	運搬役が星霜の書を拾って、ウォーデンがポータルを使ったら、うまくいくかな？
+chat	Just an idea, if we go werewolf and grab the relic, could that work?	ふと思ったんだけど、みんなでウェアウルフに変身して、遺物を拾ったら、うまくいくかな？
+chat	I have 41 k stamina	スタミナが4万1000ある
+chat	Can you use the Warden portal?	ウォーデンのポータルを使ってもらえますか？
+chat	If nobody heals me I won't make it out of the lava.	誰も回復してくれなかったら溶岩から出られないよ。

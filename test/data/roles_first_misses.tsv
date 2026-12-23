@@ -1,0 +1,75 @@
+# panel	category	row within category	input	first result	reference
+roles_dev	lore	1	Only the blade is rusty, not the hilt.	刃だけはルスティです、ヒルト。	錆びているのは刃だけで、柄は錆びていない。
+roles_dev	lore	2	Only the first page is torn, not the last page.	先にだけにページをトーンを、is、続きページ。	破れているのは最初のページだけで、最後のページは破れていない。
+roles_dev	lore	3	The cover is dry, but the pages wet.	表紙は乾いている。しかし、ページは濡れています。	表紙は乾いているが、ページは濡れている。
+roles_dev	lore	4	The stone is cold as ice and the ring light as a feather.	石は氷として寒くて、指輪は羽として火をつけます。	石は氷のように冷たく、指輪は羽根のように軽い。
+roles_dev	lore	5	The ink is as black as night and the paper as white as snow.	インクは白いを雪が降ります、as as。	インクは夜のように黒く、紙は雪のように白い。
+roles_dev	lore	6	The blade is sharp, the handle smooth.	刃は鋭いです、扱いは滑らかです。	刃は鋭く、取っ手は滑らかだ。
+roles_dev	lore	7	The old letter has been hidden in a box for years.	古い手紙は何年も箱で隠れられました。	古い手紙は長年箱の中に隠されている。
+roles_dev	lore	8	A key that has been hidden behind the mirror for centuries.	持っている鍵は鏡の後ろに世紀間隠れています。	何世紀も鏡の裏に隠されていた鍵。
+roles_dev	lore	9	The sword had been buried under the tree for years.	剣は何年も木の下で埋められました。	剣は長年木の下に埋められていた。
+roles_dev	lore	11	The name has been painted over.	名前は塗られています。	名前は上塗りされている。
+roles_dev	lore	12	The letter must have been sent after the siege.	手紙は攻城兵器の後で送られたに違いありません。	手紙は包囲戦の後に送られたに違いない。
+roles_dev	lore	13	The door may have been opened.	扉は開いていたかもしれません。	扉は開けられたかもしれない。
+roles_dev	lore	14	Nobody knows why the torch never goes out.	誰もたいまつがなぜ外に行かないか知りません。	なぜ松明の火が決して消えないのか、誰も知らない。
+roles_dev	lore	15	No one knows why the door has never been opened.	誰も扉がなぜ行って開いていたことがないか知りません。	なぜ扉が一度も開けられたことがないのか、誰も知らない。
+roles_dev	lore	16	Nobody knows where the crown has been hidden.	誰もクラウンがどこで隠れられたか知りません。	どこに王冠が隠されているのか、誰も知らない。
+roles_dev	lore	17	Rust has eaten away at the blade.	ルストは刃で離れて食べました。	刃は錆にむしばまれている。
+roles_dev	lore	18	The sea has eaten away at the edge of the letter.	海は手紙の端で離れて食べました。	手紙の縁は潮にむしばまれている。
+roles_dev	lore	19	The edges of the map have been worn away.	マップの端は離れてウォーンでした。	地図の縁はすり減っている。
+roles_dev	lore	21	The old stones remember the war.	古い石は戦争を覚えています。	古い石は戦争を覚えている。
+roles_dev	lore	22	The walls remember every secret.	壁はすべての秘密を覚えています。	壁はすべての秘密を覚えている。
+roles_dev	effect	1	You can't gain another stack until the last stack expires.	続きが固まって切れるまで、別の固まりを得られません。	最後のスタックが切れるまで次のスタックは得られない。
+roles_dev	effect	2	This effect cannot trigger again until you leave combat.	あなたが戦闘を出るまで、この効果カノトはまた引き起こします。	戦闘を離れるまでこの効果は再発動しない。
+roles_dev	effect	3	Until this effect ends, you cannot gain stacks.	この効果が終わるまで、あなたカノトにスタックを、gain。	この効果が終了するまでスタックは得られない。
+roles_dev	chat	1	Can we get out without the guards spotting us?	私たちはNPC衛兵spottingなしで私たちを出られますか？	衛兵に見つからずに出られるかな？
+roles_dev	chat	2	Think I can get back without being seen?	私がもらって援護して見られる、beingと思ってください？	見つからずに戻れると思う？
+roles_dev	chat	3	Can we sneak in without alerting the guards?	私たちはNPC衛兵を警告することなしで隠密できますか？	衛兵に気づかれずに忍び込めるかな？
+roles_dev	chat	4	Do you think we can get in without anyone noticing us?	私たちが誰かなしで私たちに気づくことをもらえると思いますか？	誰にも気づかれずに入れると思う？
+roles_transfer	lore	1	For years, the crown has been hidden in the temple.	年用の、クラウンは寺院で隠れられました。	長年、王冠は神殿の中に隠されている。
+roles_transfer	lore	3	The dagger has been hidden under the bed for three years.	ダガーは3年間ベッドの下で隠れられました。	短剣は3年間ベッドの下に隠されている。
+roles_transfer	lore	4	A silver key hidden in the wall for many years.	銀鍵が何年も壁で隠れました。	長年壁の中に隠されていた銀の鍵。
+roles_transfer	lore	5	A letter that may have been written by a soldier.	兵士に書かれたかもしれない手紙。	兵士が書いたかもしれない手紙。
+roles_transfer	lore	6	This sword could have been forged before the battle.	戦いが始まる前に、この剣は鍛えられたかもしれない。	この剣は戦いの前に鍛えられたかもしれない。
+roles_transfer	lore	8	The signature has been scratched out and the date painted over.	署名は外に引っかかれました、日付は塗りました。	署名は削り取られ、日付は上塗りされている。
+roles_transfer	lore	9	The name was rubbed off, but the date was not.	名前はこすり落とされた。しかし、日付はではありませんでした。	名前はこすり落とされたが、日付はこすり落とされなかった。
+roles_transfer	lore	11	No one knows who has opened the chest.	誰も誰が宝箱を開けたか知りません。	誰が宝箱を開けたのか、誰も知らない。
+roles_transfer	lore	12	The door has never been opened, and nobody knows why.	扉は一度も開けられたことがなくて、その理由は誰も知らない。	扉は一度も開けられたことがなく、その理由は誰も知らない。
+roles_transfer	lore	16	The first page is dry and the last still wet.	最初のページは乾いています、続きはまだ濡れています。	最初のページは乾いていて、最後のページはまだ濡れている。
+roles_transfer	lore	17	The blade is as sharp as a knife, but the tip is dull.	刃はナイフのように鋭いが、ヒントはくすんでいる。	刃はナイフのように鋭いが、先端は鈍い。
+roles_transfer	lore	18	The writing on the page has faded away.	ページの文章は離れて消えていきました。	ページの文字は色あせて消えている。
+roles_transfer	lore	19	The years have eaten away at the inscription.	年はインスクリプティオンで離れて食べました。	碑文は長い年月にむしばまれている。
+roles_transfer	lore	20	The waves have worn away the edges of the stone.	波は離れてウォーンに石の端を持っています。	石の縁は波に削られている。
+roles_transfer	lore	21	The edges of the shield have been eaten away by rust.	盾の端はルストに離れて食べられました。	盾の縁は錆にむしばまれている。
+roles_transfer	lore	24	The dagger has never seen the light of day.	短剣は日の光を一度も見たことがない。	短剣は一度も日の目を見たことがない。
+roles_transfer	effect	3	This effect cannot activate until 5 seconds have passed.	この効果カノトは5秒を作動させます、until have passed。	5秒が経過するまでこの効果は発動しない。
+roles_transfer	effect	4	You can gain stacks until the effect ends.	効果が終わるまで、スタックを得られます。	効果が終了するまでスタックを得られる。
+roles_transfer	chat	3	Think we can get the scroll without anyone seeing us?	私たちが誰かなしで星霜の書に私たちを見ることをもらえると思ってください？	誰にも見つからずに星霜の書を取れると思う？
+roles_transfer	chat	4	Can we sneak out without the boss noticing?	気づいているボスなしで外に隠密してもいいですか？	ボスに気づかれずにこっそり抜け出せるかな？
+roles_challenge	lore	20	This key fits no lock in the city.	この鍵はどの都市の錠にも合わない。	この鍵は街のどの錠にも合わない。
+roles_challenge	lore	22	The portrait is faded, but the eyes are as bright as stars.	肖像は色あせているが、目は星々のように明るい。	肖像は色あせているが、両目は星のように明るい。
+roles_challenge	lore	23	The candle never goes out, and nobody knows why.	ロウソクは決して消えなく、その理由は誰も知らない。	ろうそくの火は決して消えず、その理由は誰も知らない。
+roles_challenge	lore	26	The hilt is wrapped in leather, but the blade has never tasted blood.	The hilt is wrapped in leather。しかし、刃は一度も血を吸ったことがない。	柄には革が巻かれているが、刃は一度も血を吸ったことがない。
+roles_challenge	lore	27	Only the handle remains. No one knows what happened to the blade.	扱いだけ、remains。 誰も刃に何を起こったか知りません。	取っ手だけが残っている。刃がどうなったのかは誰も知らない。
+roles_challenge	lore	28	All but the last line have been washed away by the rain.	すべてのが、続き列は離れて雨に洗われています。	最後の行を除いてすべて雨で流されている。
+roles_challenge	lore	29	The first page has been torn out, the last left blank.	最初のページは外にトーンでした、続き左は空白です。	最初のページは破り取られ、最後のページは白紙のまま残されている。
+roles_challenge	lore	30	The stone is warm as summer rain and smooth as glass.	石は夏に滑らかなをガラスを雨が降ります、as and as。	石は夏の雨のように温かく、ガラスのように滑らかだ。
+roles_challenge	lore	31	No one knows why this old bell still rings after sunset.	夕日の後に、なぜこの古い鈴が今でも鳴っているのか、誰も知らない。	なぜこの古い鈴が日没後も鳴るのか、誰も知らない。
+roles_challenge	lore	32	The ink has faded, but the promise has not.	インクは色あせている。しかし、約束。	インクは色あせたが、約束は色あせていない。
+roles_challenge	effect	5	You cannot gain more stacks while this effect is active.	この効果が活発な間に、あなたカノトにもっとスタックを、gain。	この効果が有効な間は追加のスタックを得られない。
+roles_challenge	effect	6	This effect persists until you die or leave combat.	あなたが死ぬまで、この効果は固執します、それとも戦闘を出てください。	この効果は倒れるか戦闘を離れるまで続く。
+roles_challenge	chat	5	Can we grab the scroll and get out without getting caught?	星霜の書を掴んでもいいですか、もらうことなしで出てください？	星霜の書を取って、捕まらずに出られるかな？
+roles_challenge	chat	6	Think we can make it back without losing the scroll?	星霜の書を失わずに私たちが戻れると思いますか？	星霜の書を失わずに戻れると思う？
+roles_final	lore	10	A portrait that may have been painted by a monk.	僧侶が描いたかもしれない肖像。	修道士が描いたかもしれない肖像。
+roles_final	lore	11	The edge of this map has been eaten away by the sea.	この地図の縁は海にむしばまれている。	この地図の縁は潮にむしばまれている。
+roles_final	lore	19	The names have been washed away by the rain, but the seal is intact.	名前は雨で流されているが、印章は無傷だ。	名前は雨で流されているが、封印は無傷だ。
+roles_final	lore	22	The ring is light as a feather, yet it is too heavy to wear.	指輪は羽根のように軽いが、重すぎて着られない。	指輪は羽根のように軽いのに、重すぎて身に着けられない。
+roles_final	lore	23	The fire never goes out, but the room is cold.	炎は決して消えないが、部屋は冷たい。	炎は決して消えないが、部屋は寒い。
+roles_final	lore	26	The dagger has been locked in a chest for decades.	短剣は何十年も宝箱の中に施錠されている。	短剣は何十年も宝箱にしまわれ、鍵をかけられている。
+roles_final	lore	28	The village no longer exists, but its name is still visible on the map.	村は今はもう存在しない。しかし、その名前はマップでまだ見えます。	村はもう存在しないが、地図にはまだその名前が見える。
+roles_final	lore	29	The last page has been torn out so carefully that the binding is intact.	続きページは外にとても慎重にそのに無傷のを登録することをトーンです。	最後のページはとても丁寧に破り取られていて、綴じ目は無傷だ。
+roles_final	lore	30	A key that opens every door but its owner's.	すべての扉を開ける鍵が、その持ち主の。	持ち主の扉以外ならどの扉でも開けられる鍵。
+roles_final	lore	31	The years have not been kind to this old map.	年はこの古いマップに親切ではありません。	この古い地図は年月を経てすっかり傷んでいる。
+roles_final	lore	32	The blade is dull, yet its shadow is sharp enough to cut.	刃は鈍い。それでも、その影は切断するのに十分鋭いです。	刃は鈍いが、その影は物を切れるほど鋭い。
+roles_final	effect	6	When this effect ends, you cannot gain stacks for 5 seconds.	この効果が終わるとき、5秒用のあなたカノトにスタックを、gain。	この効果が終了すると、5秒間スタックを得られない。
+roles_final	chat	6	Can we make it back before they notice the scroll is gone?	彼らが星霜の書が奪われていることに気づく前に、戻ってもいいですか？	星霜の書がなくなったと気づかれる前に戻れるかな？

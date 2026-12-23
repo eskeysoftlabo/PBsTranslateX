@@ -1,0 +1,91 @@
+# panel	category	row within category	input	first result	reference
+meaning_dev	lore	1	Time has not been kind to this book.	時間はこの本に親切ではありません。	この本は年月を経てすっかり傷んでいる。
+meaning_dev	lore	2	The years have been kind to this portrait.	年はこの肖像画に親切でした。	この肖像は今もよく保存されている。
+meaning_dev	lore	3	The rain has taken its toll on the painting.	雨は絵画にその通行料を取りました。	絵画は雨で傷んでいる。
+meaning_dev	lore	4	This shield bears the scars of battle.	この盾には戦いの傷痕が記されている。	この盾には戦いの傷痕が残っている。
+meaning_dev	lore	5	The ink has been eaten away by time.	インクは時にむしばまれている。	インクは時の流れにむしばまれている。
+meaning_dev	lore	6	The room was cold, but the ring was warm.	部屋は冷たかったが、指輪は温かかった。	部屋は寒かったが、指輪は温かかった。
+meaning_dev	lore	7	The sword is sharp enough to cut stone.	剣は石を切断するのに十分鋭いです。	剣は石を切れるほど鋭い。
+meaning_dev	lore	8	The crown is too heavy to wear.	王冠は重すぎて着られない。	王冠は重すぎてかぶれない。
+meaning_dev	lore	9	The signature is still visible on the last page.	署名は最後のページでまだ見えます。	最後のページにはまだ署名が見える。
+meaning_dev	lore	10	This key opens every lock except the last.	この鍵は続き以外すべての鍵を開けます。	この鍵は最後の錠以外ならどの錠でも開けられる。
+meaning_dev	lore	11	A key that opens no door but the king's.	どの扉も開けない鍵。しかし、王の。	王の扉しか開けられない鍵。
+meaning_dev	lore	12	The book contains every name but mine.	本はすべての名前を含みますが、私のもの。	本には私の名前以外のすべての名前が記されている。
+meaning_dev	lore	13	Every page except the first is blank.	以外すべてのページ先に、空白の、is。	最初のページ以外はどのページも白紙だ。
+meaning_dev	lore	14	All the doors but one have been sealed.	すべての門が、1つの持っていは封をされています。	1つを除いてすべての扉に封がされている。
+meaning_dev	lore	15	No one but its owner can open the chest.	誰もが、その持ち主は宝箱を開けられます。	持ち主しか宝箱を開けられない。
+meaning_dev	lore	16	The first page has been torn out, the last carefully folded.	最初のページは外にトーンでした、続きは慎重に畳みました。	最初のページは破り取られ、最後のページは丁寧に折り畳まれている。
+meaning_dev	lore	17	The first key opens the gate, the second the door.	先に重要なは門を開けます、2番目の扉。	最初の鍵は門を開け、2つ目の鍵は扉を開ける。
+meaning_dev	lore	18	The king's sword is sharp, the queen's dull.	王の剣は鋭いです、女王のは退屈です。	王の剣は鋭く、女王の剣は鈍い。
+meaning_dev	lore	19	The map has been locked in a box for years.	地図は長年箱の中に施錠されている。	地図は長年箱にしまわれ、鍵をかけられている。
+meaning_dev	lore	20	The inscription is so faint that the name is unreadable.	インスクリプティオンはその名前にウンリーダブレをとてもかすかです、is。	碑文はあまりにかすかで、名前は読めない。
+meaning_dev	lore	21	The page has been cut so carefully that the ink is intact.	ページはとても慎重にそのインクに無傷のを切断です、is。	ページはとても丁寧に切られていて、インクは無傷だ。
+meaning_dev	lore	22	The first letter was sent, the second never delivered.	最初の手紙が送られました、2番目のは届けませんでした。	最初の手紙は送られたが、2通目は一度も届けられなかった。
+meaning_dev	effect	1	When the effect expires, you cannot earn more stacks for 3 seconds.	効果が切れるとき、3秒用のあなたカノトにもっとスタックを、earn。	効果が切れると、3秒間追加のスタックを得られない。
+meaning_dev	effect	2	You cannot gain another stack for 2 seconds after this effect ends.	2秒用のあなたカノトに別の固まりをこの効果を、gain after ends。	この効果が終了した後、2秒間次のスタックを得られない。
+meaning_dev	chat	1	Think we can escape before they notice the flag is gone?	彼らが旗が奪われていることに気づく前に、私たちが逃げられると思いますか？	旗がなくなったと気づかれる前に逃げられると思う？
+meaning_dev	chat	2	Can I get out before the guards notice that the relic is missing?	NPC衛兵がレリックが逃していることに気づく前に、出てもいいですか？	遺物がなくなっていると衛兵に気づかれる前に出られるかな？
+meaning_transfer	lore	2	Time has taken its toll on the blade, but not on the hilt.	刃は年月を経てすっかり傷んでいる。しかし、not on the hilt。	刃は年月を経てすっかり傷んでいるが、柄は傷んでいない。
+meaning_transfer	lore	3	The sea has spared the ink, but not the parchment.	海はインクを割きました、パーチメント。	インクは潮の影響を免れたが、羊皮紙はそうはいかなかった。
+meaning_transfer	lore	4	This book has stood the test of time.	この本は時間のテストに立ちました。	この本は長い年月に耐えてきた。
+meaning_transfer	lore	7	The blade has a thirst for blood.	刃は血のためにサーストを持っています。	刃は血に飢えている。
+meaning_transfer	lore	9	The last page is blank except for a signature.	最後のページは署名を除いて空白です。	最後のページは署名以外は白紙だ。
+meaning_transfer	lore	10	Except for the crown, every jewel has been stolen.	クラウンを除いて、すべての宝石が盗まれました。	王冠以外の宝石はすべて盗まれている。
+meaning_transfer	lore	11	This key fits every lock save the first.	この鍵は最初の錠以外ならどの錠にでも合える。	この鍵は最初の錠以外ならどの錠にでも合う。
+meaning_transfer	lore	12	This key opens all doors except the queen's and the king's.	この鍵は女王のと王の以外すべての門を開けます。	この鍵は女王の扉と王の扉以外ならどの扉でも開けられる。
+meaning_transfer	lore	13	A ring that no one but the queen can wear.	誰も指輪が、女王は着られます。	女王しか身に着けられない指輪。
+meaning_transfer	lore	14	Nobody except its maker has ever opened this box.	作り手しかこれまでこの箱を開けていない。	作り手しかこの箱を開けたことがない。
+meaning_transfer	lore	17	This blade cannot cut anything but shadows.	この刃カノトは何かを切断しましたが、影。	この刃は影しか切れない。
+meaning_transfer	lore	18	The key will not turn unless the door is closed.	扉が閉まっていなかったら、鍵は向きません。	扉が閉まっていないと鍵は回らない。
+meaning_transfer	lore	20	The queen's ring is silver, the king's gold.	女王の指輪は銀の王の金だ。	女王の指輪は銀製で、王の指輪は金製だ。
+meaning_transfer	lore	21	The first portrait has been stolen, the second has not.	最初の肖像画が盗まれました、2番目の。	最初の肖像は盗まれているが、2つ目の肖像は盗まれていない。
+meaning_transfer	lore	22	The first page has been torn out and the last has too.	最初のページは外にトーンでした、続きも持っています。	最初のページは破り取られ、最後のページも破り取られている。
+meaning_transfer	lore	23	The first coin is heavy, the second light, the third lighter still.	最初のコインは重いです、2番目の光、3番目のもっと軽い。	最初の硬貨は重く、2枚目は軽く、3枚目はさらに軽い。
+meaning_transfer	effect	3	You cannot gain stacks unless this effect is active.	この効果が活発でなかったら、あなたカノトにスタックを、gain。	この効果が有効でないとスタックを得られない。
+meaning_transfer	chat	2	Can we get back before they realize that the relic is gone?	彼らがレリックが奪われていると気づく前に、私たちはもらって援護できますか？	遺物がなくなったと気づかれる前に戻れるかな？
+meaning_transfer	chat	3	Can we sneak out without them noticing the flag is gone?	彼らなしで旗が奪われていることに気づくことを外に隠密してもいいですか？	旗がなくなったと相手に気づかれずにこっそり抜け出せるかな？
+meaning_challenge	lore	1	Unless the lock is broken, the door won't open.	鍵が壊れていなかったら、扉は開きません。	錠が壊れていないと扉は開かない。
+meaning_challenge	lore	2	The door won't open unless the key is cold.	鍵が寒くなかったら、扉は開きません。	鍵が冷たくないと扉は開かない。
+meaning_challenge	lore	3	The blade never rusts unless it is wet.	それが濡れていない、刃、ルストス。	濡れていないと刃は決して錆びない。
+meaning_challenge	lore	4	This key can open every door except mine.	この鍵は私のもの以外すべての扉を開けられます。	この鍵は私の扉以外ならどの扉でも開けられる。
+meaning_challenge	lore	5	A crown no one but the king can wear.	クラウン、誰もなしが、王は着られます。	王しかかぶれない王冠。
+meaning_challenge	lore	6	A door that only the owner can open.	持ち主だけ、can open扉。	持ち主だけが開けられる扉。
+meaning_challenge	lore	7	The first letter has been opened, the second not.	最初の手紙は開いていました、2番目の。	最初の手紙は開けられているが、2通目は開けられていない。
+meaning_challenge	lore	8	The first letter has been opened but not the second.	最初の手紙は開けられている。しかし、2番目の。	最初の手紙は開けられているが、2通目は開けられていない。
+meaning_challenge	lore	9	The map is old, the ink fresh and the paper wet.	マップは古いです、インク新鮮なと紙に濡れたを。	地図は古く、インクは新しく、紙は濡れている。
+meaning_challenge	lore	10	No one but the owner knows the secret.	誰もが、持ち主は秘密を知っています。	持ち主しか秘密を知らない。
+meaning_challenge	lore	11	The first door is locked, the last is not.	最初の扉が鍵をかけられています、続きはではありません。	最初の扉には鍵がかかっているが、最後の扉には鍵がかかっていない。
+meaning_challenge	lore	12	This key opens every lock but one.	この鍵は1つ以外ならどの錠でも開けられる。	この鍵は1つを除いてどの錠でも開けられる。
+meaning_challenge	lore	13	The box is empty but for a key.	箱は空だ。しかし、鍵用の。	箱には鍵が入っているだけだ。
+meaning_challenge	lore	14	The key is not gold, but silver.	鍵は金強化しません、銀。	鍵は金製ではなく、銀製だ。
+meaning_challenge	lore	15	This blade is sharp, but not sharp enough to cut stone.	この刃は鋭い。しかし、十分石を切断するために、鋭い。	この刃は鋭いが、石を切れるほど鋭くはない。
+meaning_challenge	lore	16	The years have left their mark on the cover.	年は表紙の印を置き忘れている。	表紙には年月の跡が残っている。
+meaning_challenge	lore	17	The king's sword is sharp and the queen's is not.	王の剣は鋭くて、女王の剣は鋭くない。	王の剣は鋭いが、女王の剣は鋭くない。
+meaning_challenge	lore	18	The box has never been opened, nor has the chest.	箱は行って開いていたことがありません、ノーは宝箱を持っています。	箱は一度も開けられたことがなく、宝箱も一度も開けられたことがない。
+meaning_round4	lore	6	A key that opens no lock but its maker's.	その作り手の錠しか開けられない鍵。	作り手の錠しか開けられない鍵。
+meaning_round4	lore	8	Unless the chest is empty, the lock won't turn.	宝箱が空ではないと錠は回らない。	宝箱が空でないと錠は回らない。
+meaning_round4	lore	10	The first letter has been burned, the last neatly folded.	最初の手紙が燃やされました、続きはきちんと畳みました。	最初の手紙は燃やされ、最後の手紙はきれいに折り畳まれている。
+meaning_round4	lore	14	The seal has been cut so carefully that the letter is intact.	印章はとても丁寧に切られていて、手紙は無傷だ。	封印はとても丁寧に切られていて、手紙は無傷だ。
+meaning_round4	lore	17	The old bell has lost its voice, but not its charm.	古い鈴は声をなくしている。しかし、その魅力。	古い鈴は音を失ったが、魅力は失っていない。
+meaning_round4	lore	19	The name of the city is still visible on the map, but the city itself is gone.	地図にはまだ都市の名前が見える。しかし、the city itself is gone。	地図にはまだ都市の名前が見えるが、都市そのものはもうない。
+meaning_round4	lore	20	Every page but the last is dry. The last is stained with blood.	最後のページ以外はどのページも乾いている。 続きは血と汚されています。	最後のページ以外はどのページも乾いている。最後のページには血の染みが付いている。
+meaning_round4	lore	21	The mirror is cracked, yet its reflection is flawless.	鏡にはひびが入っている。それでも、its reflection is flawless。	鏡にはひびが入っているが、映る姿は完璧だ。
+meaning_round4	lore	24	This book has never been read, nor has the letter hidden inside it.	この本は読まれたことがありません、ノーはそれの中で手紙を隠れてもらいます。	この本は一度も読まれたことがなく、中に隠された手紙も一度も読まれたことがない。
+meaning_round4	lore	25	The dagger thirsts for blood, but the sword has never tasted it.	短剣は血に飢えている。しかし、剣はそれを味わったことがありません。	短剣は血に飢えているが、剣は一度も血を吸ったことがない。
+meaning_round4	lore	26	This old shield has seen better days, yet it still bears the scars of battle.	この古い盾も今ではすっかり傷んでいる。それでも、it still bears the scars of battle。	この古い盾も今ではすっかり傷んでいるが、今も戦いの傷痕が残っている。
+meaning_round4	lore	29	The sword is too heavy to lift, the dagger too dull to cut.	剣は重すぎて持ち上げられません、切断するためにダガー、退屈な。	剣は重すぎて持ち上げられず、短剣は鈍すぎて切れない。
+meaning_round4	effect	5	You cannot gain stacks for 5 seconds unless you block an attack.	攻撃をブロックしなかったら、5秒用のあなたカノトにスタックを、gain。	攻撃を防御しない限り、5秒間スタックを得られない。
+meaning_round4	effect	6	When your last stack expires, this effect cannot trigger again for 6 seconds.	最後のスタックが切れると、6秒間この効果が再発動しない。	自分の最後のスタックが切れると、6秒間この効果は再発動しない。
+meaning_round4	chat	5	Can we get out before they find out we took the scroll?	彼らが私たちが星霜の書を取ったことを調べる前に、出てもいいですか？	星霜の書を取ったのがばれる前に出られるかな？
+meaning_round4	chat	6	Can we grab the relic and get back before the guards notice it's gone?	NPC衛兵がそれが行ったと気づく前に、レリックを掴んでもいいですか、もらって援護してください？	遺物を取って、なくなったと衛兵に気づかれる前に戻れるかな？
+meaning_final	lore	11	The first portrait is old, the second new, the third unfinished.	最初の肖像画は古いです、2番目の新しい、3番目のウンフィニシェド。	最初の肖像は古く、2つ目の肖像は新しく、3つ目の肖像は未完成だ。
+meaning_final	lore	17	The winter has stolen the color from this once bright cloak.	冬はこの一度明るいマントから色を盗みました。	かつては鮮やかだったこのマントも、冬に色を奪われた。
+meaning_final	lore	18	The years have spared the portrait, but not the frame.	肖像は長い年月の影響を免れたが、額縁はそうはいかなかった。	肖像は年月の影響を免れたが、額縁はそうはいかなかった。
+meaning_final	lore	19	The last page is blank except for a single word.	最後のページは一つの単語を除いて空白です。	最後のページは一語を除いて白紙だ。
+meaning_final	lore	20	The book has lost its cover, but not its secrets.	本は表紙を失ったが、その秘密は失っていない。	本は表紙を失ったが、秘密は失っていない。
+meaning_final	lore	21	All the letters but one have been burned. No one knows why.	1つを除いてすべての手紙は燃やされている。 誰もなぜですかか知りません。	1通を除いて手紙はすべて燃やされている。なぜかは誰も知らない。
+meaning_final	lore	26	Even the sharpest blade cannot cut a shadow.	一番鋭い刃カノトでさえ影を切断しました。	どれほど鋭い刃でも影は切れない。
+meaning_final	lore	27	The first letter has never been opened, nor has the one beneath it.	先に、手紙、has been opened、ノーはそれの下にそれを持っています。	最初の手紙は一度も開けられたことがなく、その下の手紙も一度も開けられたことがない。
+meaning_final	lore	30	A key that opens every door except the one it was made for.	1以外すべての扉にそれを開ける鍵は作られました。	どの扉でも開けられるのに、本来の扉だけは開けられない鍵。
+meaning_final	effect	6	You cannot gain another stack until you leave combat, unless you kill an enemy.	戦闘を出るまで、あなたカノトに別の固まりを、gain、敵を倒さなかったら。	敵を倒さない限り、戦闘を離れるまで次のスタックは得られない。
+meaning_final	chat	6	Can we get the flag back before anyone knows we lost it?	誰かが私たちがそれを失ったと知っている前に、私たちは旗をもらえますか、back？	旗を失ったと誰かに知られる前に取り戻せるかな？

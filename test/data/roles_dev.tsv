@@ -1,0 +1,32 @@
+# Contrast and omitted predicates
+lore	Only the blade is rusty, not the hilt.	錆びているのは刃だけで、柄は錆びていない。
+lore	Only the first page is torn, not the last page.	破れているのは最初のページだけで、最後のページは破れていない。
+lore	The cover is dry, but the pages wet.	表紙は乾いているが、ページは濡れている。
+lore	The stone is cold as ice and the ring light as a feather.	石は氷のように冷たく、指輪は羽根のように軽い。
+lore	The ink is as black as night and the paper as white as snow.	インクは夜のように黒く、紙は雪のように白い。
+lore	The blade is sharp, the handle smooth.	刃は鋭く、取っ手は滑らかだ。
+# Predicate arguments, attachment and time
+lore	The old letter has been hidden in a box for years.	古い手紙は長年箱の中に隠されている。
+lore	A key that has been hidden behind the mirror for centuries.	何世紀も鏡の裏に隠されていた鍵。
+lore	The sword had been buried under the tree for years.	剣は長年木の下に埋められていた。
+lore	The dagger has never been found.	短剣は一度も見つけられたことがない。
+lore	The name has been painted over.	名前は上塗りされている。
+lore	The letter must have been sent after the siege.	手紙は包囲戦の後に送られたに違いない。
+lore	The door may have been opened.	扉は開けられたかもしれない。
+lore	Nobody knows why the torch never goes out.	なぜ松明の火が決して消えないのか、誰も知らない。
+lore	No one knows why the door has never been opened.	なぜ扉が一度も開けられたことがないのか、誰も知らない。
+lore	Nobody knows where the crown has been hidden.	どこに王冠が隠されているのか、誰も知らない。
+# Figurative and literal readings
+lore	Rust has eaten away at the blade.	刃は錆にむしばまれている。
+lore	The sea has eaten away at the edge of the letter.	手紙の縁は潮にむしばまれている。
+lore	The edges of the map have been worn away.	地図の縁はすり減っている。
+lore	The edges of the sword are sharp.	剣の刃先は鋭い。
+lore	The old stones remember the war.	古い石は戦争を覚えている。
+lore	The walls remember every secret.	壁はすべての秘密を覚えている。
+effect	You can't gain another stack until the last stack expires.	最後のスタックが切れるまで次のスタックは得られない。
+effect	This effect cannot trigger again until you leave combat.	戦闘を離れるまでこの効果は再発動しない。
+effect	Until this effect ends, you cannot gain stacks.	この効果が終了するまでスタックは得られない。
+chat	Can we get out without the guards spotting us?	衛兵に見つからずに出られるかな？
+chat	Think I can get back without being seen?	見つからずに戻れると思う？
+chat	Can we sneak in without alerting the guards?	衛兵に気づかれずに忍び込めるかな？
+chat	Do you think we can get in without anyone noticing us?	誰にも気づかれずに入れると思う？

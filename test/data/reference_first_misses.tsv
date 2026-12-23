@@ -1,0 +1,84 @@
+# panel	category	row within category	input	first result	reference
+reference_dev	lore	1	The door that the king sealed is open.	王が封をした扉は空いています。	王が封をした扉は開いている。
+reference_dev	lore	2	The letter the guard sent has been torn.	手紙衛兵はトーンを送って持っていました、been。	衛兵が出した手紙は破られている。
+reference_dev	lore	3	A sword that the smith who made this ring forged.	この指輪フォーゲドを作ったスミス剣。	この指輪を作った鍛冶師が鍛えた剣。
+reference_dev	lore	4	The map that the captain drew is still legible.	船長が描いたマップはまだレギブレです。	船長が描いた地図はまだ読める。
+reference_dev	lore	6	A chest in which a thief hid the crown.	どの盗賊の宝箱がクラウンを隠しました。	盗賊が王冠を隠した宝箱。
+reference_dev	lore	7	The key opens every door except the one the guard locked.	鍵は1衛兵以外すべての扉を開けます、locked。	鍵は衛兵が鍵をかけた扉以外ならどの扉でも開けられる。
+reference_dev	lore	8	Every name but the one on the cover has been erased.	すべての名前が、覆いに1つの、has been erased。	表紙の名前以外はどの名前も消されている。
+reference_dev	lore	9	The last page has been torn out, but not the one before it.	最後のページは破り取られている。しかし、それ前に、1つの。	最後のページは破り取られているが、その前のページは破り取られていない。
+reference_dev	lore	10	A key that fits every lock except the one it was forged for.	1以外すべての鍵にそれに合う鍵はフォーゲドでした。	どの錠にでも合うのに、本来の錠だけには合わない鍵。
+reference_dev	lore	11	The first coin has never been cleaned, nor has the one under it.	先にコインにクリーネドを、has been、ノーはそれの下でそれを持っています。	最初の硬貨は一度も掃除されたことがなく、その下の硬貨も一度も掃除されたことがない。
+reference_dev	lore	12	The first painting is beautiful, the second unfinished.	最初の絵画は美しいです、2番目のウンフィニシェド。	最初の絵画は美しく、2つ目の絵画は未完成だ。
+reference_dev	lore	13	Time has stolen the color from the tapestry.	時間はタペストリから色を盗みました。	タペストリーは時の流れに色を奪われた。
+reference_dev	lore	14	The sun has stolen the color from this once red banner.	太陽はこの一度赤いバナーから色を盗みました。	かつては赤かったこの旗も、太陽に色を奪われた。
+reference_dev	lore	15	The years have robbed the blade of its edge.	年はその端の刃を奪いました。	刃は長い年月のうちに切れ味を失った。
+reference_dev	lore	16	The wind whispers through the cracks.	風はを通ってささやいて割ります。	ひびの間を風がささやくように吹き抜ける。
+reference_dev	lore	17	The fire has devoured the last page.	火はデヴァウレド続きページを持っています。	最後のページは炎に焼き尽くされた。
+reference_dev	lore	18	Even the strongest chain cannot hold a shadow.	一番強い鎖カノトでさえ影を持ちます。	どれほど丈夫な鎖でも影は捕らえられない。
+reference_dev	lore	19	Even the sharpest sword cannot cut this rope.	一番鋭い剣カノトでさえこのロープを切断しました。	どれほど鋭い剣でもこのロープは切れない。
+reference_dev	lore	20	The last line is blank except for a single name.	最後の列は一つの名前を除いて空白です。	最後の行は名前が1つあるだけで、あとは白紙だ。
+reference_dev	lore	21	All the coins but one have been stolen. Nobody knows when.	1つを除いてすべての硬貨は盗まれている。 誰も知りません。	1枚を除いて硬貨はすべて盗まれている。いつのことかは誰も知らない。
+reference_dev	lore	22	The door will not open unless the key is warm and the room is dark.	鍵が温かくないと扉は開かなく、部屋は暗い。	鍵が温かく、部屋が暗くないと扉は開かない。
+reference_dev	lore	23	The door won't open unless the key is warm or the lock is broken.	鍵が暖かくなかったら、扉は開きません、それとも鍵は壊れています。	鍵が温かいか、錠が壊れていない限り、扉は開かない。
+reference_dev	lore	24	The first key opens every door except the king's and the one behind the throne.	先に重要なは王のと1つの以外王座の後ろですべての扉を開けます。	最初の鍵は王の扉と玉座の裏の扉以外ならどの扉でも開けられる。
+reference_dev	effect	1	Unless you block an attack, you cannot gain stacks until the last stack expires.	攻撃をブロックしなかったら、続きが固まって切れるまで、あなたカノトにスタックを、gain。	攻撃を防御しない限り、最後のスタックが切れるまでスタックを得られない。
+reference_dev	effect	2	You cannot gain stacks until this effect expires unless you dodge an attack.	攻撃を回避しなかったら、あなたカノトにスタックをこの効果を、gain until expires。	攻撃を回避しない限り、この効果が切れるまでスタックを得られない。
+reference_dev	effect	3	You cannot earn another stack for 10 seconds unless you kill an enemy or block an attack.	敵を倒さなかったら、10秒用のあなたカノトに別の固まりを、earn、それとも攻撃をブロックしてください。	敵を倒すか攻撃を防御しない限り、10秒間次のスタックを得られない。
+reference_dev	effect	4	This effect cannot trigger again until you leave combat, unless you defeat an enemy.	あなたが戦闘を出るまで、この効果カノトはまた引き起こします、敵を打ち負かさなかったら。	敵を倒さない限り、戦闘を離れるまでこの効果は再発動しない。
+reference_dev	chat	1	Can we get the scroll back before they realize we lost it?	彼らが私たちがそれを失ったと気づく前に、私たちは星霜の書をもらえますか、back？	星霜の書を失ったと気づかれる前に取り戻せるかな？
+reference_dev	chat	2	Think I can get the relic back before anyone finds out I dropped it?	誰かが私にそれを分かる、dropped前に、私がレリックをもらえる、backと思ってください？	遺物を落としたのが誰かにばれる前に取り戻せると思う？
+reference_dev	chat	3	Can we get back before the guards know we took the flag?	NPC衛兵が私たちが旗を取ったと知っている前に、私たちはもらって援護できますか？	旗を取ったと衛兵に知られる前に戻れるかな？
+reference_transfer	lore	3	The sword forged by the smith who made this key is broken.	この鍵を作った、is brokenスミスで剣フォーゲド。	この鍵を作った鍛冶師が鍛えた剣は壊れている。
+reference_transfer	lore	6	A map of a village that the sea has swallowed.	海が持っている村のマップが飲み込みました。	海に飲み込まれた村の地図。
+reference_transfer	lore	7	The book whose last page was torn out is missing.	本誰の外にページにトーンを、last was is missing。	最後のページが破り取られた本がなくなっている。
+reference_transfer	lore	8	A crown that the queen who wore it never wanted.	それを着なかった女王クラウンは欲しかったです。	かぶっていた女王が一度も望んだことのない王冠。
+reference_transfer	lore	11	The first page was burned, the one behind it torn out.	最初のページは燃やされたが、その裏のページは破り取られた。	最初のページは燃やされ、その裏のページは破り取られた。
+reference_transfer	lore	12	The last coin is older than the one next to it.	最後のコインはそれの隣でそれより古いです。	最後の硬貨は隣の硬貨よりも古い。
+reference_transfer	lore	14	The fire swallowed the letter, but spared the seal.	手紙は炎に焼き尽くされた。しかし、封をを割きました。	手紙は炎に焼き尽くされたが、封印は無事だった。
+reference_transfer	lore	16	The sea has swallowed the old village.	海は古い村を飲み込みました。	古い村は海に飲み込まれた。
+reference_transfer	lore	17	The ink remembers what the author forgot.	インクは作者が何を忘れたか覚えています。	インクは著者が忘れたことを覚えている。
+reference_transfer	lore	18	The bell has forgotten how to sing.	鐘は歌い方を忘れました。	鈴は歌い方を忘れてしまった。
+reference_transfer	lore	19	Time stole the color from the cloak but not from the banner.	時間はマントから色を盗みましたが、バナーから。	マントは時の流れに色を奪われたが、旗は色を失っていない。
+reference_transfer	lore	21	Even the brightest flame cannot warm this room.	さえ一番明るい炎カノトに暖かいをこの部屋を。	どれほど明るい炎でもこの部屋は暖められない。
+reference_transfer	lore	22	The last page is empty except for a single line of ink.	最後のページにはインクの行が1個入っているだけだ。	最後のページにはインクで1行だけ書かれている。
+reference_transfer	lore	23	The door will not open unless both the key and the lock are cold.	両方の鍵、扉は開きません、鍵は寒いです。	鍵と錠の両方が冷たい場合にしか扉は開かない。
+reference_transfer	lore	25	This book is blank except for the first page and the last.	この本は最初のページを除いて空白です、続き。	この本は最初のページと最後のページ以外は白紙だ。
+reference_transfer	effect	2	You cannot gain stacks while the effect is active, unless you block or dodge an attack.	効果が活発な間に、あなたカノトにスタックを、gain、ブロックしなかったら、それとも、攻撃を回避してください。	攻撃を防御するか回避しない限り、効果が有効な間はスタックを得られない。
+reference_transfer	chat	2	Can we get our scroll back before the enemy knows we lost it?	敵が私たちがそれを失ったと知っている前に、私たちは星霜の書をもらえますか、back？	自軍の星霜の書を失ったと敵に知られる前に取り戻せるかな？
+reference_transfer	chat	3	Can we grab the flag and get back before they know we stole it?	旗を取って、旗を盗んだと知られる前に戻れるかな？	旗を取って、盗んだと知られる前に戻れるかな？
+reference_round	lore	4	The letter whose seal was broken is blank.	印章が壊れていた手紙は白紙だ。	封印が破られた手紙は白紙だ。
+reference_round	lore	5	A portrait of a man the king never met.	男性王の肖像画は会いませんでした。	王が一度も会ったことのない男性の肖像。
+reference_round	lore	16	Even the strongest rope cannot hold the wind.	どれほど丈夫なロープでも風は持てない。	どれほど丈夫なロープでも風は捕らえられない。
+reference_round	lore	17	A portrait of the artist who painted the portrait.	肖像を描いた画家の肖像。	この肖像を描いた画家の肖像。
+reference_round	lore	18	The ring that the woman who found it sold is older than the city.	都市より見つけていた女性が売った指輪のほうが古い。	拾った女性が売った指輪は都市よりも古い。
+reference_round	lore	19	The door through which the thief escaped has been sealed.	扉どれ、盗賊、escaped has been sealed。	盗賊が逃げた扉には封がされている。
+reference_round	lore	20	A key to a room that no one remembers.	誰も覚えていない部屋に鍵。	誰も覚えていない部屋の鍵。
+reference_round	lore	21	The sword that was forged for the king was never drawn.	王のためにフォーゲドだった剣は一度もドローンではありませんでした。	王のために鍛えられた剣は一度も抜かれなかった。
+reference_round	lore	22	A village the sea forgot to swallow.	村海は飲み込むことを忘れました。	海が飲み込み忘れた村。
+reference_round	lore	23	Time has erased every name but hers.	時間はすべての名前を消しましたが、ハース。	時の流れが彼女の名前以外をすべて消した。
+reference_round	lore	24	The sea gave back the ring but kept the hand.	海は指輪を返しましたが、手を取っておきました。	海は指輪を返したが、手は返さなかった。
+reference_round	lore	25	The book remembers its readers better than they remember it.	本は彼らよりその読者にもっといいをそれを覚えています、remember。	読み手が本を覚えている以上に、本は読み手のことをよく覚えている。
+reference_round	lore	26	This blade has tasted neither blood nor battle.	この刃は血も戦いも味わいませんでした。	この刃は血の味も戦いも知らない。
+reference_round	lore	27	The ink refuses to dry, even in the sun.	インクは乾いたに断ります、さえ太陽に。	日なたでも、インクはどうしても乾こうとしない。
+reference_round	lore	28	No key fits this lock except mine or the one the smith lost.	鍵は私のもの以外この鍵に合いません、それともスミス×1が負けました。	この錠に合う鍵は私の鍵か鍛冶師がなくした鍵だけだ。
+reference_round	lore	29	The last door will not open unless both keys are turned at once.	両方の鍵がすぐに回されていません、続き扉は開きません。	2本の鍵を同時に回さないと最後の扉は開かない。
+reference_round	lore	30	Every word but the first and last has faded.	すべての単語が、先に、続いて持っていて消えていってください。	最初と最後の言葉以外はすべて薄れている。
+reference_round	lore	31	This chest is empty except for a coin and the shadow of another.	この宝箱はコインともう1つの影を除いて空です。	この宝箱には硬貨が1枚と、もう1枚の影だけが入っている。
+reference_round	lore	32	The guard who hid the key forgot where he hid it.	鍵を隠した衛兵は彼がどこでそれを隠したか忘れました。	鍵を隠した衛兵は隠し場所を忘れてしまった。
+reference_round	effect	1	While this effect is active, you cannot gain additional stacks unless you interrupt an attack.	攻撃を妨害しない限り、この効果が有効な間は追加のスタックを得られない。	攻撃を妨害しない限り、この効果が有効な間は追加のスタックは得られない。
+reference_round	chat	3	Can we take back the scroll before they find out we dropped it?	彼らが私たちにそれを分かる、dropped前に、私たちは星霜の書を取って援護できますか？	星霜の書を落としたのがばれる前に取り戻せるかな？
+reference_round	chat	5	Can we get it back before they know we lost the flag?	彼らが私たちが旗を失ったと知っている前に、私たちはそれをもらえますか、back？	旗を失ったと知られる前に取り戻せるかな？
+reference_final	lore	2	The sword the queen bought from the smith is broken.	剣女王はスミスから買って壊れていました、is。	女王が鍛冶師から買った剣は壊れている。
+reference_final	lore	3	A chest in which the captain hid the map the king drew.	船長が王が描いた地図を隠した宝箱。	王が描いた地図を船長が隠した宝箱。
+reference_final	lore	10	The years have stolen the color from the portrait.	肖像は長い年月に色を奪われた。	肖像は長い年月のうちに色を失った。
+reference_final	lore	19	The guard who found the key has never seen the door it opens.	鍵を見つけた衛兵は扉にそれを見たことがありません、opens。	鍵を見つけた衛兵は、その鍵で開く扉を一度も見たことがない。
+reference_final	lore	20	The tower through which the queen fled is older than the bridge.	橋より塔どれ女王フレドにもっと古いを、is。	女王が逃げた塔は橋よりも古い。
+reference_final	lore	22	The last page of the book that the fire spared is blank.	火が割いた本の最後のページは空白です。	炎を免れた本の最後のページは白紙だ。
+reference_final	lore	23	The rain has washed away the name, but not the promise.	雨は名前を流している。しかし、約束。	雨に名前は洗い流されたが、約束は残っている。
+reference_final	lore	24	A bell that refuses to ring unless the room is empty.	部屋が空でなかったら、指輪に断る鐘。	部屋が空にならないと鳴ろうとしない鈴。
+reference_final	lore	25	The wind remembers the name of every sailor the sea has taken.	風はすべての船乗り海の名前を覚えています、has taken。	風は海に命を奪われた船乗り全員の名前を覚えている。
+reference_final	lore	31	The candle burns only when no one is watching.	誰も見ていないとき、ろうそくは燃えます。	誰も見ていないときだけロウソクは燃える。
+reference_final	lore	32	All the pages but one have been torn out. Nobody remembers why.	1ページを除いてページはすべて破り取られている。 その理由は誰も覚えていない。	1ページを除いてページはすべて破り取られている。その理由は誰も覚えていない。
+reference_final	effect	5	You cannot gain another stack for 12 seconds unless you kill an enemy or an ally dies.	敵を倒さなかったら、12秒用のあなたカノトに別の固まりを、gain、それとも味方は死にます。	敵を倒すか味方が倒れない限り、12秒間次のスタックを得られない。
+reference_final	chat	6	Can we get the flag back without them knowing we ever lost it?	私たちは彼らなしで旗に今まで私たちをそれを知っていることをもらえますか、back？	旗を失ったことに気づかれずに取り戻せるかな？

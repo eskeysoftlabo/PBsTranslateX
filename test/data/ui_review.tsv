@@ -1,0 +1,61 @@
+# round	context	English	Japanese reference
+1	tooltip	An Outfit look for waists and shoulders in the Khajiit style.	腰装備と肩装備の外見を〈カジート〉スタイルに変更できる。
+1	crown	An Outfit style for bows in the Wood Elf style.	弓の外見を〈ウッドエルフ〉スタイルに変更できる。
+1	tooltip	An Outfit look for one-handed swords in the Breton style.	片手剣の外見を〈ブレトン〉スタイルに変更できる。
+1	shop	Ancient Orc Boots	〈古代のオーク〉のブーツ
+1	tooltip	This mount can be purchased for 12 Event Tickets from the Impresario during the New Life Festival.	この騎乗動物は「ニューライフ・フェスティバル」の開催期間中に、イベント商人の支配人からイベントチケット12枚で購入できる。
+1	tooltip	Earned by completing quests in Glenumbra.	グレナンブラでクエストをクリアすることで獲得できる。
+1	tooltip	Obtained from the Impresario or by completing daily quests.	イベント商人の支配人から、またはデイリークエストをクリアすることで入手できる。
+1	tooltip	Only obtainable by opening reward coffers during the Witches Festival.	「魔女祭り」の開催期間中のみ、報酬箱を開けることで入手できる。
+1	crown	Available in the Crown Store for 2,500 Crowns.	クラウンストアで2,500クラウンで入手できる。
+1	tooltip	This costume is not available during battle.	この衣装は戦闘中は入手できない。
+1	tooltip	This pet can no longer be obtained from reward boxes.	このペットはもう報酬箱から入手できない。
+1	tooltip	Increases your Health Recovery and Magicka Recovery by 120 for 30 seconds.	30秒間、体力再生とマジカ再生が120増加する。
+1	tooltip	Restores 400 Stamina, 300 Health, and 150 Magicka.	スタミナを400、体力を300、マジカを150回復する。
+1	tooltip	Grants Major Resolve for 8 seconds, reducing your damage taken by 10%.	8秒間、強固(強)を付与し、被ダメージが10%減少する。
+1	quest	Open the treasure chest in the tower.	塔で宝箱を開ける。
+1	quest	Search the cave for the missing key.	洞窟で失われた鍵を探す。
+1	story	We saw the prisoners heading back to the bridge.	囚人たちが橋に戻っているのを見ました。
+1	subtitle	I didn't see the guards go past the tower.	衛兵が塔を通り過ぎるのを見ませんでした。
+1	book	I wonder whether the merchant went back to the town.	商人は町に戻ったのだろうか。
+1	subtitle	Did the healer stay here or go back to the village?	ヒーラーはここに残りましたか？それとも村に戻りましたか？
+2	crown	An Outfit look in the Orc style for hands and waists.	手装備と腰装備の外見を〈オーク〉スタイルに変更できる。
+2	tooltip	A weapon appearance for daggers and axes in the High Elf style.	短剣と斧の外見を〈ハイエルフ〉スタイルに変更できる。
+2	tooltip	An Outfit look for belts in the style of the Dark Elves.	ベルトの外見を〈ダークエルフ〉スタイルに変更できる。
+2	shop	Nord Gauntlets	〈ノルド〉の篭手
+2	tooltip	This skin can only be earned by completing quests during the New Life Festival.	このスキンは「ニューライフ・フェスティバル」の開催期間中のみ、クエストをクリアすることで獲得できる。
+2	tooltip	This reward can be obtained from reward coffers or by defeating bosses.	この報酬は報酬箱から、またはボスを倒すことで入手できる。
+2	tooltip	Purchased for 3 Event Tickets from the event merchant.	イベント商人からイベントチケット3枚で購入できる。
+2	crown	This costume is available until the end of the festival.	この衣装は祭りが終わるまで入手できる。
+2	tooltip	Found in chests throughout Daggerfall.	ダガーフォール各地で宝箱から入手できる。
+2	tooltip	This item is no longer available from the Crown Store.	このアイテムはもうクラウンストアで入手できない。
+2	tooltip	Earned by defeating the final boss without dying.	一度も死亡せずに最後のボスを倒すことで獲得できる。
+2	tooltip	Restores 125 Stamina and 345 Health over 4 seconds.	4秒かけてスタミナを125、体力を345回復する。
+2	tooltip	Reduces your Physical Resistance and Spell Resistance by 900 for 6 seconds.	6秒間、物理耐性と呪文耐性が900減少する。
+2	tooltip	While this effect is active, your Max Health is increased by 500.	この効果が有効な間、最大体力が500増加する。
+2	quest	Search the tower for the missing book.	塔で失われた本を探す。
+2	quest	Look for the merchant near the bridge.	橋の近くで商人を探す。
+2	story	I saw the villagers heading back to the farm.	村人たちが農場に戻っているのを見ました。
+2	subtitle	Did the guards wait here or return to the bridge?	衛兵はここで待ちましたか？それとも橋に戻りましたか？
+2	book	I don't know if the healer went back to the mine.	ヒーラーが鉱山に戻ったかどうか分かりません。
+2	story	If you find the key, bring it back to me.	鍵を見つけたら、私のところに持ってきてください。
+3	tooltip	An Outfit look for feet and hands in the style of the Nords.	足装備と手装備の外見を〈ノルド〉スタイルに変更できる。
+3	tooltip	An armor appearance in the Argonian style for shoulders.	肩装備の外見を〈アルゴニアン〉スタイルに変更できる。
+3	crown	This outfit changes the appearance of your chest armor.	この衣装は胴装備の外見を変更する。
+3	shop	Breton Restoration Staff	〈ブレトン〉の回復の杖
+3	tooltip	This collectible can be purchased from the event merchant for 7 Event Tickets.	このコレクションはイベント商人からイベントチケット7枚で購入できる。
+3	tooltip	Earned by defeating bosses or by completing daily quests in Daggerfall.	ダガーフォールでボスを倒すか、デイリークエストをクリアすることで獲得できる。
+3	tooltip	During the Witches Festival, this pet is available only from reward boxes.	このペットは「魔女祭り」の開催期間中に、報酬箱からのみ入手できる。
+3	crown	This mount can no longer be purchased from the Crown Store.	この騎乗動物はもうクラウンストアで購入できない。
+3	tooltip	You must complete the quest before you can open this chest.	この宝箱を開けるには、先にクエストをクリアする必要がある。
+3	tooltip	You can earn this reward by completing daily quests.	デイリークエストをクリアすることでこの報酬を獲得できる。
+3	tooltip	Increases your Max Magicka and Max Stamina by 320 for 2 minutes.	2分間、最大マジカと最大スタミナが320増加する。
+3	tooltip	Deals 75 Shock Damage and 45 Magic Damage over 3 seconds.	3秒かけて75の雷撃ダメージと45の魔法ダメージを与える。
+3	tooltip	While this effect is active, your damage taken is reduced by 8%.	この効果が有効な間、被ダメージが8%減少する。
+3	tooltip	Restores 15% of your missing Health.	失った体力の15%を回復する。
+3	quest	Deliver the letter to the captain.	手紙を船長に届ける。
+3	quest	Look for the missing sword near the tower.	塔の近くで失われた剣を探す。
+3	subtitle	I saw the soldiers heading back to the village.	兵士が村に戻っているのを見ました。
+3	story	If you find the letter, give it to the merchant.	手紙を見つけたら、商人に渡してください。
+3	book	I don't know where the guards went.	衛兵がどこに行ったか分かりません。
+3	story	The guard who gave me the key has disappeared.	鍵をくれた衛兵が姿を消した。

@@ -1,0 +1,33 @@
+# Post-development English and reference translations. No adaptation to these outputs.
+lore	A tiny statue of a sleeping dragon.	眠るドラゴンの小さな像。
+lore	A beautiful bronze pendant once worn by a queen.	とある女王がかつて身に着けていた美しい青銅のペンダント。
+lore	This wooden shield bears the crest of a royal family.	この木製の盾には王家の紋章が描かれている。
+lore	This crown is said to bring fortune to its wearer.	この王冠は身に着けた者に幸運をもたらすと言われている。
+lore	A small box filled with gems.	宝石で満たされた小さな箱。
+lore	The merchant's diary smells of smoke.	商人の日記からは煙の香りがする。
+lore	This stone was found in a forgotten temple.	この石は忘れ去られた神殿で見つかった。
+lore	The scent of cinnamon lingers in this old bottle.	この古い瓶にはシナモンの香りが残っている。
+lore	This strange amulet is said to have belonged to a wizard.	この奇妙なアミュレットはかつて魔法使いのものだったと言われている。
+lore	A silver key with a name scratched into its surface.	表面に名前が刻まれた銀の鍵。
+lore	This journal was written by a young priest.	この日記は若い司祭が書いたものだ。
+lore	The pages are too faded to read.	ページは色あせていて読めない。
+lore	The hilt is decorated with ivory.	柄は象牙で飾られている。
+lore	This lantern still burns even when submerged in water.	このランタンは水に沈めても火が消えない。
+lore	A torn page from a soldier's journal.	兵士の日記から破り取られた1ページ。
+lore	This crystal emits a faint violet glow.	この水晶はかすかな紫色の光を放つ。
+set	(3 items) Adds 234 Critical Resistance	(3アイテム) クリティカル耐性を234追加
+set	While you are blocking, your Armor is increased by 700.	防御中、防御力が700増加する。
+set	When you block an attack, you restore 150 Stamina every 2 seconds for 8 seconds.	攻撃を防御すると、8秒間、2秒ごとにスタミナを150回復する。
+set	When you are healed, gain 220 Health Recovery for 9 seconds.	回復を受けると、9秒間、体力再生が220増加する。
+set	When you deal critical damage, gain 120 Weapon Damage for 4 seconds, stacking up to 3 times.	クリティカルダメージを与えると、4秒間、武器ダメージが120増加する。最大3回まで累積する。
+set	When you cast a healing ability, you gain a stack for each ally healed.	回復アビリティを使うと、回復した味方1人につき1スタックを得る。
+set	If you leave combat, all stacks are removed.	戦闘が終了すると、すべてのスタックを失う。
+set	This effect can occur once every 8 seconds and scales off the higher of your Physical or Spell Resistance.	この効果は8秒につき最大1回発動する。効果量は物理耐性と呪文耐性のうち高い方に応じて変動する。
+food	Increase Max Health by 2,300 and Magicka Recovery by 214 for 45 minutes.	45分間、最大体力が2,300、マジカ再生が214増加する。
+food	Restore 80 Magicka per second for 12 seconds.	12秒間、毎秒マジカを80回復する。
+food	Increase Max Health and Max Stamina by 3900 for 3 hours.	3時間、最大体力と最大スタミナが3900増加する。
+food	Instantly restores 1,800 Health and grants immunity to snares for 4 seconds.	即座に体力を1,800回復し、4秒間移動速度低下を無効化する。
+trait	Increase experience gained from kills by 6.5%.	敵を倒して得る経験値が6.5%増加する。
+trait	Reduces the cost of Roll Dodge by 8%.	ロール回避の消費コストが8%減少する。
+glyph	Absorb Stamina Enchantment	スタミナ吸収付呪
+glyph	Deals 320 Frost Damage and restores 145 Magicka.	320の氷結ダメージを与える。マジカを145回復する。
