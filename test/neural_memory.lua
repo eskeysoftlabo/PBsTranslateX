@@ -1,5 +1,6 @@
 -- Loading the real model on a console: one pool of memory for all add-ons, and no second chance.
 -- lua test/neural_memory.lua
+if jit then jit.off() end             -- compiled traces make the collector's timing, and so the peak, differ from run to run
 local here = debug.getinfo(1, "S").source:match("^@(.*)/") or "."
 ADDON_DIR = here .. "/.."
 WITH_NEURAL = "all"
@@ -86,6 +87,7 @@ do
 end
 
 -- the other add-ons grow until almost nothing is left: the model goes, the rules answer
+collectgarbage("collect"); collectgarbage("collect")
 others = capacity - Heap() - 3
 ClearChat(); Speak(CHAT_CATEGORY_PARTY, "@A", "someone please open the gate for me")
 Frames(2000, function() return #ChatWindow >= 2 end)

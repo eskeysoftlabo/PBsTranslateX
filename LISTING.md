@@ -13,16 +13,16 @@ PB's Translate X
 ## Overview (JP)
 
 英語のチャットの下に日本語訳を表示します。翻訳はすべてアドオン内で行い、インターネットには
-接続しません。普通の文は内蔵の小さなニューラル翻訳モデルが、チャットの略語、ESO用語、
-シロディールのPvP用語は約12,000項目の辞書と文法規則が訳します。
+接続しません。普通の文とシロディールの号令は主に内蔵の小さなニューラル翻訳モデルが、
+1語だけの略語や定型の売買は約12,000項目の辞書と文法規則が訳します。
 /enx で日本語を英語にして入力欄に入れることもできます。
 
 ## Overview (EN)
 
 Shows a Japanese translation under English chat messages. Everything runs inside the add-on
-with no internet connection: a small built-in neural model translates ordinary sentences, and a
-dictionary of about 12,000 entries with grammar rules handles chat shorthand, ESO terms and
-Cyrodiil PvP calls. /enx also turns Japanese into English in the chat entry box.
+with no internet connection: a small built-in neural model translates ordinary sentences and most
+Cyrodiil calls, and a dictionary of about 12,000 entries with grammar rules handles one-word
+shorthand and set trade lines. /enx also turns Japanese into English in the chat entry box.
 
 ---
 
@@ -31,10 +31,11 @@ Cyrodiil PvP calls. /enx also turns Japanese into English in the chat entry box.
 アドオンは外部のサーバーに接続できないため、翻訳サービスは使えません。PB's Translate X は
 小さなニューラル翻訳モデルと、辞書・文法規則をアドオンの中に持ち、チャットをその場で翻訳します。
 
-■ 1.2.0の変更点
+■ 1.4.0の変更点
 
-・ゲーム用語の訳を改善しました（stealthed → 隠密状態、burn → 集中攻撃、minor breach → 侵害(弱) など）。
-・英単語の意味の取り違えを一部減らしました。
+・シロディールの会話と号令の訳を改善しました（3 bars dc → カバナントの人口は3本です など）。
+・4（for）、2（to）、<3、Ima、b4 などの崩した書き方を読み分けます。
+・シロディールでは gm を、文脈に応じてグレイドミスト砦または「おはよう」と訳します。
 ・設定とコマンドは変わりません。
 
 ■ チャットの翻訳
@@ -133,10 +134,11 @@ Add-ons cannot reach an outside server, so no translation service is available t
 PB's Translate X carries a small neural translation model, a dictionary and grammar rules, and
 translates chat on the spot.
 
-■ What's new in 1.2.0
+■ What's new in 1.4.0
 
-- Better Japanese for ESO terms such as stealthed, burn and minor breach.
-- Somewhat fewer mix-ups between the different meanings of an English word.
+- Better Japanese for Cyrodiil chat and calls, such as "3 bars dc" and "scroll dropped".
+- Reads 4 (for), 2 (to), <3, Ima, b4 and similar shorthand from the words around it.
+- In Cyrodiil, gm is read as Fort Glademist or as "good morning", depending on the line.
 - Settings and commands are unchanged.
 
 ■ Chat translation
@@ -238,7 +240,7 @@ without it)
 
 ## Version
 
-1.3.1
+1.4.0
 
 ---
 
