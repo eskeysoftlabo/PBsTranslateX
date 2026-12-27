@@ -62,8 +62,10 @@ check("search width untouched by loading", Q.width == 3, Q.width)
 local loadPeak = peak - before
 collectgarbage("collect"); collectgarbage("collect")
 check("model settles", Heap() - before < 11, Heap() - before)
+-- twelve different lines: a bare number at the end, as here before, is not a sentence anyone types
+local roles, moments = { "healer", "tank", "dps" }, { "pull", "boss", "fight", "trial" }
 for i = 1, 12 do
-	ClearChat(); Speak(CHAT_CATEGORY_PARTY, "@A", "the healer left so we need a replacement before the next pull " .. i)
+	ClearChat(); Speak(CHAT_CATEGORY_PARTY, "@A", "the " .. roles[(i - 1) % 3 + 1] .. " left so we need a replacement before the next " .. moments[(i - 1) % 4 + 1])
 	Frames(2000, function() return #ChatWindow >= 2 end)
 end
 check("translated by the model", addon.neuralStats.used >= 10, addon.neuralStats.used)

@@ -31,11 +31,11 @@ shorthand and set trade lines. /enx also turns Japanese into English in the chat
 アドオンは外部のサーバーに接続できないため、翻訳サービスは使えません。PB's Translate X は
 小さなニューラル翻訳モデルと、辞書・文法規則をアドオンの中に持ち、チャットをその場で翻訳します。
 
-■ 1.4.0の変更点
+■ 1.5.0の変更点
 
-・シロディールの会話と号令の訳を改善しました（3 bars dc → カバナントの人口は3本です など）。
-・4（for）、2（to）、<3、Ima、b4 などの崩した書き方を読み分けます。
-・シロディールでは gm を、文脈に応じてグレイドミスト砦または「おはよう」と訳します。
+・実際のゾーンチャットの書き方をもとに、シロディールの短い号令の訳を改善しました（cutting ash → アッシュ砦に移動できなくなりそうです など）。
+・rght、dnt、fer などの崩した綴りを読めるようにしました。
+・長い発言は、文ごとに分けて訳します。
 ・設定とコマンドは変わりません。
 
 ■ チャットの翻訳
@@ -134,11 +134,11 @@ Add-ons cannot reach an outside server, so no translation service is available t
 PB's Translate X carries a small neural translation model, a dictionary and grammar rules, and
 translates chat on the spot.
 
-■ What's new in 1.4.0
+■ What's new in 1.5.0
 
-- Better Japanese for Cyrodiil chat and calls, such as "3 bars dc" and "scroll dropped".
-- Reads 4 (for), 2 (to), <3, Ima, b4 and similar shorthand from the words around it.
-- In Cyrodiil, gm is read as Fort Glademist or as "good morning", depending on the line.
+- Better Japanese for short Cyrodiil calls such as "cutting ash" and "roe s wall siege", based on how people really type in zone chat.
+- Reads clipped spellings such as rght, dnt and fer.
+- Translates long messages sentence by sentence.
 - Settings and commands are unchanged.
 
 ■ Chat translation
@@ -240,7 +240,7 @@ without it)
 
 ## Version
 
-1.4.0
+1.5.0
 
 ---
 
